@@ -597,3 +597,34 @@ renderGrammar();
 
 })();
 </script>
+<script src="./vocabulary.js"></script>
+<script>
+(function(){
+
+if(typeof extraWords==="undefined"){
+console.warn("Vocabulary database not loaded");
+return;
+}
+
+Object.keys(extraWords).forEach(function(l){
+
+if(!words[l])words[l]=[];
+
+extraWords[l].forEach(function(w){
+
+var exists=words[l].some(function(old){
+return old[0]===w[0]&&old[1]===w[1];
+});
+
+if(!exists){
+words[l].push(w);
+}
+
+});
+
+});
+
+show(page);
+
+})();
+</script>
