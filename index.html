@@ -475,3 +475,125 @@ addExampleAudio();
 
 })();
 </script>
+<script>
+(function(){
+
+function playGrammar(text,rate){
+
+if(!window.speechSynthesis){
+alert("此瀏覽器不支援語音朗讀");
+return;
+}
+
+window.speechSynthesis.cancel();
+
+var u=new SpeechSynthesisUtterance(text);
+u.lang="ja-JP";
+u.rate=rate;
+u.pitch=1;
+u.volume=1;
+
+var voices=window.speechSynthesis.getVoices();
+
+var voice=voices.find(function(v){
+return v.lang.toLowerCase()==="ja-jp";
+});
+
+if(voice)u.voice=voice;
+
+window.speechSynthesis.speak(u);
+}
+
+function renderGrammar(){
+
+if(page!=="grammar")return;
+
+var c=document.getElementById("content");
+var l=lv();
+var g=grammar[l];
+
+if(!g)return;
+
+if(c.querySelector(".grammar-audio-v5"))return;
+
+c.innerHTML="";
+
+var area=document.createElement("div");
+area.className="grammar-audio-v5";
+
+area.innerHTML=
+"<small>"+l+" 文法</small>"+
+"<h2>"+g[0]+"</h2>"+
+"<p><strong>意思：</strong>"+g[1]+"</p>"+
+"<hr>"+
+"<p><strong>接續方式：</strong>"+g[2]+"</p>"+
+"<h3>例句練習</h3>";
+
+function addExample(jp,cn,num){
+
+var box=document.createElement("div");
+
+box.style.background="#edf3ee";
+box.style.padding="16px";
+box.style.borderRadius="12px";
+box.style.marginBottom="16px";
+
+box.innerHTML=
+"<small>例句 "+num+"</small>"+
+"<p style='font-size:21px'>"+jp+"</p>"+
+"<p>"+cn+"</p>";
+
+function addButton(text,action){
+
+var b=document.createElement("button");
+b.textContent=text;
+b.type="button";
+b.onclick=action;
+box.appendChild(b);
+
+}
+
+addButton("🔊 正常朗讀",function(){
+playGrammar(jp,1);
+});
+
+addButton("🐢 慢速朗讀",function(){
+playGrammar(jp,0.65);
+});
+
+addButton("⏹ 停止",function(){
+window.speechSynthesis.cancel();
+});
+
+area.appendChild(box);
+
+}
+
+addExample(g[3],g[4],1);
+addExample(g[5],g[6],2);
+
+var note=document.createElement("div");
+
+note.innerHTML=
+"<hr><h3>注意事項</h3>"+
+"<p>"+g[7]+"</p>";
+
+area.appendChild(note);
+
+c.appendChild(area);
+
+}
+
+var observer=new MutationObserver(function(){
+renderGrammar();
+});
+
+observer.observe(
+document.getElementById("content"),
+{childList:true,subtree:true}
+);
+
+renderGrammar();
+
+})();
+</script>
