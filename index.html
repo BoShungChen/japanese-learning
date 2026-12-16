@@ -124,10 +124,12 @@ padding:20px
 
 </main>
 
-<footer>日語進階 V0.7.0</footer>
+<footer>日語進階 V0.8.0</footer>
 
 <script src="./vocabulary.js"></script>
 <script src="./conjugation.js"></script>
+<script src="./grammar.js"></script>
+<script src="./grammar-ui.js"></script>
 
 <script>
 
@@ -593,6 +595,11 @@ return;
 }
 
 if(p==="grammar"){
+
+if(typeof renderGrammar==="function"){
+renderGrammar(c,l);
+return;
+}
 
 var g=grammar[l];
 
