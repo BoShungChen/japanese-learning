@@ -304,7 +304,83 @@ alert("目前無法永久儲存紀錄");
 if(matches(a,mode))pos++;
 render();
 }
+<script>
+(function(){
 
+function addWordNavigation(){
+
+if(page!=="word")return;
+
+var c=document.getElementById("content");
+
+if(c.querySelector(".word-nav-v061"))return;
+
+var arr=list();
+
+if(!arr || arr.length===0)return;
+
+var box=document.createElement("div");
+
+box.className="word-nav-v061";
+box.style.textAlign="center";
+box.style.marginTop="20px";
+box.style.padding="12px";
+box.style.borderTop="1px solid #ddd";
+
+var counter=document.createElement("p");
+
+counter.textContent=
+"學習進度："+(idx+1)+" / "+arr.length;
+
+counter.style.fontWeight="bold";
+
+box.appendChild(counter);
+
+function addButton(text,step){
+
+var b=document.createElement("button");
+
+b.type="button";
+b.textContent=text;
+b.style.margin="5px";
+b.style.minWidth="120px";
+
+b.onclick=function(){
+
+if(window.speechSynthesis){
+window.speechSynthesis.cancel();
+}
+
+idx=(idx+step+arr.length)%arr.length;
+
+show("word");
+
+};
+
+box.appendChild(b);
+
+}
+
+addButton("⬅ 上一個",-1);
+addButton("下一個 ➡",1);
+
+c.appendChild(box);
+
+}
+
+var observer=new MutationObserver(function(){
+addWordNavigation();
+});
+
+observer.observe(
+document.getElementById("content"),
+{childList:true,subtree:true}
+);
+
+addWordNavigation();
+
+})();
+</script>
 addButton("不熟悉",function(){
 save("不熟悉");
 },"#f5d6d6");
