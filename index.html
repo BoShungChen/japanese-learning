@@ -346,11 +346,12 @@ button(top,"🔊 單字發音",function(){
 speak(w[1],0.8);
 });
 
-var details=document.createElement("details");
+var details=document.createElement("div");
+
+details.style.marginTop="15px";
 
 details.innerHTML=
-"<summary>翻開單字卡</summary>"+
-"<h2>"+w[3]+"</h2>"+
+"<h2>中文意思："+w[3]+"</h2>"+
 "<p>詞性："+w[4]+"</p>";
 
 var example=document.createElement("div");
