@@ -7,39 +7,109 @@
 <meta name="apple-mobile-web-app-title" content="日語進階">
 <meta name="theme-color" content="#21463b">
 <title>日語進階</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f5f2eb;color:#263b34;font-family:Arial,sans-serif}
-header{background:#21463b;color:white;padding:24px}
+body{
+margin:0;
+background:#f5f2eb;
+color:#263b34;
+font-family:Arial,sans-serif
+}
+header{
+background:#21463b;
+color:white;
+padding:24px
+}
 header h1{margin:8px 0}
-main{max-width:650px;margin:auto;padding:16px}
-button,select{font-size:16px;padding:12px;border:0;border-radius:10px;margin:4px;background:#e0e9e2;color:#21463b}
+main{
+max-width:650px;
+margin:auto;
+padding:16px
+}
+button,select{
+font-size:16px;
+padding:12px;
+border:0;
+border-radius:10px;
+margin:4px;
+background:#e0e9e2;
+color:#21463b
+}
 button{cursor:pointer}
-nav{display:flex;justify-content:center;flex-wrap:wrap}
-.card{background:white;padding:24px;border-radius:18px;margin:16px 0;box-shadow:0 3px 12px #0001;line-height:1.8}
-.word{font-size:42px;text-align:center}
+nav{
+display:flex;
+justify-content:center;
+flex-wrap:wrap
+}
+.card{
+background:white;
+padding:24px;
+border-radius:18px;
+margin:16px 0;
+box-shadow:0 3px 12px #0001;
+line-height:1.8
+}
+.word{
+font-size:42px;
+text-align:center
+}
 .center{text-align:center}
 .green{background:#d3efda}
 .red{background:#f5d6d6}
-mark{padding:3px;border-radius:4px}
+.yellow{background:#ffe5a8}
+.active{
+background:#21463b;
+color:white
+}
+mark{
+padding:3px;
+border-radius:4px
+}
 small{color:#64756e}
 details{margin-top:15px}
 summary{cursor:pointer}
+.example{
+background:#edf3ee;
+padding:16px;
+border-radius:12px;
+margin:15px 0
+}
+.navigation{
+display:flex;
+justify-content:space-between;
+margin-top:15px
+}
+.navigation button{
+flex:1
+}
+footer{
+text-align:center;
+color:#64756e;
+font-size:12px;
+padding:20px
+}
 </style>
 </head>
+
 <body>
+
 <header>
 日本語マスター・JLPT
 <h1>日語進階</h1>
 日文學習與日檢準備
 </header>
+
 <main>
+
 <nav>
 <button onclick="show('home')">首頁</button>
 <button onclick="show('word')">單字</button>
 <button onclick="show('grammar')">文法</button>
 <button onclick="show('read')">閱讀</button>
+<button onclick="openReview('weak')">單字複習</button>
 </nav>
+
 <div class="center">
 <select id="level" onchange="changeLevel()">
 <option>N5</option>
@@ -49,12 +119,17 @@ summary{cursor:pointer}
 <option>N1</option>
 </select>
 </div>
-<div id="content" class="card">
-<h2>歡迎使用日語進階</h2>
-請選擇上方的學習功能。
-</div>
+
+<div id="content" class="card"></div>
+
 </main>
+
+<footer>日語進階 V0.6.2</footer>
+
+<script src="./vocabulary.js"></script>
+
 <script>
+
 var words={
 N5:[
 ["食べる","たべる","taberu","吃","第二類・下一段・他動詞","パンを食べます。","吃麵包。"],
@@ -80,6 +155,20 @@ N1:[
 ["顕著","けんちょ","kencho","顯著","名詞・な形容詞","顕著な効果がある。","有顯著的效果。"]
 ]
 };
+
+if(typeof extraWords!=="undefined"){
+Object.keys(extraWords).forEach(function(l){
+if(!words[l])words[l]=[];
+extraWords[l].forEach(function(w){
+if(!words[l].some(function(old){
+return old[0]===w[0]&&old[1]===w[1];
+})){
+words[l].push(w);
+}
+});
+});
+}
+
 var grammar={
 N5:["～たい","想要做某事","動詞ます形去掉ます＋たい","日本へ行きたいです。","想去日本。","水を飲みたいです。","想喝水。","主要用於表達自己的願望。"],
 N4:["～たことがある","曾經有過某種經驗","動詞た形＋ことがある","日本へ行ったことがあります。","曾經去過日本。","寿司を食べたことがあります。","曾經吃過壽司。","用於描述過去的經驗。"],
@@ -87,6 +176,7 @@ N3:["～ようにする","努力做到","動詞辭書形或ない形＋ように
 N2:["～に違いない","一定、肯定","普通形＋に違いない；名詞及な形容詞語幹直接接續","彼は来るに違いない。","他一定會來。","これは本物に違いない。","這一定是真品。","表示說話者有把握的推測。"],
 N1:["～を余儀なくされる","被迫做某事","名詞＋を余儀なくされる","計画の変更を余儀なくされた。","被迫變更計畫。","撤退を余儀なくされた。","被迫撤退。","多用於正式文章及新聞。"]
 };
+
 var reading={
 N5:["私の旅行","私は日本へ<mark>行きたい</mark>です。京都でお寺を見たいです。","我想去日本，想在京都參觀寺廟。"],
 N4:["日本の食事","私は寿司を<mark>食べたことがあります</mark>。とてもおいしかったです。","我曾經吃過壽司，非常好吃。"],
@@ -94,69 +184,22 @@ N3:["毎日の習慣","健康のために、毎日歩く<mark>ようにしてい
 N2:["技術の発展","新しい技術は社会を変える<mark>に違いない</mark>。","新技術一定會改變社會。"],
 N1:["社会の変化","災害により、多くの企業が計画の変更<mark>を余儀なくされた</mark>。","由於災害，許多企業被迫變更計畫。"]
 };
-var page="home",idx=0,review=false,progress={};
-try{progress=JSON.parse(localStorage.getItem("jpProgress")||"{}")||{}}catch(e){}
-function lv(){return document.getElementById("level").value}
-function changeLevel(){idx=0;show(page)}
-function speak(t){
-if(!window.speechSynthesis){alert("此瀏覽器不支援朗讀");return}
-var u=new SpeechSynthesisUtterance(t);
-u.lang="ja-JP";u.rate=0.8;
-speechSynthesis.cancel();
-speechSynthesis.speak(u)
-}
-function list(){
-return words[lv()].filter(function(w){
-return !review||progress[lv()+w[0]]==="不熟悉"
-})
-}
-function rate(s){
-var w=list()[idx];
-if(!w)return;
-progress[lv()+w[0]]=s;
-try{localStorage.setItem("jpProgress",JSON.stringify(progress))}catch(e){alert("目前無法永久儲存紀錄")}
-idx=review?0:idx+1;
-show("word")
-}
-function next(){idx++;show("word")}
-function toggleReview(){review=!review;idx=0;show("word")}
-function show(p){
-page=p;
-var c=document.getElementById("content"),l=lv();
-if(p==="home"){
-var a=Object.values(progress);
-c.innerHTML="<h2>今日學習</h2>已熟悉："+a.filter(x=>x==="熟悉").length+" 個<br>不熟悉："+a.filter(x=>x==="不熟悉").length+" 個<hr>請選擇單字、文法或閱讀開始學習。";
-}
-if(p==="word"){
-var arr=list();
-var top='<button onclick="toggleReview()">'+(review?"顯示全部":"只複習不熟悉")+'</button>';
-if(!arr.length){c.innerHTML=top+"<p>目前沒有待複習單字。</p>";return}
-idx=idx%arr.length;
-var w=arr[idx];
-c.innerHTML=top+'<div class="center"><small>'+l+'・重點練習 '+(idx+1)+' / '+arr.length+'</small><div class="word">'+w[0]+'</div>'+w[1]+'<br>'+w[2]+'<br><button onclick="speak(\''+w[1]+'\')">🔊 發音</button></div><details><summary>翻開單字卡</summary><h2>'+w[3]+'</h2>詞性：'+w[4]+'<hr>'+w[5]+'<br>'+w[6]+'</details><hr><button class="red" onclick="rate(\'不熟悉\')">不熟悉</button><button class="green" onclick="rate(\'熟悉\')">熟悉</button><button onclick="next()">下一張</button>';
-}
-if(p==="grammar"){
-var g=grammar[l];
-c.innerHTML="<small>"+l+" 文法</small><h2>"+g[0]+"</h2>意思："+g[1]+"<hr>接續："+g[2]+"<h3>例句</h3>"+g[3]+"<br>"+g[4]+"<hr>"+g[5]+"<br>"+g[6]+"<h3>注意事項</h3>"+g[7];
-}
-if(p==="read"){
-var r=reading[l],g=grammar[l];
-c.innerHTML="<small>"+l+" 閱讀</small><h2>"+r[0]+"</h2><p>"+r[1]+"</p><button onclick='readAloud()'>🔊 全文朗讀</button><h3>重點文法</h3>"+g[0]+"："+g[1]+"<details><summary>查看中文翻譯</summary>"+r[2]+"</details>";
-var colors={N5:"#bde8c8",N4:"#bcdcff",N3:"#e0c7fa",N2:"#ffdaa8",N1:"#ffbcbc"};
-c.querySelector("mark").style.background=colors[l];
-}
-}
-function readAloud(){
-speak(reading[lv()][1].replace(/<[^>]*>/g,""))
-}
-show("home");
-</script>
-</body>
-</html>
-<script>
-(function(){
-var mode="all", pos=0, order=null;
-var originalShow=show;
+
+var page="home";
+var idx=0;
+var pos=0;
+var mode="weak";
+var scope="all";
+var wordFilter=false;
+var order=null;
+var progress={};
+
+try{
+progress=JSON.parse(
+localStorage.getItem("jpProgress")||"{}"
+)||{};
+}catch(e){}
+
 var labels={
 all:"全部單字",
 new:"尚未學習",
@@ -165,11 +208,87 @@ middle:"有印象",
 known:"已熟悉"
 };
 
+function lv(){
+return document.getElementById("level").value;
+}
+
+function changeLevel(){
+idx=0;
+show(page);
+}
+
+function stopAudio(){
+if(window.speechSynthesis){
+window.speechSynthesis.cancel();
+}
+}
+
+function speak(text,rate){
+if(!window.speechSynthesis){
+alert("此瀏覽器不支援朗讀");
+return;
+}
+
+stopAudio();
+
+var u=new SpeechSynthesisUtterance(text);
+u.lang="ja-JP";
+u.rate=rate||1;
+u.pitch=1;
+u.volume=1;
+
+var voices=speechSynthesis.getVoices();
+
+var voice=voices.find(function(v){
+return v.lang.toLowerCase()==="ja-jp";
+});
+
+if(voice)u.voice=voice;
+
+speechSynthesis.speak(u);
+}
+
+function button(parent,text,action,cls){
+var b=document.createElement("button");
+b.type="button";
+b.textContent=text;
+b.onclick=action;
+if(cls)b.className=cls;
+parent.appendChild(b);
+return b;
+}
+
+function audioButtons(parent,text){
+button(parent,"🔊 正常朗讀",function(){
+speak(text,1);
+});
+button(parent,"🐢 慢速朗讀",function(){
+speak(text,0.65);
+});
+button(parent,"■ 停止",stopAudio);
+}
+
+function saveProgress(key,status){
+progress[key]=status;
+try{
+localStorage.setItem(
+"jpProgress",
+JSON.stringify(progress)
+);
+}catch(e){
+alert("目前無法永久儲存紀錄");
+}
+}
+
 function items(){
 var result=[];
 Object.keys(words).forEach(function(l){
 words[l].forEach(function(w){
-result.push({level:l,w:w,key:l+w[0]});
+result.push({
+level:l,
+w:w,
+key:l+w[0]
+});
 });
 });
 return result;
@@ -177,29 +296,27 @@ return result;
 
 function matches(a,m){
 var s=progress[a.key];
-return m==="all" ||
-(m==="new"&&!s) ||
-(m==="weak"&&s==="不熟悉") ||
-(m==="middle"&&s==="有印象") ||
+return m==="all"||
+(m==="new"&&!s)||
+(m==="weak"&&s==="不熟悉")||
+(m==="middle"&&s==="有印象")||
 (m==="known"&&s==="熟悉");
 }
 
-var nav=document.querySelector("nav");
-var btn=document.createElement("button");
-btn.textContent="單字複習";
-btn.onclick=function(){
-openReview("weak");
-};
-nav.appendChild(btn);
+function filtered(){
+var arr=items().filter(function(a){
+return matches(a,mode)&&
+(scope==="all"||scope===a.level);
+});
 
-var scope=document.createElement("select");
-scope.innerHTML='<option value="all">全部等級</option>'+
-["N5","N4","N3","N2","N1"].map(function(l){
-return '<option>'+l+'</option>';
-}).join("");
-scope.onchange=function(){
-pos=0;order=null;render();
-};
+if(order){
+arr.sort(function(a,b){
+return order.indexOf(a.key)-
+order.indexOf(b.key);
+});
+}
+return arr;
+}
 
 function openReview(m){
 mode=m;
@@ -208,441 +325,290 @@ order=null;
 show("review");
 }
 
-function filtered(){
-var a=items().filter(function(x){
-return matches(x,mode)&&
-(scope.value==="all"||scope.value===x.level);
+function renderWordCard(parent,a,index,total,onRate,onPrev,onNext){
+
+var w=a.w;
+
+var top=document.createElement("div");
+top.className="center";
+
+top.innerHTML=
+"<small>"+a.level+"・學習進度 "+
+(index+1)+" / "+total+"</small>"+
+'<div class="word">'+w[0]+"</div>"+
+"<div>"+w[1]+"</div>"+
+"<div>"+w[2]+"</div>"+
+"<p>目前狀態："+(progress[a.key]||"尚未學習")+"</p>";
+
+parent.appendChild(top);
+
+button(top,"🔊 單字發音",function(){
+speak(w[1],0.8);
 });
-if(order){
-a.sort(function(x,y){
-return order.indexOf(x.key)-order.indexOf(y.key);
-});
-}
-return a;
+
+var details=document.createElement("details");
+
+details.innerHTML=
+"<summary>翻開單字卡</summary>"+
+"<h2>"+w[3]+"</h2>"+
+"<p>詞性："+w[4]+"</p>";
+
+var example=document.createElement("div");
+example.className="example";
+
+example.innerHTML=
+"<strong>例句</strong>"+
+"<p>"+w[5]+"</p>"+
+"<p>"+w[6]+"</p>";
+
+audioButtons(example,w[5]);
+
+details.appendChild(example);
+parent.appendChild(details);
+
+parent.appendChild(document.createElement("hr"));
+
+button(parent,"不熟悉",function(){
+onRate("不熟悉");
+},"red");
+
+button(parent,"有印象",function(){
+onRate("有印象");
+},"yellow");
+
+button(parent,"已熟悉",function(){
+onRate("熟悉");
+},"green");
+
+var navigation=document.createElement("div");
+navigation.className="navigation";
+
+button(navigation,"⬅ 上一張",onPrev);
+button(navigation,"下一張 ➡",onNext);
+
+parent.appendChild(navigation);
 }
 
-function render(){
-page="review";
+function show(p){
+
+stopAudio();
+page=p;
+
 var c=document.getElementById("content");
+var l=lv();
+
+document.getElementById("level").style.display=
+p==="review"?"none":"";
+
 c.innerHTML="";
-var title=document.createElement("h2");
-title.textContent="單字複習專區";
-c.appendChild(title);
-c.appendChild(scope);
 
-var all=items().filter(function(x){
-return scope.value==="all"||scope.value===x.level;
-});
+if(p==="home"){
 
-Object.keys(labels).forEach(function(m){
-var b=document.createElement("button");
-var count=all.filter(function(x){
-return matches(x,m);
+var all=items();
+
+var known=all.filter(function(a){
+return matches(a,"known");
 }).length;
-b.textContent=labels[m]+" ("+count+")";
-if(m===mode){
-b.style.background="#21463b";
-b.style.color="white";
-}
-b.onclick=function(){
-openReview(m);
-};
-c.appendChild(b);
+
+var weak=all.filter(function(a){
+return matches(a,"weak");
+}).length;
+
+var middle=all.filter(function(a){
+return matches(a,"middle");
+}).length;
+
+var fresh=all.filter(function(a){
+return matches(a,"new");
+}).length;
+
+c.innerHTML=
+"<h2>學習總覽</h2>"+
+"單字總數："+all.length+" 個<br>"+
+"已熟悉："+known+" 個<br>"+
+"有印象："+middle+" 個<br>"+
+"不熟悉："+weak+" 個<br>"+
+"尚未學習："+fresh+" 個<hr>";
+
+button(c,"不熟悉單字複習 ("+weak+")",function(){
+scope="all";
+openReview("weak");
+},"red");
+
+button(c,"有印象單字複習 ("+middle+")",function(){
+scope="all";
+openReview("middle");
+},"yellow");
+
+button(c,"尚未學習單字 ("+fresh+")",function(){
+scope="all";
+openReview("new");
 });
 
-var arr=filtered();
-var box=document.createElement("div");
-box.style.marginTop="20px";
-c.appendChild(box);
-
-if(!arr.length){
-box.innerHTML="<hr><h3>目前沒有此類單字</h3><p>請先到單字頁面學習並標記熟悉程度。</p>";
 return;
 }
 
-pos=(pos%arr.length+arr.length)%arr.length;
-var a=arr[pos],w=a.w;
-box.innerHTML=
-'<hr><div class="center">'+
-'<small>'+a.level+'・'+labels[mode]+
-'・'+(pos+1)+' / '+arr.length+'</small>'+
-'<div class="word">'+w[0]+'</div>'+
-'<div>'+w[1]+'</div>'+
-'<div>'+w[2]+'</div>'+
-'<p>目前狀態：'+
-(progress[a.key]||"尚未學習")+'</p>'+
-'</div>'+
-'<details><summary>翻開單字卡</summary>'+
-'<h2>'+w[3]+'</h2>'+
-'<p>詞性：'+w[4]+'</p>'+
-'<p>'+w[5]+'<br>'+w[6]+'</p>'+
-'</details>';
+if(p==="word"){
 
-function addButton(t,fn,color){
-var b=document.createElement("button");
-b.textContent=t;
-b.onclick=fn;
-if(color)b.style.background=color;
-box.appendChild(b);
-}
-
-addButton("🔊 發音",function(){
-speak(w[1]);
+var arr=items().filter(function(a){
+return a.level===l&&
+(!wordFilter||matches(a,"weak"));
 });
 
-box.appendChild(document.createElement("hr"));
-
-function save(s){
-progress[a.key]=s;
-try{
-localStorage.setItem(
-"jpProgress",JSON.stringify(progress)
-);
-}catch(e){
-alert("目前無法永久儲存紀錄");
-}
-if(matches(a,mode))pos++;
-render();
-}
-<script>
-(function(){
-
-function addWordNavigation(){
-
-if(page!=="word")return;
-
-var c=document.getElementById("content");
-
-if(c.querySelector(".word-nav-v061"))return;
-
-var arr=list();
-
-if(!arr || arr.length===0)return;
-
-var box=document.createElement("div");
-
-box.className="word-nav-v061";
-box.style.textAlign="center";
-box.style.marginTop="20px";
-box.style.padding="12px";
-box.style.borderTop="1px solid #ddd";
-
-var counter=document.createElement("p");
-
-counter.textContent=
-"學習進度："+(idx+1)+" / "+arr.length;
-
-counter.style.fontWeight="bold";
-
-box.appendChild(counter);
-
-function addButton(text,step){
-
-var b=document.createElement("button");
-
-b.type="button";
-b.textContent=text;
-b.style.margin="5px";
-b.style.minWidth="120px";
-
-b.onclick=function(){
-
-if(window.speechSynthesis){
-window.speechSynthesis.cancel();
-}
-
-idx=(idx+step+arr.length)%arr.length;
-
+button(c,wordFilter?"顯示全部":"只複習不熟悉",function(){
+wordFilter=!wordFilter;
+idx=0;
 show("word");
+});
 
+if(!arr.length){
+c.innerHTML+="<p>目前沒有待複習單字。</p>";
+return;
+}
+
+idx=(idx%arr.length+arr.length)%arr.length;
+
+var a=arr[idx];
+
+renderWordCard(
+c,a,idx,arr.length,
+
+function(s){
+saveProgress(a.key,s);
+if(!wordFilter||s==="不熟悉")idx++;
+show("word");
+},
+
+function(){
+idx--;
+show("word");
+},
+
+function(){
+idx++;
+show("word");
+}
+);
+
+return;
+}
+
+if(p==="review"){
+
+c.innerHTML="<h2>單字複習專區</h2>";
+
+var select=document.createElement("select");
+
+select.innerHTML=
+'<option value="all">全部等級</option>'+
+["N5","N4","N3","N2","N1"].map(function(x){
+return "<option>"+x+"</option>";
+}).join("");
+
+select.value=scope;
+
+select.onchange=function(){
+scope=select.value;
+pos=0;
+order=null;
+show("review");
 };
 
-box.appendChild(b);
+c.appendChild(select);
 
+var scoped=items().filter(function(a){
+return scope==="all"||scope===a.level;
+});
+
+Object.keys(labels).forEach(function(m){
+
+var count=scoped.filter(function(a){
+return matches(a,m);
+}).length;
+
+button(c,labels[m]+" ("+count+")",function(){
+openReview(m);
+},mode===m?"active":"");
+
+});
+
+var arr=filtered();
+
+if(!arr.length){
+c.innerHTML+="<hr><h3>目前沒有此類單字</h3>";
+return;
 }
 
-addButton("⬅ 上一個",-1);
-addButton("下一個 ➡",1);
+button(c,"🔀 隨機排序",function(){
 
-c.appendChild(box);
-
-}
-
-var observer=new MutationObserver(function(){
-addWordNavigation();
+order=items().map(function(a){
+return a.key;
 });
 
-observer.observe(
-document.getElementById("content"),
-{childList:true,subtree:true}
-);
-
-addWordNavigation();
-
-})();
-</script>
-addButton("不熟悉",function(){
-save("不熟悉");
-},"#f5d6d6");
-
-addButton("有印象",function(){
-save("有印象");
-},"#ffe5a8");
-
-addButton("已熟悉",function(){
-save("熟悉");
-},"#d3efda");
-
-box.appendChild(document.createElement("hr"));
-
-addButton("上一張",function(){
-pos--;render();
-});
-
-addButton("下一張",function(){
-pos++;render();
-});
-
-addButton("隨機排序",function(){
-order=items().map(function(x){
-return x.key;
-});
 for(var i=order.length-1;i>0;i--){
 var j=Math.floor(Math.random()*(i+1));
 var temp=order[i];
 order[i]=order[j];
 order[j]=temp;
 }
-pos=0;render();
-});
-}
 
-show=function(p){
-var level=document.getElementById("level");
-level.style.display=p==="review"?"none":"";
-if(p==="review"){
-render();
-return;
-}
-originalShow(p);
-if(p==="home"){
-var c=document.getElementById("content");
-var count=items().filter(function(x){
-return matches(x,"weak");
-}).length;
-var b=document.createElement("button");
-b.textContent="不熟悉單字複習 ("+count+")";
-b.style.background="#f5d6d6";
-b.onclick=function(){
-scope.value="all";
-openReview("weak");
-};
+pos=0;
+show("review");
+});
+
 c.appendChild(document.createElement("hr"));
-c.appendChild(b);
+
+pos=(pos%arr.length+arr.length)%arr.length;
+
+var a=arr[pos];
+
+renderWordCard(
+c,a,pos,arr.length,
+
+function(s){
+saveProgress(a.key,s);
+if(matches(a,mode))pos++;
+show("review");
+},
+
+function(){
+pos--;
+show("review");
+},
+
+function(){
+pos++;
+show("review");
 }
-};
-show("home");
-})();
-</script>
-<script>
-(function(){
-
-function playExample(text,rate){
-if(!window.speechSynthesis){
-alert("此瀏覽器不支援語音朗讀");
-return;
-}
-
-window.speechSynthesis.cancel();
-
-var u=new SpeechSynthesisUtterance(text);
-u.lang="ja-JP";
-u.rate=rate;
-u.pitch=1;
-u.volume=1;
-
-var voices=window.speechSynthesis.getVoices();
-
-var voice=voices.find(function(v){
-return v.lang.toLowerCase()==="ja-jp";
-});
-
-if(voice)u.voice=voice;
-
-window.speechSynthesis.speak(u);
-}
-
-function addExampleAudio(){
-
-if(page!=="word"&&page!=="review")return;
-
-var c=document.getElementById("content");
-var card=c.querySelector("details");
-var word=c.querySelector(".word");
-
-if(!card||!word)return;
-if(card.querySelector(".example-audio"))return;
-
-var selected=null;
-
-Object.keys(words).some(function(l){
-return words[l].some(function(w){
-if(w[0]===word.textContent.trim()){
-selected=w;
-return true;
-}
-return false;
-});
-});
-
-if(!selected)return;
-
-var sentence=selected[5];
-
-var area=document.createElement("div");
-area.className="example-audio";
-area.style.marginTop="15px";
-area.style.padding="12px";
-area.style.background="#edf3ee";
-area.style.borderRadius="12px";
-
-var title=document.createElement("strong");
-title.textContent="例句語音練習";
-area.appendChild(title);
-
-var row=document.createElement("div");
-
-function button(text,action){
-var b=document.createElement("button");
-b.textContent=text;
-b.type="button";
-b.onclick=action;
-row.appendChild(b);
-}
-
-button("🔊 例句朗讀",function(){
-playExample(sentence,1);
-});
-
-button("🐢 慢速朗讀",function(){
-playExample(sentence,0.65);
-});
-
-button("■ 停止播放",function(){
-if(window.speechSynthesis){
-window.speechSynthesis.cancel();
-}
-});
-
-area.appendChild(row);
-card.appendChild(area);
-}
-
-var observer=new MutationObserver(function(){
-addExampleAudio();
-});
-
-observer.observe(
-document.getElementById("content"),
-{childList:true,subtree:true}
 );
 
-addExampleAudio();
-
-})();
-</script>
-<script>
-(function(){
-
-function playGrammar(text,rate){
-
-if(!window.speechSynthesis){
-alert("此瀏覽器不支援語音朗讀");
 return;
 }
 
-window.speechSynthesis.cancel();
+if(p==="grammar"){
 
-var u=new SpeechSynthesisUtterance(text);
-u.lang="ja-JP";
-u.rate=rate;
-u.pitch=1;
-u.volume=1;
-
-var voices=window.speechSynthesis.getVoices();
-
-var voice=voices.find(function(v){
-return v.lang.toLowerCase()==="ja-jp";
-});
-
-if(voice)u.voice=voice;
-
-window.speechSynthesis.speak(u);
-}
-
-function renderGrammar(){
-
-if(page!=="grammar")return;
-
-var c=document.getElementById("content");
-var l=lv();
 var g=grammar[l];
 
-if(!g)return;
-
-if(c.querySelector(".grammar-audio-v5"))return;
-
-c.innerHTML="";
-
-var area=document.createElement("div");
-area.className="grammar-audio-v5";
-
-area.innerHTML=
+c.innerHTML=
 "<small>"+l+" 文法</small>"+
 "<h2>"+g[0]+"</h2>"+
 "<p><strong>意思：</strong>"+g[1]+"</p>"+
-"<hr>"+
-"<p><strong>接續方式：</strong>"+g[2]+"</p>"+
-"<h3>例句練習</h3>";
+"<p><strong>接續：</strong>"+g[2]+"</p>"+
+"<hr><h3>例句練習</h3>";
 
-function addExample(jp,cn,num){
+function addExample(jp,cn,n){
 
 var box=document.createElement("div");
-
-box.style.background="#edf3ee";
-box.style.padding="16px";
-box.style.borderRadius="12px";
-box.style.marginBottom="16px";
+box.className="example";
 
 box.innerHTML=
-"<small>例句 "+num+"</small>"+
+"<small>例句 "+n+"</small>"+
 "<p style='font-size:21px'>"+jp+"</p>"+
 "<p>"+cn+"</p>";
 
-function addButton(text,action){
+audioButtons(box,jp);
 
-var b=document.createElement("button");
-b.textContent=text;
-b.type="button";
-b.onclick=action;
-box.appendChild(b);
-
-}
-
-addButton("🔊 正常朗讀",function(){
-playGrammar(jp,1);
-});
-
-addButton("🐢 慢速朗讀",function(){
-playGrammar(jp,0.65);
-});
-
-addButton("⏹ 停止",function(){
-window.speechSynthesis.cancel();
-});
-
-area.appendChild(box);
-
+c.appendChild(box);
 }
 
 addExample(g[3],g[4],1);
@@ -654,53 +620,55 @@ note.innerHTML=
 "<hr><h3>注意事項</h3>"+
 "<p>"+g[7]+"</p>";
 
-area.appendChild(note);
+c.appendChild(note);
 
-c.appendChild(area);
-
-}
-
-var observer=new MutationObserver(function(){
-renderGrammar();
-});
-
-observer.observe(
-document.getElementById("content"),
-{childList:true,subtree:true}
-);
-
-renderGrammar();
-
-})();
-</script>
-<script src="./vocabulary.js"></script>
-<script>
-(function(){
-
-if(typeof extraWords==="undefined"){
-console.warn("Vocabulary database not loaded");
 return;
 }
 
-Object.keys(extraWords).forEach(function(l){
+if(p==="read"){
 
-if(!words[l])words[l]=[];
+var r=reading[l];
+var g=grammar[l];
 
-extraWords[l].forEach(function(w){
+c.innerHTML=
+"<small>"+l+" 閱讀</small>"+
+"<h2>"+r[0]+"</h2>"+
+"<p style='font-size:21px'>"+r[1]+"</p>";
 
-var exists=words[l].some(function(old){
-return old[0]===w[0]&&old[1]===w[1];
+var sentence=r[1].replace(/<[^>]*>/g,"");
+
+audioButtons(c,sentence);
+
+var explanation=document.createElement("div");
+
+explanation.innerHTML=
+"<hr><h3>重點文法</h3>"+
+"<p>"+g[0]+"："+g[1]+"</p>"+
+"<p>接續："+g[2]+"</p>"+
+"<details><summary>查看中文翻譯</summary>"+
+"<p>"+r[2]+"</p></details>";
+
+c.appendChild(explanation);
+
+var colors={
+N5:"#bde8c8",
+N4:"#bcdcff",
+N3:"#e0c7fa",
+N2:"#ffdaa8",
+N1:"#ffbcbc"
+};
+
+c.querySelectorAll("mark").forEach(function(m){
+m.style.background=colors[l];
 });
 
-if(!exists){
-words[l].push(w);
+return;
 }
 
-});
+}
 
-});
+show("home");
 
-show(page);
-
-})();
 </script>
+</body>
+</html>
