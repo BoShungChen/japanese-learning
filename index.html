@@ -124,9 +124,10 @@ padding:20px
 
 </main>
 
-<footer>日語進階 V0.6.2</footer>
+<footer>日語進階 V0.7.0</footer>
 
 <script src="./vocabulary.js"></script>
+<script src="./conjugation.js"></script>
 
 <script>
 
@@ -365,6 +366,11 @@ example.innerHTML=
 audioButtons(example,w[5]);
 
 details.appendChild(example);
+
+if(typeof renderConjugation==="function"){
+    renderConjugation(details,w);
+}
+
 parent.appendChild(details);
 
 parent.appendChild(document.createElement("hr"));
