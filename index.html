@@ -368,3 +368,110 @@ c.appendChild(b);
 show("home");
 })();
 </script>
+<script>
+(function(){
+
+function playExample(text,rate){
+if(!window.speechSynthesis){
+alert("此瀏覽器不支援語音朗讀");
+return;
+}
+
+window.speechSynthesis.cancel();
+
+var u=new SpeechSynthesisUtterance(text);
+u.lang="ja-JP";
+u.rate=rate;
+u.pitch=1;
+u.volume=1;
+
+var voices=window.speechSynthesis.getVoices();
+
+var voice=voices.find(function(v){
+return v.lang.toLowerCase()==="ja-jp";
+});
+
+if(voice)u.voice=voice;
+
+window.speechSynthesis.speak(u);
+}
+
+function addExampleAudio(){
+
+if(page!=="word"&&page!=="review")return;
+
+var c=document.getElementById("content");
+var card=c.querySelector("details");
+var word=c.querySelector(".word");
+
+if(!card||!word)return;
+if(card.querySelector(".example-audio"))return;
+
+var selected=null;
+
+Object.keys(words).some(function(l){
+return words[l].some(function(w){
+if(w[0]===word.textContent.trim()){
+selected=w;
+return true;
+}
+return false;
+});
+});
+
+if(!selected)return;
+
+var sentence=selected[5];
+
+var area=document.createElement("div");
+area.className="example-audio";
+area.style.marginTop="15px";
+area.style.padding="12px";
+area.style.background="#edf3ee";
+area.style.borderRadius="12px";
+
+var title=document.createElement("strong");
+title.textContent="例句語音練習";
+area.appendChild(title);
+
+var row=document.createElement("div");
+
+function button(text,action){
+var b=document.createElement("button");
+b.textContent=text;
+b.type="button";
+b.onclick=action;
+row.appendChild(b);
+}
+
+button("🔊 例句朗讀",function(){
+playExample(sentence,1);
+});
+
+button("🐢 慢速朗讀",function(){
+playExample(sentence,0.65);
+});
+
+button("■ 停止播放",function(){
+if(window.speechSynthesis){
+window.speechSynthesis.cancel();
+}
+});
+
+area.appendChild(row);
+card.appendChild(area);
+}
+
+var observer=new MutationObserver(function(){
+addExampleAudio();
+});
+
+observer.observe(
+document.getElementById("content"),
+{childList:true,subtree:true}
+);
+
+addExampleAudio();
+
+})();
+</script>
