@@ -142,11 +142,27 @@ function renderConjugation(parent,w){
 
     if(!forms)return;
 
+    var usage = {
+        "辭書形":"動詞原形，用於字典、普通體及文法接續。",
+        "ます形":"禮貌表達，用於正式場合、工作及日常禮貌對話。",
+        "ない形":"表示否定、不做某個動作。",
+        "て形":"連接動作、提出請求、表示持續狀態等。",
+        "た形":"表示過去發生或已完成的動作。",
+        "可能形":"表示能力或某個動作可以實現。",
+        "意向形":"表示自己的意願、打算或邀請他人一起行動。",
+        "命令形":"表示強烈命令，語氣較直接。",
+        "禁止形":"表示禁止進行某個動作，語氣較強烈。",
+        "條件形":"表示假設條件，相當於如果……的話。",
+        "被動形":"表示受到他人的動作或行為影響。",
+        "使役形":"表示讓、要求或允許某人做某件事。",
+        "使役被動形":"表示被要求或被迫做某件事。"
+    };
+
     var box = document.createElement("details");
 
     var title = document.createElement("summary");
 
-    title.textContent = "📘 查看動詞活用變化";
+    title.textContent = "📘 動詞活用變化與用途";
     title.style.fontWeight = "bold";
 
     box.appendChild(title);
@@ -156,6 +172,24 @@ function renderConjugation(parent,w){
     table.style.width = "100%";
     table.style.borderCollapse = "collapse";
     table.style.marginTop = "12px";
+    table.style.fontSize = "14px";
+
+    var header = document.createElement("tr");
+
+    ["活用形","日文","用途","發音"].forEach(function(text){
+
+        var th = document.createElement("th");
+
+        th.textContent = text;
+        th.style.background = "#21463b";
+        th.style.color = "white";
+        th.style.padding = "8px 4px";
+
+        header.appendChild(th);
+
+    });
+
+    table.appendChild(header);
 
     Object.keys(forms).forEach(function(name){
 
@@ -164,34 +198,61 @@ function renderConjugation(parent,w){
         var td1 = document.createElement("td");
         var td2 = document.createElement("td");
         var td3 = document.createElement("td");
+        var td4 = document.createElement("td");
 
         td1.textContent = name;
         td2.textContent = forms[name];
+        td3.textContent = usage[name] || "";
 
-        [td1,td2,td3].forEach(function(td){
-            td.style.padding = "8px 4px";
-            td.style.borderBottom = "1px solid #ddd";
-        });
+        td1.style.fontWeight = "bold";
+        td1.style.whiteSpace = "nowrap";
 
         td2.style.fontWeight = "bold";
+        td2.style.color = "#21463b";
+        td2.lang = "ja";
 
-        button(td3,"🔊",function(){
-            speak(forms[name],0.8);
+        td3.style.fontSize = "13px";
+
+        [td1,td2,td3,td4].forEach(function(td){
+
+            td.style.padding = "10px 4px";
+            td.style.borderBottom = "1px solid #ddd";
+            td.style.verticalAlign = "middle";
+
         });
+
+        var audio = button(td4,"🔊",function(){
+
+            speak(forms[name],0.8);
+
+        });
+
+        audio.style.padding = "8px";
+        audio.style.margin = "0";
 
         tr.appendChild(td1);
         tr.appendChild(td2);
         tr.appendChild(td3);
+        tr.appendChild(td4);
 
         table.appendChild(tr);
+
     });
 
-    box.appendChild(table);
+    var wrapper = document.createElement("div");
 
-    var note = document.createElement("small");
+    wrapper.style.overflowX = "auto";
+    wrapper.appendChild(table);
+
+    box.appendChild(wrapper);
+
+    var note = document.createElement("p");
+
+    note.style.fontSize = "12px";
+    note.style.color = "#64756e";
 
     note.textContent =
-        "活用表依照詞性自動產生，部分特殊動詞及語意限制需另外確認。";
+    "※ 活用表依照詞性自動產生，部分特殊動詞及語意限制需另外確認。命令形及禁止形的語氣較強烈，使用時請注意場合。";
 
     box.appendChild(note);
 
