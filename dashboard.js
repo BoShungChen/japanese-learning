@@ -225,7 +225,9 @@ var learningPages=[
 "mistakePlay",
 "priorityCard",
 "adjectiveCard",
-"adjectiveQuiz"
+"adjectiveQuiz",
+"verbPairCard",
+"verbPairQuiz"
 
 ];
 
