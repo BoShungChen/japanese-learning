@@ -229,7 +229,9 @@ var learningPages=[
 "verbPairCard",
 "verbPairQuiz",
 "mockExam",
-"mockOverview"
+"mockOverview",
+"keigoCard",
+"keigoQuiz"
 
 ];
 
