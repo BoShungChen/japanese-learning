@@ -20,7 +20,8 @@ return [
 "word",
 "review",
 "srs",
-"searchCard"
+"searchCard",
+"priorityCard"
 ].includes(page);
 
 }
