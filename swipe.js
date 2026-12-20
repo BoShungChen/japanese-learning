@@ -17,11 +17,14 @@ var tracking=false;
 function isWordPage(){
 
 return [
+
 "word",
 "review",
 "srs",
 "searchCard",
-"priorityCard"
+"priorityCard",
+"adjectiveCard"
+
 ].includes(page);
 
 }
