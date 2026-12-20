@@ -11,12 +11,16 @@ const FILES = [
 "./index.html",
 "./manifest.json",
 "./icon.svg",
+
 "./vocabulary.js",
 "./conjugation.js",
+
 "./grammar.js",
 "./grammar-ui.js",
+
 "./reading.js",
 "./reading-ui.js",
+
 "./srs.js",
 "./swipe.js",
 "./search.js",
@@ -33,7 +37,9 @@ const FILES = [
 "./particle.js",
 "./counters.js",
 "./onomatopoeia.js",
-"./idioms.js"
+"./idioms.js",
+"./database.js"
+
 ];
 
 const ASSETS = FILES.map(
