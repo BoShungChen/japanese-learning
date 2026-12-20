@@ -214,6 +214,7 @@ var lastActive=Date.now();
 var lastTick=Date.now();
 
 var learningPages=[
+
 "word",
 "review",
 "srs",
@@ -221,7 +222,11 @@ var learningPages=[
 "grammar",
 "read",
 "quizPlay",
-"mistakePlay"
+"mistakePlay",
+"priorityCard",
+"adjectiveCard",
+"adjectiveQuiz"
+
 ];
 
 function active(){
