@@ -33,40 +33,48 @@ alert("目前無法儲存智能複習紀錄");
 
 function updateSRS(key,status){
 
+var normalized={
+
+"不熟悉":"weak",
+"有印象":"middle",
+"熟悉":"known",
+"已熟悉":"known",
+"weak":"weak",
+"middle":"middle",
+"known":"known"
+
+}[status];
+
+if(!normalized)return;
+
 var now=Date.now();
 
 var old=srsData[key]||{
+
 reviews:0,
 streak:0,
 last:0,
 due:0
+
 };
 
 old.reviews=(old.reviews||0)+1;
-
 old.last=now;
-
 old.status=status;
 
 var next=new Date(now);
 
-if(status==="不熟悉"){
-
-old.streak=0;
-
-next.setDate(next.getDate()+1);
-
-}else if(status==="有印象"){
-
-old.streak=0;
-
-next.setDate(next.getDate()+1);
-
-}else if(status==="熟悉"){
+if(normalized==="known"){
 
 old.streak=(old.streak||0)+1;
 
 next.setDate(next.getDate()+7);
+
+}else{
+
+old.streak=0;
+
+next.setDate(next.getDate()+1);
 
 }
 
