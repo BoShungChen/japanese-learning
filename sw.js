@@ -1,4 +1,4 @@
-const VERSION = "1.8.0";
+const VERSION = "1.9.0";
 
 const CACHE_NAME =
 "japanese-learning-" + VERSION;
@@ -26,8 +26,8 @@ const FILES = [
 "./priority.js",
 "./backup.js",
 "./pwa.js",
-"./adjective.js"
-
+"./adjective.js",
+"./transitive.js"
 ];
 
 const ASSETS = FILES.map(
