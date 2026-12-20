@@ -227,7 +227,9 @@ var learningPages=[
 "adjectiveCard",
 "adjectiveQuiz",
 "verbPairCard",
-"verbPairQuiz"
+"verbPairQuiz",
+"mockExam",
+"mockOverview"
 
 ];
 
