@@ -4,6 +4,8 @@ var version="1.6.0";
 
 var backupKeys={
 
+jpCounterProgress:"數字及量詞學習紀錄",
+
 jpParticleProgress:"助詞學習紀錄",
 
 jpKeigoProgress:"敬語學習紀錄",
