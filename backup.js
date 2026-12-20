@@ -361,7 +361,7 @@ backupKeys[key]+" 無法解析。"
 
 }
 
-if(key==="jpQuizHistory"){
+if(key==="jpQuizHistory"||key==="jpMockExamHistory"){
 
 if(!Array.isArray(decoded)){
 
