@@ -236,7 +236,10 @@ var learningPages=[
 "particleQuiz",
 "counterCard",
 "counterQuiz",
-"numberConverter"
+"numberConverter",
+"onomatopoeiaCard",
+"onomatopoeiaQuiz",
+"onomatopoeiaCompare"
 
 ];
 
