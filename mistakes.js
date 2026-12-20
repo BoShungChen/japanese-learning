@@ -33,6 +33,9 @@ status:"pending"
 };
 
 var types={
+
+adjective:"形容詞活用",
+
 jp:"日文選中文",
 cn:"中文選日文",
 kana:"漢字選假名",
