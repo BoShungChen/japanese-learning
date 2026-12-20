@@ -16,7 +16,12 @@ var tracking=false;
 
 function isWordPage(){
 
-return ["word","review","srs"].includes(page);
+return [
+"word",
+"review",
+"srs",
+"searchCard"
+].includes(page);
 
 }
 
