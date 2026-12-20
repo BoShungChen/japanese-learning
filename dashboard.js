@@ -233,7 +233,10 @@ var learningPages=[
 "keigoCard",
 "keigoQuiz",
 "particleCard",
-"particleQuiz"
+"particleQuiz",
+"counterCard",
+"counterQuiz",
+"numberConverter"
 
 ];
 
