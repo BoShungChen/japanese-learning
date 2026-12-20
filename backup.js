@@ -377,7 +377,9 @@ if(
 !validNumber(r.total)||
 !validNumber(r.correct)||
 r.correct>r.total||
-!Array.isArray(r.answers)
+!Array.isArray(
+key==="jpMockExamHistory"?r.details:r.answers
+)
 ){
 
 throw new Error("測驗紀錄內容錯誤。");
