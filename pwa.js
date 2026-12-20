@@ -1,6 +1,6 @@
 (function(){
 
-var version="2.6.0";
+var version="2.6.8";
 
 var registration=null;
 
@@ -673,7 +673,7 @@ if(footer){
 
 footer.textContent=
 
-"日語進階 V2.6.0";
+"日語進階 V2.6.8";
 
 }
 
