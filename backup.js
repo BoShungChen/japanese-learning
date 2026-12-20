@@ -4,6 +4,8 @@ var version="1.6.0";
 
 var backupKeys={
 
+jpIdiomProgress:"慣用語及固定搭配學習紀錄",
+
 jpOnomatopoeiaProgress:"擬聲詞及擬態詞學習紀錄",
 
 jpCounterProgress:"數字及量詞學習紀錄",
