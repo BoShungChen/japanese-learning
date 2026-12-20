@@ -4,6 +4,8 @@ var version="1.6.0";
 
 var backupKeys={
 
+jpMockExamHistory:"JLPT 模擬考試紀錄",
+
 jpVerbPairs:"自他動詞學習紀錄",
 
 jpProgress:"單字學習紀錄",
