@@ -4,6 +4,8 @@ var version="1.6.0";
 
 var backupKeys={
 
+jpVerbPairs:"自他動詞學習紀錄",
+
 jpProgress:"單字學習紀錄",
 
 jpSRS:"智能複習紀錄",
