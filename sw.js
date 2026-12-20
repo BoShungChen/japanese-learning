@@ -1,4 +1,4 @@
-const VERSION = "2.4.0";
+const VERSION = "2.5.0";
 
 const CACHE_NAME =
 "japanese-learning-" + VERSION;
@@ -32,7 +32,8 @@ const FILES = [
 "./keigo.js",
 "./particle.js",
 "./counters.js",
-"./onomatopoeia.js"
+"./onomatopoeia.js",
+"./idioms.js"
 ];
 
 const ASSETS = FILES.map(
