@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "日語進階｜日本語マスター",
+  "short_name": "日語進階",
+  "description": "JLPT N5至N1日文單字、文法、閱讀及測驗學習系統",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f2eb",
+  "theme_color": "#21463b",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
