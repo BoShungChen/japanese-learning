@@ -239,7 +239,9 @@ var learningPages=[
 "numberConverter",
 "onomatopoeiaCard",
 "onomatopoeiaQuiz",
-"onomatopoeiaCompare"
+"onomatopoeiaCompare",
+"idiomCard",
+"idiomQuiz"
 
 ];
 
