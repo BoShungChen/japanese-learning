@@ -1313,7 +1313,7 @@ var footer=document.querySelector("footer");
 
 if(footer){
 
-footer.textContent="日語進階 V2.6.0";
+footer.textContent="日語進階 V2.6.8";
 
 }
 
