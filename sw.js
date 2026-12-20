@@ -1,4 +1,4 @@
-const VERSION = "2.0.0";
+const VERSION = "2.1.0";
 
 const CACHE_NAME =
 "japanese-learning-" + VERSION;
@@ -28,7 +28,8 @@ const FILES = [
 "./pwa.js",
 "./adjective.js",
 "./transitive.js",
-"./mockexam.js"
+"./mockexam.js",
+"./keigo.js"
 ];
 
 const ASSETS = FILES.map(
