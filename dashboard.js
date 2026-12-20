@@ -231,7 +231,9 @@ var learningPages=[
 "mockExam",
 "mockOverview",
 "keigoCard",
-"keigoQuiz"
+"keigoQuiz",
+"particleCard",
+"particleQuiz"
 
 ];
 
