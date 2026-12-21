@@ -1,4 +1,4 @@
-const VERSION = "2.7.6";
+const VERSION = "2.7.8";
 
 const CACHE_NAME =
 "japanese-learning-" + VERSION;
@@ -41,7 +41,8 @@ const FILES = [
 "./database.js",
 "./grammar-quality.js",
 "./grammar-compare.js",
-"./grammar-srs.js"
+"./grammar-srs.js",
+"./grammar-quiz.js"
 
 ];
 
