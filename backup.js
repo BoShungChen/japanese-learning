@@ -4,6 +4,10 @@ var version="1.6.0";
 
 var backupKeys={
 
+jpGrammarCompareProgress:"相似文法比較學習紀錄",
+
+jpGrammarSRS:"文法智能複習紀錄",
+
 jpIdiomProgress:"慣用語及固定搭配學習紀錄",
 
 jpOnomatopoeiaProgress:"擬聲詞及擬態詞學習紀錄",
