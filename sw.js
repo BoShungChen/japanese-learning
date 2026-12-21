@@ -40,7 +40,8 @@ const FILES = [
 "./idioms.js",
 "./database.js",
 "./grammar-quality.js",
-"./grammar-compare.js"
+"./grammar-compare.js",
+"./grammar-srs.js"
 
 ];
 
