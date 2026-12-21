@@ -1,8 +1,12 @@
 (function(){
 
-var version="2.7.9";
+var version="2.8.0";
 
 var backupKeys={
+
+jpReadingSettings:"閱讀介面及個人設定",
+
+jpIdiomProgress:"慣用語及固定搭配學習紀錄",
 
 jpGrammarCompareProgress:"相似文法比較學習紀錄",
 
@@ -10,7 +14,7 @@ jpGrammarSRS:"文法智能複習紀錄",
 
 jpGrammarQuizHistory:"文法專項測驗歷史紀錄",
 
-jpIdiomProgress:"慣用語及固定搭配學習紀錄",
+jpGrammarMistakes:"文法錯題本及弱點分析",
 
 jpOnomatopoeiaProgress:"擬聲詞及擬態詞學習紀錄",
 
