@@ -4,7 +4,7 @@
 
 "use strict";
 
-var version="2.6.9";
+var version="2.7.6";
 
 var levels=["N5","N4","N3","N2","N1"];
 
@@ -1545,7 +1545,7 @@ var footer=document.querySelector("footer");
 
 if(footer){
 
-footer.textContent="日語進階 V2.6.9";
+footer.textContent="日語進階 V2.7.6";
 
 }
 
