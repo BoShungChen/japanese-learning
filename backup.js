@@ -1,6 +1,6 @@
 (function(){
 
-var version="1.6.0";
+var version="2.7.9";
 
 var backupKeys={
 
