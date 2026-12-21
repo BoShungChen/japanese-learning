@@ -119,6 +119,8 @@ value.trim().length>0;
 
 function getGrammar(){
 
+loadRecords();
+
 var result=[];
 
 var seen=new Set();
