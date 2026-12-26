@@ -4,7 +4,7 @@
 
 "use strict";
 
-var VERSION="2.8.0";
+var VERSION="2.8.3";
 var LEVELS=["N5","N4","N3","N2","N1"];
 
 var STORAGE="jpReadingSettings";
