@@ -44,7 +44,8 @@ const FILES = [
 "./grammar-srs.js",
 "./grammar-quiz.js",
 "./grammar-mistakes.js",
-"./reading-enhance.js"
+"./reading-enhance.js",
+"./reading-quality.js"
 
 ];
 
