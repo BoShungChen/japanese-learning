@@ -1,4 +1,4 @@
-const VERSION = "2.8.0";
+const VERSION = "2.8.3";
 
 const CACHE_NAME =
 "japanese-learning-" + VERSION;
