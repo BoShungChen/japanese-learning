@@ -33491,3 +33491,10386 @@ technologyReport
 }
 
 })();
+/* V2.8.3.7.1 N3 Health Reading Batch 1 */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.7.1";
+
+function article(id,title,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:"健康生活",
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-145 健康檢查的重要性
+// ====================
+
+article("145","健康診断の重要性",[
+
+["健康な生活を続けるためには、自分の体の状態を知ることが大切です。","為了維持健康生活，了解自己的身體狀態相當重要。"],
+
+["自覚症状がない<mark data-level='N3'>からといって</mark>、体に問題がないとは限りません。","不能僅因沒有自覺症狀，就認定身體沒有問題。"],
+
+["健康診断は、病気の早期発見や健康状態の把握に役立ちます。","健康檢查有助於及早發現疾病及掌握健康狀態。"],
+
+["年齢や生活習慣<mark data-level='N3'>によって</mark>、必要な検査項目は異なります。","依照年齡及生活習慣，所需檢查項目有所不同。"],
+
+["検査結果を確認する<mark data-level='N2'>上で</mark>、過去の結果と比較することも重要です。","確認檢查結果時，與過去的結果進行比較也很重要。"],
+
+["検査の数値が基準範囲内であれば、絶対に病気にならない<mark data-level='N3'>というわけではありません</mark>。","檢查數值在標準範圍內，並不代表絕對不會生病。"],
+
+["気になる結果があった場合には、自己判断せず、医師に相談することが望ましいです。","若有令人擔心的檢查結果，宜避免自行判斷，並向醫師諮詢。"],
+
+["定期的に検査を受ける<mark data-level='N3'>ことによって</mark>、体の変化に気づくきっかけが得られます。","藉由定期接受檢查，可以獲得察覺身體變化的機會。"],
+
+["健康診断<mark data-level='N2'>に加えて</mark>、日頃の食事や運動にも気を配る必要があります。","除了健康檢查之外，也需要留意平時的飲食及運動。"],
+
+["健康診断を自分の生活を見直す機会として活用することが大切です。","將健康檢查作為重新檢視生活的機會相當重要。"]
+
+],[
+
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～というわけではありません","並不代表……","普通形＋というわけではありません"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"]
+
+],[
+
+["健康診断","けんこうしんだん","kenkoushindan","健康檢查","名詞"],
+["自覚症状","じかくしょうじょう","jikakushoujou","自覺症狀","名詞"],
+["早期発見","そうきはっけん","soukihakken","及早發現","名詞"],
+["把握","はあく","haaku","掌握","名詞・サ變他動詞"],
+["検査項目","けんさこうもく","kensakoumoku","檢查項目","名詞"],
+["数値","すうち","suuchi","數值","名詞"],
+["基準範囲","きじゅんはんい","kijunhani","標準範圍","名詞"],
+["自己判断","じこはんだん","jikohandan","自行判斷","名詞"],
+["日頃","ひごろ","higoro","平時、平日","名詞・副詞"],
+["見直す","みなおす","minaosu","重新檢視","五段他動詞"]
+
+],[
+
+["健康診断は何に役立ちますか。",["病気の早期発見や健康状態の把握","すべての病気を治すこと","年齢を若くすること","運動を不要にすること"],0,"健康檢查有助於及早發現疾病及掌握健康狀態。"],
+
+["気になる検査結果があった場合、どうすることが望ましいですか。",["検査結果を捨てる","自分だけで病気を判断する","医師に相談する","何も確認しない"],2,"有令人擔心的檢查結果時，宜向醫師諮詢。"],
+
+["本文で述べられている健康診断の活用方法は何ですか。",["食事をやめる機会にする","生活を見直す機会にする","運動を避ける理由にする","過去の記録を削除する"],1,"應將健康檢查作為重新檢視生活習慣的機會。"]
+
+]),
+
+// ====================
+// N3-146 均衡的飲食生活
+// ====================
+
+article("146","バランスの取れた食生活",[
+
+["私たちの体は、毎日の食事からさまざまな栄養素を取り入れています。","我們的身體從每天的飲食中攝取各種營養素。"],
+
+["健康を維持する<mark data-level='N2'>上で</mark>、栄養のバランスを考えることが重要です。","維持健康時，考量營養均衡相當重要。"],
+
+["特定の食品が健康に良い<mark data-level='N3'>からといって</mark>、それだけを食べればよいとは限りません。","不能僅因某種食品有益健康，就認定只吃該食品即可。"],
+
+["野菜や果物<mark data-level='N2'>に加えて</mark>、主食やたんぱく質を含む食品も適切に取り入れる必要があります。","除了蔬菜水果之外，也需要適當攝取主食及含有蛋白質的食品。"],
+
+["必要なエネルギー量は、年齢や活動量<mark data-level='N3'>によって</mark>異なります。","所需能量會依照年齡及活動量而有所不同。"],
+
+["忙しい生活が続く<mark data-level='N3'>につれて</mark>、食事の内容が偏ってしまう人もいます。","隨著忙碌生活持續，有些人的飲食內容也逐漸失衡。"],
+
+["外食を利用する場合でも、料理の組み合わせを工夫することができます。","即使在外用餐，也可以在餐點搭配上多加用心。"],
+
+["食品の栄養表示を確認する<mark data-level='N3'>ことによって</mark>、食事の内容を把握しやすくなります。","藉由確認食品營養標示，可以更容易掌握飲食內容。"],
+
+["無理な食事制限ではなく、長く続けられる食習慣を考えることが大切です。","重要的不是勉強限制飲食，而是思考能夠長期維持的飲食習慣。"],
+
+["毎日の小さな工夫が、健康的な食生活につながります。","每天的小小調整，有助於建立健康的飲食生活。"]
+
+],[
+
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["栄養素","えいようそ","eiyouso","營養素","名詞"],
+["維持","いじ","iji","維持","名詞・サ變他動詞"],
+["主食","しゅしょく","shushoku","主食","名詞"],
+["たんぱく質","たんぱくしつ","tanpakushitsu","蛋白質","名詞"],
+["活動量","かつどうりょう","katsudouryou","活動量","名詞"],
+["偏る","かたよる","katayoru","偏向、失衡","五段自動詞"],
+["外食","がいしょく","gaishoku","外食","名詞・サ變自動詞"],
+["栄養表示","えいようひょうじ","eiyouhyouji","營養標示","名詞"],
+["食事制限","しょくじせいげん","shokujiseigen","飲食限制","名詞"],
+["食習慣","しょくしゅうかん","shokushuukan","飲食習慣","名詞"]
+
+],[
+
+["必要なエネルギー量は何によって異なりますか。",["食品の色","住んでいる町の名前","食器の大きさだけ","年齢や活動量"],3,"所需能量會依照年齡及活動量而有所不同。"],
+
+["食品の栄養表示を確認する利点は何ですか。",["食事の内容を把握しやすくなる","すべての食品が安くなる","料理をする必要がなくなる","栄養素が自動的に増える"],0,"營養標示有助於掌握食品及飲食內容。"],
+
+["本文ではどのような食習慣が大切だと述べていますか。",["特定の食品だけを食べる習慣","長く続けられる健康的な食習慣","毎日食事を抜く習慣","栄養表示を無視する習慣"],1,"應建立均衡且能長期維持的飲食習慣。"]
+
+]),
+
+// ====================
+// N3-147 運動與健康管理
+// ====================
+
+article("147","運動と健康管理",[
+
+["適度な運動は、健康的な生活を送るための重要な要素の一つです。","適度運動是維持健康生活的重要因素之一。"],
+
+["運動には、体力の維持だけでなく、気分転換などの利点もあります。","運動不僅有助於維持體力，也具有轉換心情等好處。"],
+
+["年齢や体力<mark data-level='N2'>に応じて</mark>、自分に合った運動を選ぶことが大切です。","依照年齡及體力，選擇適合自己的運動相當重要。"],
+
+["運動時間が長い<mark data-level='N3'>からといって</mark>、必ずしも効果が高くなるとは限りません。","不能僅因運動時間較長，就認定效果一定比較好。"],
+
+["運動を続ける<mark data-level='N2'>上で</mark>、無理のない目標を設定することが役立ちます。","持續運動時，設定不會造成過度負擔的目標有所幫助。"],
+
+["特別な設備がなければ運動できない<mark data-level='N3'>わけではありません</mark>。","並不是沒有特殊設備就無法運動。"],
+
+["散歩や日常生活の中で体を動かすことも、活動量を増やす方法の一つです。","散步及在日常生活中活動身體，也是增加活動量的方法之一。"],
+
+["運動を習慣にする<mark data-level='N3'>ことによって</mark>、健康管理への意識も高まりやすくなります。","藉由養成運動習慣，也更容易提升健康管理意識。"],
+
+["運動<mark data-level='N2'>に加えて</mark>、十分な休息を取ることも忘れてはいけません。","除了運動之外，也不能忘記充分休息。"],
+
+["自分の体調を確認しながら、長く続けられる運動習慣を身につけることが重要です。","一邊確認自己的身體狀況，一邊養成能長期維持的運動習慣相當重要。"]
+
+],[
+
+["N2","～に応じて","依照不同條件而調整","名詞＋に応じて"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～わけではありません","並不是……","普通形＋わけではありません"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"]
+
+],[
+
+["適度","てきど","tekido","適度","な形容詞"],
+["体力","たいりょく","tairyoku","體力","名詞"],
+["気分転換","きぶんてんかん","kibuntenkan","轉換心情","名詞"],
+["効果","こうか","kouka","效果","名詞"],
+["目標","もくひょう","mokuhyou","目標","名詞"],
+["設定","せってい","settei","設定","名詞・サ變他動詞"],
+["設備","せつび","setsubi","設備","名詞"],
+["意識","いしき","ishiki","意識","名詞・サ變他動詞"],
+["休息","きゅうそく","kyuusoku","休息","名詞・サ變自動詞"],
+["体調","たいちょう","taichou","身體狀況","名詞"]
+
+],[
+
+["運動を選ぶ際に考えるべきことは何ですか。",["運動着の色だけ","設備の価格だけ","自分の年齢や体力","友人の名前"],2,"應依照自身年齡及體力選擇適合的運動。"],
+
+["特別な設備がない場合、本文では何ができると述べていますか。",["散歩などで体を動かすこと","一日中寝ること","食事をすべてやめること","運動を永久に諦めること"],0,"散步及日常活動也能增加活動量。"],
+
+["運動に加えて大切なことは何ですか。",["毎日運動時間を増やすこと","体調を無視すること","休息を減らすこと","十分な休息を取ること"],3,"運動之外，也需要充分休息。"]
+
+]),
+
+// ====================
+// N3-148 睡眠與身體恢復
+// ====================
+
+article("148","睡眠と体の回復",[
+
+["睡眠は、心と体の健康を維持するために欠かせないものです。","睡眠是維持身心健康不可或缺的一環。"],
+
+["十分な睡眠を取ることは、疲労からの回復や集中力の維持に役立ちます。","充分睡眠有助於從疲勞中恢復及維持專注力。"],
+
+["必要な睡眠時間は、年齢や個人の体質<mark data-level='N3'>によって</mark>異なります。","所需睡眠時間會依照年齡及個人體質而有所不同。"],
+
+["長時間眠った<mark data-level='N3'>からといって</mark>、必ずしも十分に休めたとは限りません。","不能僅因睡眠時間較長，就認定一定獲得充分休息。"],
+
+["睡眠時間<mark data-level='N2'>に加えて</mark>、睡眠の質にも注意を向けることが大切です。","除了睡眠時間之外，留意睡眠品質也相當重要。"],
+
+["生活のリズムが乱れる<mark data-level='N3'>につれて</mark>、寝つきが悪くなる人もいます。","隨著生活作息變得混亂，有些人也逐漸變得難以入睡。"],
+
+["睡眠環境を整える<mark data-level='N2'>上で</mark>、部屋の明るさや温度などを考えることも役立ちます。","改善睡眠環境時，考量房間亮度及溫度等因素也有所幫助。"],
+
+["毎日の生活習慣を見直す<mark data-level='N3'>ことによって</mark>、睡眠に影響する要因に気づくことがあります。","藉由重新檢視每天的生活習慣，有時可以察覺影響睡眠的因素。"],
+
+["睡眠に関する悩みが長く続く場合には、医療機関に相談することも大切です。","睡眠相關困擾長期持續時，向醫療機構諮詢也很重要。"],
+
+["睡眠を単なる休憩ではなく、健康管理の一部として考える必要があります。","應將睡眠視為健康管理的一部分，而不只是單純休息。"]
+
+],[
+
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["睡眠","すいみん","suimin","睡眠","名詞"],
+["疲労","ひろう","hirou","疲勞","名詞・サ變自動詞"],
+["回復","かいふく","kaifuku","恢復","名詞・サ變自他動詞"],
+["集中力","しゅうちゅうりょく","shuuchuuryoku","專注力","名詞"],
+["体質","たいしつ","taishitsu","體質","名詞"],
+["乱れる","みだれる","midareru","混亂、失調","一段自動詞"],
+["寝つき","ねつき","netsuki","入睡情況","名詞"],
+["整える","ととのえる","totonoeru","整理、調整","一段他動詞"],
+["要因","よういん","youin","因素","名詞"],
+["医療機関","いりょうきかん","iryoukikan","醫療機構","名詞"]
+
+],[
+
+["睡眠時間に加えて注意すべきことは何ですか。",["寝具の価格だけ","睡眠の質","部屋の広さだけ","時計の種類"],1,"除了睡眠時間，也應留意睡眠品質。"],
+
+["睡眠に関する悩みが長く続く場合、どうすることが大切ですか。",["悩みを無視する","睡眠時間を必ず減らす","医療機関に相談する","毎日徹夜する"],2,"睡眠困擾長期持續時，可向醫療機構諮詢。"],
+
+["本文では睡眠をどのように考えるべきだと述べていますか。",["健康管理の一部","時間の無駄","運動の代わり","仕事の一部だけ"],0,"睡眠應被視為健康管理的一部分。"]
+
+]),
+
+// ====================
+// N3-149 預防生活習慣病
+// ====================
+
+article("149","生活習慣病を予防する",[
+
+["生活習慣病とは、食事や運動などの生活習慣が発症や進行に関係する病気のことです。","生活習慣病是指飲食、運動等生活習慣與發病及病情進展有關的疾病。"],
+
+["生活習慣病の発症には、生活習慣以外の要因も関係しています。","生活習慣病的發生也與生活習慣以外的因素有關。"],
+
+["若い<mark data-level='N3'>からといって</mark>、健康管理が必要ないとは限りません。","不能僅因年輕，就認定不需要健康管理。"],
+
+["健康的な生活を送る<mark data-level='N2'>上で</mark>、毎日の習慣を見直すことが重要です。","維持健康生活時，重新檢視每天的習慣相當重要。"],
+
+["食生活の改善<mark data-level='N2'>に加えて</mark>、適度な運動や十分な睡眠も大切です。","除了改善飲食生活之外，適度運動及充分睡眠也很重要。"],
+
+["年齢や健康状態<mark data-level='N2'>に応じて</mark>、必要な健康管理の方法は異なります。","依照年齡及健康狀態，所需健康管理方式有所不同。"],
+
+["健康的な生活を心がければ、すべての病気を防げる<mark data-level='N3'>わけではありません</mark>。","並不是只要留意健康生活，就能預防所有疾病。"],
+
+["しかし、日々の習慣を改善する<mark data-level='N3'>ことによって</mark>、一部の病気のリスクを減らせる可能性があります。","然而，藉由改善每天的生活習慣，有可能降低部分疾病的風險。"],
+
+["定期的な健康診断や医師への相談も、健康管理に役立ちます。","定期健康檢查及向醫師諮詢，也有助於健康管理。"],
+
+["無理なく続けられる生活習慣を身につけ、長期的に健康を管理することが大切です。","養成能夠持續且不造成過度負擔的生活習慣，並長期管理健康相當重要。"]
+
+],[
+
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～に応じて","依照不同條件而調整","名詞＋に応じて"],
+["N3","～わけではありません","並不是……","普通形＋わけではありません"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["生活習慣病","せいかつしゅうかんびょう","seikatsushuukanbyou","生活習慣病","名詞"],
+["発症","はっしょう","hasshou","發病","名詞・サ變自動詞"],
+["進行","しんこう","shinkou","進展、進行","名詞・サ變自動詞"],
+["予防","よぼう","yobou","預防","名詞・サ變他動詞"],
+["改善","かいぜん","kaizen","改善","名詞・サ變他動詞"],
+["心がける","こころがける","kokorogakeru","留意、用心","一段他動詞"],
+["防ぐ","ふせぐ","fusegu","防止、預防","五段他動詞"],
+["リスク","りすく","risuku","風險","名詞"],
+["可能性","かのうせい","kanousei","可能性","名詞"],
+["長期的","ちょうきてき","choukiteki","長期的","な形容詞"]
+
+],[
+
+["生活習慣病の発症について正しいものはどれですか。",["生活習慣だけが唯一の原因である","若い人には絶対に発症しない","健康診断だけで完全に予防できる","生活習慣以外の要因も関係する"],3,"生活習慣病也可能受到生活習慣以外的因素影響。"],
+
+["日々の習慣を改善することで期待できることは何ですか。",["すべての病気が必ず治る","一部の病気のリスクを減らせる可能性がある","健康診断が永久に不要になる","睡眠が必要なくなる"],1,"改善生活習慣有可能降低部分疾病的風險。"],
+
+["本文の主な内容は何ですか。",["若い人は健康管理をしなくてもよい","運動だけですべての病気を防げる","無理なく続けられる習慣で長期的に健康を管理する","食事を制限すれば必ず健康になる"],2,"文章強調建立可持續的生活習慣及長期健康管理。"]
+
+])
+
+];
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function validPoints(points){
+return validRows(points,4,6)&&
+points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+});
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<6||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validPoints(a.points)&&
+validRows(a.vocabulary,5,10)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式或文法標記錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id,a.title);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複，停止新增",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn(
+"N3文章長度超出建議範圍",
+a.id,
+length+"字"
+);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+// ====================
+// 本批教材更新結果
+// ====================
+
+console.log(
+VERSION+" N3健康生活教材更新",
+"候選文章："+batch.length,
+"實際新增："+added,
+"重複編號略過："+skipped,
+"格式錯誤："+invalid,
+"文章長度警告："+lengthWarnings,
+"重複標題警告："+duplicateTitles,
+"重複內容阻擋："+duplicateContent
+);
+
+console.log(
+"正確答案位置統計",
+"A："+answerDistribution[0],
+"B："+answerDistribution[1],
+"C："+answerDistribution[2],
+"D："+answerDistribution[3]
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=149;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+"已收錄："+(148-missing.length)+"/148",
+"缺少教材："+(
+missing.length?missing.join("、"):"無"
+),
+"重複編號："+(
+duplicateIds.length?duplicateIds.join("、"):"無"
+)
+);
+
+// ====================
+// 健康生活系列品質檢查
+// ====================
+
+var healthMissing=[];
+var healthInvalid=[];
+var healthDuplicates=[];
+var healthLengthWarnings=[];
+
+var healthTitles=new Set();
+var healthContents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var healthTitleDuplicates=[];
+var healthContentDuplicates=[];
+
+var healthStats={
+articles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0]
+};
+
+for(var j=145;j<=149;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+healthMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+healthDuplicates.push(targetId);
+}
+
+var target=targets[0];
+
+if(
+target.category!=="健康生活"||
+!validArticle(target)
+){
+healthInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(target);
+
+if(length<250||length>500){
+healthLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var tKey=normalizeTitle(target.title);
+var cKey=plainText(target);
+
+if(healthTitles.has(tKey)){
+healthTitleDuplicates.push(targetId);
+}
+
+if(healthContents.has(cKey)){
+healthContentDuplicates.push(targetId);
+}
+
+healthTitles.add(tKey);
+healthContents.add(cKey);
+
+healthStats.articles++;
+healthStats.sentences+=target.sentences.length;
+healthStats.vocabulary+=target.vocabulary.length;
+healthStats.grammar+=target.points.length;
+healthStats.questions+=target.questions.length;
+healthStats.characters+=length;
+
+target.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(c.charCodeAt(0)-0x60);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+target.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+});
+
+target.questions.forEach(function(q){
+healthStats.answers[q.answer]++;
+});
+
+}
+
+healthStats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+healthStats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+healthStats.averageLength=
+healthStats.articles
+?Math.round(
+healthStats.characters/
+healthStats.articles
+)
+:0;
+
+var healthPassed=
+healthMissing.length===0&&
+healthInvalid.length===0&&
+healthDuplicates.length===0&&
+healthLengthWarnings.length===0&&
+healthTitleDuplicates.length===0&&
+healthContentDuplicates.length===0;
+
+var healthReport={
+
+version:VERSION,
+category:"健康生活",
+expected:5,
+validArticles:healthStats.articles,
+missing:healthMissing,
+invalid:healthInvalid,
+duplicateIds:healthDuplicates,
+duplicateTitles:healthTitleDuplicates,
+duplicateContent:healthContentDuplicates,
+lengthWarnings:healthLengthWarnings,
+statistics:healthStats,
+passed:healthPassed
+
+};
+
+console.log(
+"健康生活系列階段性品質報告",
+healthReport
+);
+
+console.table(healthStats);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingHealthQuality=
+healthReport;
+
+}
+
+if(healthPassed){
+
+console.log(
+"健康生活系列前5篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"健康生活系列仍有教材需要檢查",
+healthReport
+);
+
+}
+
+})();
+/* V2.8.3.7.2 N3 Health Reading Batch 2 */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.7.2";
+
+function article(id,title,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:"健康生活",
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-150 醫院看診
+// ====================
+
+article("150","病院での診察",[
+
+["体調が悪くなったときには、必要に応じて医療機関を受診することが大切です。","身體不舒服時，視需要前往醫療機構就診相當重要。"],
+
+["病院を受診する<mark data-level='N2'>際に</mark>、症状がいつから始まったのかを整理しておくと役立ちます。","前往醫院就診時，事先整理症狀從何時開始會有所幫助。"],
+
+["症状<mark data-level='N3'>によって</mark>、受診する診療科が異なる場合があります。","依照症狀不同，需要就診的科別也可能不同。"],
+
+["受付では、必要な書類を提出し、問診票に現在の症状などを記入します。","在掛號櫃檯提交必要文件，並在問診表上填寫目前症狀等資訊。"],
+
+["医師に説明する<mark data-level='N2'>上で</mark>、普段服用している薬の情報も重要です。","向醫師說明時，平常服用的藥物資訊也很重要。"],
+
+["症状が軽い<mark data-level='N3'>からといって</mark>、必ずしも問題がないとは限りません。","不能僅因症狀輕微，就認定一定沒有問題。"],
+
+["診察の結果<mark data-level='N2'>に応じて</mark>、検査や治療が提案されることがあります。","依照看診結果，有時會提出檢查或治療建議。"],
+
+["医師の説明が分からない場合には、遠慮せずに質問しましょう。","若不理解醫師的說明，請不要客氣，直接提出問題。"],
+
+["必要な情報を正確に伝える<mark data-level='N3'>ことによって</mark>、医師との意思疎通がしやすくなります。","藉由正確傳達必要資訊，可以讓與醫師的溝通更加順利。"],
+
+["診察後は、今後の対応や注意事項について確認しておくことも大切です。","看診後，事先確認後續處理方式及注意事項也很重要。"]
+
+],[
+
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["受診","じゅしん","jushin","就診","名詞・サ變自動詞"],
+["診察","しんさつ","shinsatsu","看診、診察","名詞・サ變他動詞"],
+["症状","しょうじょう","shoujou","症狀","名詞"],
+["診療科","しんりょうか","shinryouka","診療科別","名詞"],
+["受付","うけつけ","uketsuke","掛號櫃檯、受理","名詞"],
+["問診票","もんしんひょう","monshinhyou","問診表","名詞"],
+["記入","きにゅう","kinyuu","填寫","名詞・サ變他動詞"],
+["服用","ふくよう","fukuyou","服用","名詞・サ變他動詞"],
+["治療","ちりょう","chiryou","治療","名詞・サ變他動詞"],
+["意思疎通","いしそつう","ishisotsuu","意思溝通","名詞"]
+
+],[
+
+["病院を受診する前に整理しておくとよい情報は何ですか。",["症状がいつから始まったか","病院の建物の色","医師の趣味","ほかの患者の名前"],0,"就診前可先整理症狀開始的時間。"],
+
+["医師の説明が分からない場合、どうするべきですか。",["説明を無視する","すぐに帰宅する","遠慮せずに質問する","自分だけで治療方法を決める"],2,"不理解醫師的說明時，應主動提出問題。"],
+
+["必要な情報を正確に伝える利点は何ですか。",["診察が必ず無料になる","医師との意思疎通がしやすくなる","検査がすべて不要になる","薬を自由に選べるようになる"],1,"正確傳達資訊有助於醫病溝通。"]
+
+]),
+
+// ====================
+// N3-151 藥物的正確使用方式
+// ====================
+
+article("151","薬の正しい使い方",[
+
+["薬は、病気の治療や症状の改善など、さまざまな目的で使用されます。","藥物具有治療疾病及改善症狀等各種用途。"],
+
+["薬を使用する<mark data-level='N2'>上で</mark>、用法や用量を守ることが重要です。","使用藥物時，遵守用法及用量相當重要。"],
+
+["薬の種類<mark data-level='N3'>によって</mark>、服用する時間や注意事項が異なります。","依照藥物種類，服用時間及注意事項有所不同。"],
+
+["症状が改善した<mark data-level='N3'>からといって</mark>、自己判断で薬の使用を中止してよいとは限りません。","不能僅因症狀改善，就認定可以自行停止用藥。"],
+
+["複数の薬を使用する<mark data-level='N2'>際に</mark>、飲み合わせについて確認が必要な場合があります。","使用多種藥物時，有時需要確認藥物交互作用。"],
+
+["処方薬<mark data-level='N2'>に加えて</mark>、市販薬やサプリメントについても医師や薬剤師に伝えましょう。","除了處方藥之外，也應將成藥及保健食品的使用情況告知醫師或藥師。"],
+
+["薬の説明書には、使用方法や副作用などに関する情報が記載されています。","藥物說明書上記載了使用方法及副作用等相關資訊。"],
+
+["薬を多く使用すれば効果が高くなる<mark data-level='N3'>わけではありません</mark>。","並不是增加用藥量就能提高效果。"],
+
+["使用方法に疑問がある場合には、医師や薬剤師に相談することが大切です。","對使用方式有疑問時，向醫師或藥師諮詢相當重要。"],
+
+["薬を安全に使用するためには、正しい情報を理解し、適切に管理する必要があります。","為了安全使用藥物，需要理解正確資訊並妥善管理。"]
+
+],[
+
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～わけではありません","並不是……","普通形＋わけではありません"]
+
+],[
+
+["用法","ようほう","youhou","用法","名詞"],
+["用量","ようりょう","youryou","用量","名詞"],
+["服用","ふくよう","fukuyou","服用","名詞・サ變他動詞"],
+["中止","ちゅうし","chuushi","中止","名詞・サ變他動詞"],
+["飲み合わせ","のみあわせ","nomiawase","藥物搭配、交互作用","名詞"],
+["処方薬","しょほうやく","shohouyaku","處方藥","名詞"],
+["市販薬","しはんやく","shihanyaku","市售成藥","名詞"],
+["薬剤師","やくざいし","yakuzaishi","藥師","名詞"],
+["副作用","ふくさよう","fukusayou","副作用","名詞"],
+["記載","きさい","kisai","記載","名詞・サ變他動詞"]
+
+],[
+
+["薬を使用する上で重要なことは何ですか。",["薬の色を確認することだけ","薬をできるだけ多く飲むこと","説明書を捨てること","用法や用量を守ること"],3,"使用藥物時應遵守用法及用量。"],
+
+["複数の薬を使用する際に確認が必要なことは何ですか。",["飲み合わせ","薬の広告","薬局の建物の大きさ","薬の名前の長さ"],0,"同時使用多種藥物時，可能需要確認交互作用。"],
+
+["薬の使用方法に疑問がある場合、誰に相談するべきですか。",["通りかかった人","医師や薬剤師","薬を使用したことがない人","誰にも相談しない"],1,"有用藥疑問時應向醫師或藥師諮詢。"]
+
+]),
+
+// ====================
+// N3-152 維護心理健康
+// ====================
+
+article("152","心の健康を守る",[
+
+["健康的な生活を送るためには、体だけでなく心の健康にも注意を向ける必要があります。","為了維持健康生活，除了身體之外，也需要留意心理健康。"],
+
+["仕事や人間関係など、ストレスの原因は人<mark data-level='N3'>によって</mark>異なります。","工作及人際關係等壓力來源因人而異。"],
+
+["忙しい日々が続く<mark data-level='N3'>につれて</mark>、心に余裕がなくなることがあります。","隨著忙碌的日子持續，有時心理上也逐漸失去餘裕。"],
+
+["いつも明るく見える<mark data-level='N3'>からといって</mark>、悩みがないとは限りません。","不能僅因一個人看起來總是很開朗，就認定他沒有煩惱。"],
+
+["心の健康を守る<mark data-level='N2'>上で</mark>、自分の気持ちや体調の変化に気づくことが大切です。","維護心理健康時，察覺自己的情緒及身體變化相當重要。"],
+
+["十分な休息<mark data-level='N2'>に加えて</mark>、趣味を楽しむ時間を持つことも役立ちます。","除了充分休息之外，保留享受興趣的時間也有所幫助。"],
+
+["信頼できる人に悩みを話す<mark data-level='N3'>ことによって</mark>、気持ちを整理できる場合があります。","藉由向值得信任的人傾訴煩惱，有時可以整理自己的情緒。"],
+
+["一人ですべての問題を解決しようとする必要はありません。","不需要試圖獨自解決所有問題。"],
+
+["つらい気持ちが長く続く場合には、専門家に相談することも選択肢の一つです。","痛苦的情緒長期持續時，向專業人士諮詢也是選擇之一。"],
+
+["自分の心を大切にし、必要なときに周囲の支援を受けることが重要です。","重視自己的心理狀態，並在必要時接受周遭的支援相當重要。"]
+
+],[
+
+["N3","～によって","因……而有所不同","名詞＋によって"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["人間関係","にんげんかんけい","ningenkankei","人際關係","名詞"],
+["原因","げんいん","genin","原因","名詞"],
+["余裕","よゆう","yoyuu","餘裕、從容","名詞"],
+["悩み","なやみ","nayami","煩惱","名詞"],
+["気づく","きづく","kizuku","察覺","五段自動詞"],
+["休息","きゅうそく","kyuusoku","休息","名詞・サ變自動詞"],
+["信頼","しんらい","shinrai","信任","名詞・サ變他動詞"],
+["つらい","つらい","tsurai","痛苦、難受","い形容詞"],
+["専門家","せんもんか","senmonka","專業人士","名詞"],
+["支援","しえん","shien","支援","名詞・サ變他動詞"]
+
+],[
+
+["ストレスの原因について正しいものはどれですか。",["すべての人で同じである","仕事だけが原因である","人によって異なる","原因は存在しない"],2,"壓力來源會因人而異。"],
+
+["信頼できる人に悩みを話す利点は何ですか。",["気持ちを整理できる場合がある","必ずすべての問題が解決する","休息が不要になる","仕事がなくなる"],0,"向值得信任的人傾訴，有時有助於整理情緒。"],
+
+["本文の主な内容は何ですか。",["悩みを誰にも話さないこと","いつも明るく振る舞うこと","一人ですべてを解決すること","心の健康を大切にし、必要な支援を受けること"],3,"文章強調重視心理健康，並在需要時接受支援。"]
+
+]),
+
+// ====================
+// N3-153 預防傳染病
+// ====================
+
+article("153","感染症を予防する",[
+
+["感染症は、ウイルスや細菌などの病原体によって引き起こされる病気です。","傳染病是由病毒及細菌等病原體引起的疾病。"],
+
+["感染症の種類<mark data-level='N3'>によって</mark>、感染経路や予防方法は異なります。","依照傳染病種類，感染途徑及預防方法有所不同。"],
+
+["感染症を予防する<mark data-level='N2'>上で</mark>、日常生活における衛生管理が重要です。","預防傳染病時，日常生活中的衛生管理相當重要。"],
+
+["手洗い<mark data-level='N2'>に加えて</mark>、感染症の種類に合った予防対策を取る必要があります。","除了洗手之外，也需要採取適合該傳染病種類的預防措施。"],
+
+["感染症が流行している<mark data-level='N2'>際に</mark>、公的機関が提供する情報を確認することも大切です。","傳染病流行時，確認官方機構提供的資訊也很重要。"],
+
+["予防対策を行えば、絶対に感染しない<mark data-level='N3'>わけではありません</mark>。","並不是採取預防措施，就絕對不會受到感染。"],
+
+["発熱やせきなどの症状がある場合には、体調に注意し、必要に応じて医療機関に相談しましょう。","出現發燒及咳嗽等症狀時，應留意身體狀況，並視需要向醫療機構諮詢。"],
+
+["感染症について正しい知識を身につける<mark data-level='N3'>ことによって</mark>、適切な行動を選びやすくなります。","藉由掌握正確的傳染病知識，可以更容易選擇適當行動。"],
+
+["インターネット上の情報についても、発信元や内容を確認することが必要です。","對於網路上的資訊，也需要確認其發布來源及內容。"],
+
+["自分自身だけでなく、周囲の人々の健康にも配慮することが大切です。","除了自己之外，也應顧及周遭人們的健康。"]
+
+],[
+
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N3","～わけではありません","並不是……","普通形＋わけではありません"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["感染症","かんせんしょう","kansenshou","傳染病、感染症","名詞"],
+["病原体","びょうげんたい","byougentai","病原體","名詞"],
+["細菌","さいきん","saikin","細菌","名詞"],
+["感染経路","かんせんけいろ","kansenkeiro","感染途徑","名詞"],
+["衛生管理","えいせいかんり","eiseikanri","衛生管理","名詞"],
+["予防対策","よぼうたいさく","yoboutaisaku","預防措施","名詞"],
+["流行","りゅうこう","ryuukou","流行","名詞・サ變自動詞"],
+["発熱","はつねつ","hatsunetsu","發燒","名詞・サ變自動詞"],
+["発信元","はっしんもと","hasshinmoto","資訊發布來源","名詞"],
+["配慮","はいりょ","hairyo","顧及、考量","名詞・サ變自動詞"]
+
+],[
+
+["感染経路や予防方法は何によって異なりますか。",["病院の名前","感染症の種類","患者の服装","曜日"],1,"不同傳染病具有不同感染途徑及預防方式。"],
+
+["感染症が流行している際に確認するとよい情報は何ですか。",["商品の広告","友人の趣味","公的機関が提供する情報","旅行の写真"],2,"傳染病流行時應確認官方機構發布的資訊。"],
+
+["予防対策について正しいものはどれですか。",["対策をしても感染する可能性はある","対策をすれば絶対に感染しない","手洗いは必要ない","すべての感染症に同じ対策が有効である"],0,"採取預防措施並不代表絕對不會感染。"]
+
+]),
+
+// ====================
+// N3-154 高齡者健康管理
+// ====================
+
+article("154","高齢者の健康管理",[
+
+["年齢を重ねると、体力や健康状態にさまざまな変化が現れることがあります。","隨著年齡增長，體力及健康狀態可能出現各種變化。"],
+
+["年齢が上がる<mark data-level='N3'>につれて</mark>、日常生活で必要となる支援が変わる場合もあります。","隨著年齡增加，日常生活所需的支援也可能改變。"],
+
+["高齢者の健康管理を行う<mark data-level='N2'>上で</mark>、本人の生活習慣や希望を理解することが大切です。","進行高齡者健康管理時，理解本人的生活習慣及意願相當重要。"],
+
+["健康状態<mark data-level='N2'>に応じて</mark>、食事や運動の内容を考える必要があります。","需要依照健康狀態，考量飲食及運動內容。"],
+
+["高齢である<mark data-level='N3'>からといって</mark>、すべての活動を避ける必要があるとは限りません。","不能僅因年紀較大，就認定需要避免所有活動。"],
+
+["身体的な健康<mark data-level='N2'>に加えて</mark>、社会とのつながりや心の健康も重要です。","除了身體健康之外，與社會的連結及心理健康也很重要。"],
+
+["家族や地域の人々と交流する機会を持つことは、生活の楽しみにつながります。","擁有與家人及社區居民交流的機會，有助於增加生活樂趣。"],
+
+["日頃から健康状態を確認する<mark data-level='N3'>ことによって</mark>、体調の変化に気づきやすくなります。","藉由平時確認健康狀態，可以更容易察覺身體變化。"],
+
+["必要な場合には、医療や介護の専門家と相談しながら生活環境を整えます。","必要時，可以一邊與醫療及照護專業人士討論，一邊改善生活環境。"],
+
+["本人の意思を尊重しながら、安全で充実した生活を支えることが大切です。","尊重本人意願，同時支持其維持安全且充實的生活相當重要。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["高齢者","こうれいしゃ","koureisha","高齡者","名詞"],
+["年齢","ねんれい","nenrei","年齡","名詞"],
+["本人","ほんにん","honnin","本人","名詞"],
+["希望","きぼう","kibou","希望、意願","名詞・サ變他動詞"],
+["身体的","しんたいてき","shintaiteki","身體方面的","な形容詞"],
+["交流","こうりゅう","kouryuu","交流","名詞・サ變自動詞"],
+["介護","かいご","kaigo","照護","名詞・サ變他動詞"],
+["生活環境","せいかつかんきょう","seikatsukankyou","生活環境","名詞"],
+["尊重","そんちょう","sonchou","尊重","名詞・サ變他動詞"],
+["充実","じゅうじつ","juujitsu","充實","名詞・サ變自動詞"]
+
+],[
+
+["高齢者の食事や運動は何に応じて考える必要がありますか。",["家族の趣味だけ","住んでいる町の名前","服装の好みだけ","本人の健康状態"],3,"應依照高齡者本人的健康狀態考量飲食及運動。"],
+
+["身体的な健康以外に重要なことは何ですか。",["商品の購入","社会とのつながりや心の健康","テレビの大きさ","家の価格"],1,"社會連結及心理健康也相當重要。"],
+
+["本文が最も伝えたいことは何ですか。",["高齢者はすべての活動を避けるべきだ","本人の希望を考える必要はない","本人の意思を尊重し、安全で充実した生活を支える","健康管理は家族だけで行うべきだ"],2,"應尊重本人意願，支持其維持安全且充實的生活。"]
+
+])
+
+];
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function validPoints(points){
+return validRows(points,4,6)&&
+points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+});
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<6||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validPoints(a.points)&&
+validRows(a.vocabulary,5,10)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式或文法標記錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id,a.title);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複，停止新增",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn(
+"N3文章長度超出建議範圍",
+a.id,
+length+"字"
+);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+// ====================
+// 本批教材更新結果
+// ====================
+
+console.log(
+VERSION+" N3健康生活教材更新",
+"候選文章："+batch.length,
+"實際新增："+added,
+"重複編號略過："+skipped,
+"格式錯誤："+invalid,
+"文章長度警告："+lengthWarnings,
+"重複標題警告："+duplicateTitles,
+"重複內容阻擋："+duplicateContent
+);
+
+console.log(
+"正確答案位置統計",
+"A："+answerDistribution[0],
+"B："+answerDistribution[1],
+"C："+answerDistribution[2],
+"D："+answerDistribution[3]
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=154;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+"已收錄："+(153-missing.length)+"/153",
+"缺少教材："+(
+missing.length?missing.join("、"):"無"
+),
+"重複編號："+(
+duplicateIds.length?duplicateIds.join("、"):"無"
+)
+);
+
+// ====================
+// 健康生活系列品質檢查
+// ====================
+
+var healthMissing=[];
+var healthInvalid=[];
+var healthDuplicates=[];
+var healthLengthWarnings=[];
+
+var healthTitles=new Set();
+var healthContents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var healthTitleDuplicates=[];
+var healthContentDuplicates=[];
+
+var healthStats={
+articles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0]
+};
+
+for(var j=145;j<=154;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+healthMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+healthDuplicates.push(targetId);
+}
+
+var target=targets[0];
+
+if(
+target.category!=="健康生活"||
+!validArticle(target)
+){
+healthInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(target);
+
+if(length<250||length>500){
+healthLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var tKey=normalizeTitle(target.title);
+var cKey=plainText(target);
+
+if(healthTitles.has(tKey)){
+healthTitleDuplicates.push(targetId);
+}
+
+if(healthContents.has(cKey)){
+healthContentDuplicates.push(targetId);
+}
+
+healthTitles.add(tKey);
+healthContents.add(cKey);
+
+healthStats.articles++;
+healthStats.sentences+=target.sentences.length;
+healthStats.vocabulary+=target.vocabulary.length;
+healthStats.grammar+=target.points.length;
+healthStats.questions+=target.questions.length;
+healthStats.characters+=length;
+
+target.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(c.charCodeAt(0)-0x60);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+target.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+});
+
+target.questions.forEach(function(q){
+healthStats.answers[q.answer]++;
+});
+
+}
+
+healthStats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+healthStats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+healthStats.averageLength=
+healthStats.articles
+?Math.round(
+healthStats.characters/
+healthStats.articles
+)
+:0;
+
+var healthPassed=
+healthMissing.length===0&&
+healthInvalid.length===0&&
+healthDuplicates.length===0&&
+healthLengthWarnings.length===0&&
+healthTitleDuplicates.length===0&&
+healthContentDuplicates.length===0;
+
+var healthReport={
+
+version:VERSION,
+category:"健康生活",
+expected:10,
+validArticles:healthStats.articles,
+missing:healthMissing,
+invalid:healthInvalid,
+duplicateIds:healthDuplicates,
+duplicateTitles:healthTitleDuplicates,
+duplicateContent:healthContentDuplicates,
+lengthWarnings:healthLengthWarnings,
+statistics:healthStats,
+passed:healthPassed
+
+};
+
+console.log(
+"健康生活系列最終結構品質報告",
+healthReport
+);
+
+console.table(healthStats);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingHealthQuality=
+healthReport;
+
+}
+
+if(healthPassed){
+
+console.log(
+"健康生活系列10篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"健康生活系列仍有教材需要檢查",
+healthReport
+);
+
+}
+
+})();
+/* V2.8.3.7.3 N3 Environment Reading Batch 1 */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.7.3";
+
+function article(id,title,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:"自然環境",
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-155 全球暖化與氣候變遷
+// ====================
+
+article("155","地球温暖化と気候変動",[
+
+["近年、地球温暖化や気候変動が世界共通の課題となっています。","近年來，全球暖化及氣候變遷已成為世界共同面對的課題。"],
+
+["人間の活動<mark data-level='N3'>によって</mark>、大気中の温室効果ガスの濃度が高まっています。","由於人類活動，大氣中的溫室氣體濃度正在上升。"],
+
+["地球の平均気温が上昇する<mark data-level='N3'>につれて</mark>、自然環境にもさまざまな変化が生じます。","隨著地球平均氣溫上升，自然環境也會產生各種變化。"],
+
+["気温の上昇<mark data-level='N2'>に伴って</mark>、海面の上昇や極端な気象現象のリスクも高まります。","伴隨氣溫上升，海平面上升及極端氣象現象的風險也會提高。"],
+
+["気候変動は、農業や人々の健康にも影響を与える可能性があります。","氣候變遷也可能影響農業及人們的健康。"],
+
+["一時的に寒い日があった<mark data-level='N3'>からといって</mark>、地球温暖化が止まったとは限りません。","不能僅因暫時出現寒冷的日子，就認定全球暖化已經停止。"],
+
+["気候の変化を理解する<mark data-level='N2'>上で</mark>、長期的な観測データを確認することが重要です。","理解氣候變化時，確認長期觀測資料相當重要。"],
+
+["家庭での省エネルギー<mark data-level='N2'>に加えて</mark>、社会全体で温室効果ガスの排出を減らす取り組みが必要です。","除了家庭節能之外，也需要整個社會共同努力減少溫室氣體排放。"],
+
+["再生可能エネルギーの利用を広げることも、対策の一つです。","擴大再生能源的使用也是對策之一。"],
+
+["将来の世代のために、環境への負担が少ない社会を目指すことが大切です。","為了未來世代，努力建立對環境負擔較小的社會相當重要。"]
+
+],[
+
+["N3","～によって","由於……、藉由……","名詞＋によって"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～に伴って","伴隨……而發生變化","動詞辭書形／名詞＋に伴って"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"]
+
+],[
+
+["地球温暖化","ちきゅうおんだんか","chikyuuondanka","全球暖化","名詞"],
+["気候変動","きこうへんどう","kikouhendou","氣候變遷","名詞"],
+["大気","たいき","taiki","大氣","名詞"],
+["温室効果ガス","おんしつこうかがす","onshitsukoukagasu","溫室氣體","名詞"],
+["濃度","のうど","noudo","濃度","名詞"],
+["上昇","じょうしょう","joushou","上升","名詞・サ變自動詞"],
+["気象現象","きしょうげんしょう","kishougenshou","氣象現象","名詞"],
+["観測","かんそく","kansoku","觀測","名詞・サ變他動詞"],
+["排出","はいしゅつ","haishutsu","排放","名詞・サ變他動詞"],
+["再生可能エネルギー","さいせいかのうえねるぎー","saiseikanouenerugii","再生能源","名詞"]
+
+],[
+
+["気候の変化を理解するために重要なものは何ですか。",["長期的な観測データ","一日の気温だけ","個人の印象だけ","商品の広告"],0,"理解氣候變化需要參考長期觀測資料。"],
+
+["一時的に寒い日があった場合、何が言えますか。",["温暖化が完全に止まった","気候変動が存在しない","温暖化が止まったとは限らない","温室効果ガスがなくなった"],2,"短期寒冷天氣並不能證明全球暖化已停止。"],
+
+["本文の主な内容は何ですか。",["気温だけを毎日記録すること","社会全体で環境への負担を減らすこと","農業をすべてやめること","電気を一切使わないこと"],1,"文章強調整個社會共同減少環境負擔。"]
+
+]),
+
+// ====================
+// N3-156 自然災害的準備
+// ====================
+
+article("156","自然災害への備え",[
+
+["日本では、地震や台風、大雨などの自然災害が発生することがあります。","日本有時會發生地震、颱風及豪雨等自然災害。"],
+
+["住んでいる地域<mark data-level='N3'>によって</mark>、注意すべき災害の種類は異なります。","依照居住地區不同，需要注意的災害種類也有所不同。"],
+
+["災害が発生した<mark data-level='N2'>際に</mark>、落ち着いて行動できるよう、日頃から準備しておくことが重要です。","為了在災害發生時能冷靜行動，平時做好準備相當重要。"],
+
+["水や非常食<mark data-level='N2'>に加えて</mark>、懐中電灯や携帯電話の充電器なども用意しておくと役立ちます。","除了飲用水及緊急食品之外，事先準備手電筒及手機充電器等物品也有所幫助。"],
+
+["避難する<mark data-level='N2'>上で</mark>、地域の避難場所や安全な経路を知っておくことが大切です。","進行避難時，事先了解當地避難場所及安全路線相當重要。"],
+
+["災害が少ない地域に住んでいる<mark data-level='N3'>からといって</mark>、準備が不要だとは限りません。","不能僅因居住在災害較少的地區，就認定不需要準備。"],
+
+["家族と連絡方法を決めておけば、緊急時にも対応しやすくなります。","若事先與家人決定聯絡方式，緊急時也會比較容易應對。"],
+
+["防災訓練に参加する<mark data-level='N3'>ことによって</mark>、災害時の行動について学ぶことができます。","藉由參加防災演練，可以學習災害發生時的行動方式。"],
+
+["災害時には、自治体などが発表する最新の情報を確認する必要があります。","災害發生時，需要確認地方政府等機構發布的最新資訊。"],
+
+["普段から防災意識を持ち、自分や周囲の人の安全を守ることが大切です。","平時保持防災意識，保護自己及周遭人員的安全相當重要。"]
+
+],[
+
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["自然災害","しぜんさいがい","shizensaigai","自然災害","名詞"],
+["地震","じしん","jishin","地震","名詞"],
+["非常食","ひじょうしょく","hijoushoku","緊急食品","名詞"],
+["懐中電灯","かいちゅうでんとう","kaichuudentou","手電筒","名詞"],
+["避難","ひなん","hinan","避難","名詞・サ變自動詞"],
+["経路","けいろ","keiro","路線、途徑","名詞"],
+["緊急時","きんきゅうじ","kink yuuji".replace(" ",""),"緊急時刻","名詞"],
+["防災訓練","ぼうさいくんれん","bousaikunren","防災演練","名詞"],
+["自治体","じちたい","jichitai","地方自治團體","名詞"],
+["防災意識","ぼうさいいしき","bousaiishiki","防災意識","名詞"]
+
+],[
+
+["災害が発生する前にしておくとよいことは何ですか。",["避難場所を忘れる","家族との連絡をやめる","防災情報を無視する","避難場所や連絡方法を確認する"],3,"平時應確認避難場所及家人聯絡方式。"],
+
+["防災訓練に参加する利点は何ですか。",["災害時の行動について学べる","自然災害が完全になくなる","非常食が不要になる","避難する必要がなくなる"],0,"防災演練有助於學習災害發生時的行動方式。"],
+
+["災害時に確認するべき情報は何ですか。",["昔の広告","自治体などが発表する最新情報","関係のない商品の情報","友人の趣味"],1,"災害時應確認地方政府等機構發布的最新資訊。"]
+
+]),
+
+// ====================
+// N3-157 森林與自然環境保護
+// ====================
+
+article("157","森林と自然環境の保護",[
+
+["森林は、多くの動植物が生活する場所であり、私たちの生活にも深く関係しています。","森林是許多動植物的生活場所，也與我們的生活密切相關。"],
+
+["森林には、二酸化炭素を吸収したり、水を蓄えたりする働きがあります。","森林具有吸收二氧化碳及儲存水分等功能。"],
+
+["森林が減少する<mark data-level='N3'>につれて</mark>、動植物の生息環境が失われることがあります。","隨著森林減少，動植物的棲息環境可能逐漸消失。"],
+
+["森林の減少<mark data-level='N2'>に伴って</mark>、土壌の流出などの問題が起こる場合もあります。","伴隨森林減少，有時也會發生土壤流失等問題。"],
+
+["森林を保護する<mark data-level='N2'>上で</mark>、木材を計画的に利用することが重要です。","保護森林時，有計畫地利用木材相當重要。"],
+
+["木を植えれば、すぐに元の森林に戻る<mark data-level='N3'>わけではありません</mark>。","並不是種下樹木，就能立即恢復原本的森林。"],
+
+["植林<mark data-level='N2'>に加えて</mark>、既存の森林を適切に管理することも必要です。","除了植樹造林之外，也需要妥善管理現有森林。"],
+
+["森林の役割について学ぶ<mark data-level='N3'>ことによって</mark>、自然環境への理解を深めることができます。","藉由學習森林的功能，可以加深對自然環境的理解。"],
+
+["私たちも、紙や木材を無駄にしないように心がけることができます。","我們也可以留意避免浪費紙張及木材。"],
+
+["森林を将来の世代に残すためには、長期的な保護活動が欠かせません。","為了將森林留給未來世代，長期的保護活動不可或缺。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～に伴って","伴隨……而發生變化","動詞辭書形／名詞＋に伴って"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～わけではありません","並不是……","普通形＋わけではありません"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["森林","しんりん","shinrin","森林","名詞"],
+["二酸化炭素","にさんかたんそ","nisankatanso","二氧化碳","名詞"],
+["吸収","きゅうしゅう","kyuushuu","吸收","名詞・サ變他動詞"],
+["蓄える","たくわえる","takuwaeru","儲存、蓄積","一段他動詞"],
+["生息環境","せいそくかんきょう","seisokukankyou","棲息環境","名詞"],
+["土壌","どじょう","dojou","土壤","名詞"],
+["流出","りゅうしゅつ","ryuushutsu","流失、流出","名詞・サ變自動詞"],
+["木材","もくざい","mokuzai","木材","名詞"],
+["植林","しょくりん","shokurin","植樹造林","名詞・サ變自動詞"],
+["既存","きそん","kison","現有、既存","名詞"]
+
+],[
+
+["森林が持つ働きとして正しいものはどれですか。",["すべての災害を防ぐ","海水をすべてなくす","二酸化炭素を吸収する","気温を一定に保つ"],2,"森林具有吸收二氧化碳等功能。"],
+
+["植林に加えて必要なことは何ですか。",["既存の森林を適切に管理すること","森林をすべて切ること","紙を大量に捨てること","自然環境を調べないこと"],0,"除了植樹造林，也應妥善管理現有森林。"],
+
+["本文が最も伝えたいことは何ですか。",["木を植えればすべての問題が解決する","森林は人間の生活と関係がない","森林は短期間で元に戻る","将来のために森林を長期的に保護する"],3,"文章強調長期保護森林的重要性。"]
+
+]),
+
+// ====================
+// N3-158 海洋污染與塑膠垃圾
+// ====================
+
+article("158","海洋汚染とプラスチックごみ",[
+
+["海は、多くの生物が暮らす場所であり、人間にとっても重要な資源です。","海洋是許多生物生活的場所，對人類而言也是重要資源。"],
+
+["しかし、海に流れ込むプラスチックごみが環境問題となっています。","然而，流入海洋的塑膠垃圾已成為環境問題。"],
+
+["プラスチックごみは、波や紫外線など<mark data-level='N3'>によって</mark>、細かくなることがあります。","塑膠垃圾可能因海浪及紫外線等因素而變成細小碎片。"],
+
+["小さくなった<mark data-level='N3'>からといって</mark>、環境への影響がなくなるとは限りません。","不能僅因塑膠垃圾變小，就認定對環境的影響已經消失。"],
+
+["海洋生物がプラスチックを誤って食べてしまうこともあります。","海洋生物有時會誤食塑膠。"],
+
+["海洋汚染を減らす<mark data-level='N2'>上で</mark>、ごみを適切に処理することが重要です。","減少海洋污染時，妥善處理垃圾相當重要。"],
+
+["海岸の清掃活動<mark data-level='N2'>に加えて</mark>、ごみの発生そのものを減らす必要があります。","除了海岸清潔活動之外，也需要減少垃圾本身的產生。"],
+
+["買い物の<mark data-level='N2'>際に</mark>、繰り返し使える袋を持参することも一つの方法です。","購物時，自行攜帶可以重複使用的袋子也是方法之一。"],
+
+["一人一人が生活習慣を見直す<mark data-level='N3'>ことによって</mark>、ごみの削減に貢献できます。","藉由每個人重新檢視生活習慣，可以為垃圾減量做出貢獻。"],
+
+["美しい海を守るためには、個人と社会の継続的な取り組みが必要です。","為了保護美麗的海洋，需要個人與社會持續努力。"]
+
+],[
+
+["N3","～によって","由於……、受到……影響","名詞＋によって"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["海洋汚染","かいようおせん","kaiyouosen","海洋污染","名詞"],
+["資源","しげん","shigen","資源","名詞"],
+["流れ込む","ながれこむ","nagarekomu","流入","五段自動詞"],
+["紫外線","しがいせん","shigaisen","紫外線","名詞"],
+["海洋生物","かいようせいぶつ","kaiyouseibutsu","海洋生物","名詞"],
+["誤る","あやまる","ayamaru","弄錯、誤判","五段他動詞"],
+["清掃","せいそう","seisou","清潔、打掃","名詞・サ變他動詞"],
+["持参","じさん","jisan","自行攜帶","名詞・サ變他動詞"],
+["削減","さくげん","sakugen","削減、減量","名詞・サ變他動詞"],
+["貢献","こうけん","kouken","貢獻","名詞・サ變自動詞"]
+
+],[
+
+["プラスチックごみが小さくなった場合、何が言えますか。",["必ず安全になる","環境への影響がなくなるとは限らない","すぐに完全に消える","すべての生物の食べ物になる"],1,"塑膠垃圾變小並不代表環境影響消失。"],
+
+["海岸の清掃活動に加えて必要なことは何ですか。",["海岸への立ち入りをすべて禁止する","袋を毎回捨てる","ごみの発生そのものを減らす","海洋生物をすべて移動させる"],2,"除了清理垃圾，也應從源頭減少垃圾產生。"],
+
+["個人ができる取り組みとして本文にあるものは何ですか。",["繰り返し使える袋を持参する","海にごみを捨てる","商品の包装を増やす","清掃活動をやめる"],0,"自行攜帶可重複使用的購物袋是文中提及的方法。"]
+
+]),
+
+// ====================
+// N3-159 生物多樣性的重要性
+// ====================
+
+article("159","生物多様性の大切さ",[
+
+["地球上には、さまざまな種類の動物や植物、微生物が存在しています。","地球上存在各種類型的動物、植物及微生物。"],
+
+["生物多様性とは、生物の種類や遺伝子、生態系などの多様さを指す言葉です。","生物多樣性是指生物種類、基因及生態系統等方面的多樣性。"],
+
+["多くの生物は、互いに関係しながら生活しています。","許多生物彼此相互關聯地生活著。"],
+
+["生息環境が変化する<mark data-level='N3'>につれて</mark>、生物の数や分布も変わることがあります。","隨著棲息環境改變，生物的數量及分布也可能發生變化。"],
+
+["人間の活動<mark data-level='N3'>によって</mark>、一部の生物が絶滅の危機に直面しています。","由於人類活動，部分生物正面臨滅絕危機。"],
+
+["生物多様性を守る<mark data-level='N2'>上で</mark>、生物が暮らす環境を保護することが重要です。","維護生物多樣性時，保護生物生活的環境相當重要。"],
+
+["特定の動物だけを保護すれば十分だ<mark data-level='N3'>というわけではありません</mark>。","並不是只保護特定動物就足夠了。"],
+
+["森林や海洋の保護<mark data-level='N2'>に加えて</mark>、身近な自然環境にも目を向ける必要があります。","除了保護森林及海洋之外，也需要關注身邊的自然環境。"],
+
+["自然について学ぶ<mark data-level='N3'>ことによって</mark>、生物同士のつながりを理解しやすくなります。","藉由學習自然相關知識，可以更容易理解生物之間的關聯。"],
+
+["豊かな自然を将来に残すために、私たち一人一人の行動が大切です。","為了將豐富的自然環境留給未來，每個人的行動都很重要。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N3","～によって","由於……、受到……影響","名詞＋によって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～というわけではありません","並不代表……","普通形＋というわけではありません"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["生物多様性","せいぶつたようせい","seibutsutayousei","生物多樣性","名詞"],
+["微生物","びせいぶつ","biseibutsu","微生物","名詞"],
+["遺伝子","いでんし","idenshi","基因","名詞"],
+["生態系","せいたいけい","seitaikei","生態系統","名詞"],
+["互い","たがい","tagai","彼此、互相","名詞"],
+["分布","ぶんぷ","bunpu","分布","名詞・サ變自動詞"],
+["絶滅","ぜつめつ","zetsumetsu","滅絕","名詞・サ變自動詞"],
+["危機","きき","kiki","危機","名詞"],
+["直面","ちょくめん","chokumen","面臨","名詞・サ變自動詞"],
+["身近","みぢか","mijika","身邊的、熟悉的","な形容詞"]
+
+],[
+
+["生物多様性とは何ですか。",["動物の数だけを表す言葉","植物の大きさを表す言葉","人間の人口を表す言葉","生物の種類や遺伝子、生態系などの多様さ"],3,"生物多樣性包含物種、基因及生態系統等不同層面的多樣性。"],
+
+["生物多様性を守る上で重要なことは何ですか。",["特定の動物だけを保護する","生物が暮らす環境を保護する","すべての森林を開発する","自然環境を無視する"],1,"保護生物的棲息環境相當重要。"],
+
+["本文の主な内容は何ですか。",["人間だけを保護すること","生物の種類を減らすこと","生物と自然環境のつながりを理解し、保護すること","自然について学ぶ必要がないこと"],2,"文章強調理解生物與環境之間的關聯，並保護自然。"]
+
+])
+
+];
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function validPoints(points){
+return validRows(points,4,6)&&
+points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+});
+}
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<6||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validPoints(a.points)&&
+validRows(a.vocabulary,5,10)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式或文法標記錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id,a.title);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複，停止新增",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn(
+"N3文章長度超出建議範圍",
+a.id,
+length+"字"
+);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+// ====================
+// 本批教材更新結果
+// ====================
+
+console.log(
+VERSION+" N3自然環境教材更新",
+"候選文章："+batch.length,
+"實際新增："+added,
+"重複編號略過："+skipped,
+"格式錯誤："+invalid,
+"文章長度警告："+lengthWarnings,
+"重複標題警告："+duplicateTitles,
+"重複內容阻擋："+duplicateContent
+);
+
+console.log(
+"正確答案位置統計",
+"A："+answerDistribution[0],
+"B："+answerDistribution[1],
+"C："+answerDistribution[2],
+"D："+answerDistribution[3]
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=159;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+"已收錄："+(158-missing.length)+"/158",
+"缺少教材："+(
+missing.length?missing.join("、"):"無"
+),
+"重複編號："+(
+duplicateIds.length?duplicateIds.join("、"):"無"
+)
+);
+
+// ====================
+// 健康與自然環境系列品質檢查
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var seriesTitles=new Set();
+var seriesContents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var seriesStats={
+articles:0,
+healthArticles:0,
+environmentArticles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0]
+};
+
+for(var j=145;j<=159;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var target=targets[0];
+
+var expectedCategory=
+j<=154?"健康生活":"自然環境";
+
+if(
+target.category!==expectedCategory||
+!validArticle(target)
+){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(target);
+
+if(length<250||length>500){
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var tKey=normalizeTitle(target.title);
+var cKey=plainText(target);
+
+if(seriesTitles.has(tKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(seriesContents.has(cKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+seriesTitles.add(tKey);
+seriesContents.add(cKey);
+
+seriesStats.articles++;
+
+if(target.category==="健康生活"){
+seriesStats.healthArticles++;
+}
+
+if(target.category==="自然環境"){
+seriesStats.environmentArticles++;
+}
+
+seriesStats.sentences+=target.sentences.length;
+seriesStats.vocabulary+=target.vocabulary.length;
+seriesStats.grammar+=target.points.length;
+seriesStats.questions+=target.questions.length;
+seriesStats.characters+=length;
+
+target.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(c.charCodeAt(0)-0x60);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+target.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+});
+
+target.questions.forEach(function(q){
+seriesStats.answers[q.answer]++;
+});
+
+}
+
+seriesStats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+seriesStats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+seriesStats.averageLength=
+seriesStats.articles
+?Math.round(
+seriesStats.characters/
+seriesStats.articles
+)
+:0;
+
+var seriesPassed=
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var seriesReport={
+
+version:VERSION,
+category:"健康與自然環境",
+expected:15,
+validArticles:seriesStats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:seriesStats,
+passed:seriesPassed
+
+};
+
+console.log(
+"健康與自然環境系列階段性品質報告",
+seriesReport
+);
+
+console.table(seriesStats);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingEnvironmentQuality=
+seriesReport;
+
+}
+
+if(seriesPassed){
+
+console.log(
+"健康與自然環境系列前15篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"健康與自然環境系列仍有教材需要檢查",
+seriesReport
+);
+
+}
+
+})();
+/* V2.8.3.7.4 N3 Environment Reading Batch 2 */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.7.4";
+
+function article(id,title,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:"自然環境",
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-160 再生能源的運用
+// ====================
+
+article("160","再生可能エネルギーの活用",[
+
+["私たちの生活には、電気や燃料などのエネルギーが欠かせません。","我們的生活離不開電力及燃料等能源。"],
+
+["石油や石炭などの化石燃料を使用する<mark data-level='N3'>ことによって</mark>、二酸化炭素が排出されます。","使用石油及煤炭等化石燃料會排放二氧化碳。"],
+
+["そのため、環境への負担を減らす方法として、再生可能エネルギーが注目されています。","因此，再生能源作為減少環境負擔的方法而受到關注。"],
+
+["太陽光や風力など、自然の力を利用して電気を作ることができます。","可以利用太陽光及風力等自然力量發電。"],
+
+["発電方法<mark data-level='N3'>によって</mark>、必要な設備や適した場所が異なります。","依照發電方式不同，所需設備及適合的場所也有所不同。"],
+
+["再生可能エネルギーの利用が広がる<mark data-level='N3'>につれて</mark>、電力を安定して供給する技術も重要になります。","隨著再生能源的使用逐漸普及，穩定供電的技術也變得重要。"],
+
+["太陽光発電は、天候に関係なく同じ量の電気を作れる<mark data-level='N3'>わけではありません</mark>。","太陽能發電並非不受天氣影響，都能產生相同的電量。"],
+
+["発電設備<mark data-level='N2'>に加えて</mark>、電気を蓄える設備の活用も検討されています。","除了發電設備之外，也正在研究儲電設備的運用。"],
+
+["エネルギー政策を考える<mark data-level='N2'>上で</mark>、環境への影響や費用などを総合的に判断する必要があります。","考量能源政策時，需要綜合判斷環境影響及費用等因素。"],
+
+["将来に向けて、安定したエネルギー供給と環境保護を両立させることが求められています。","展望未來，需要兼顧穩定能源供應與環境保護。"]
+
+],[
+
+["N3","～ことによって","藉由某種行為、因某種行為","動詞辭書形＋ことによって"],
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N3","～わけではありません","並不是……","普通形＋わけではありません"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"]
+
+],[
+
+["化石燃料","かせきねんりょう","kasekinenryou","化石燃料","名詞"],
+["石炭","せきたん","sekitan","煤炭","名詞"],
+["太陽光","たいようこう","taiyoukou","太陽光","名詞"],
+["風力","ふうりょく","fuuryoku","風力","名詞"],
+["発電","はつでん","hatsuden","發電","名詞・サ變自動詞"],
+["設備","せつび","setsubi","設備","名詞"],
+["供給","きょうきゅう","kyoukyuu","供應","名詞・サ變他動詞"],
+["蓄える","たくわえる","takuwaeru","儲存、蓄積","一段他動詞"],
+["政策","せいさく","seisaku","政策","名詞"],
+["両立","りょうりつ","ryouritsu","兼顧、並立","名詞・サ變自動詞"]
+
+],[
+
+["発電方法によって何が異なりますか。",["電気の名前","必要な設備や適した場所","利用者の年齢","一年の日数"],1,"不同發電方式需要的設備及適合的場所不同。"],
+
+["太陽光発電について正しいものはどれですか。",["夜間でも常に同じ量を発電できる","天候の影響を全く受けない","電気を作ることができない","天候によって発電量が変わることがある"],3,"太陽能發電量可能受到天氣影響。"],
+
+["本文が最も伝えたいことは何ですか。",["安定したエネルギー供給と環境保護を両立させること","すべての発電設備をなくすこと","電気を全く使用しないこと","費用だけで発電方法を決めること"],0,"文章強調兼顧穩定能源供應與環境保護。"]
+
+]),
+
+// ====================
+// N3-161 垃圾分類與資源再利用
+// ====================
+
+article("161","ごみの分別と資源の再利用",[
+
+["私たちの日常生活からは、さまざまな種類のごみが発生します。","我們的日常生活會產生各種類型的垃圾。"],
+
+["ごみの種類<mark data-level='N3'>によって</mark>、適切な処理方法は異なります。","依照垃圾種類不同，適當的處理方式也有所不同。"],
+
+["日本では、自治体ごとにごみの分別や収集に関するルールが定められています。","日本各地方自治團體分別制定垃圾分類及收集相關規則。"],
+
+["ごみを出す<mark data-level='N2'>際に</mark>、収集日や分別方法を確認することが大切です。","丟垃圾時，確認收集日期及分類方式相當重要。"],
+
+["紙や金属などを適切に分別する<mark data-level='N3'>ことによって</mark>、資源として再利用できる場合があります。","藉由妥善分類紙張及金屬等物品，有時可以將其作為資源再利用。"],
+
+["リサイクルが可能だ<mark data-level='N3'>からといって</mark>、資源を自由に消費してよいとは限りません。","不能僅因可以回收，就認定可以任意消耗資源。"],
+
+["資源の再利用<mark data-level='N2'>に加えて</mark>、ごみの発生を減らす工夫も必要です。","除了資源再利用之外，也需要想辦法減少垃圾產生。"],
+
+["まだ使える物は、修理したり、必要な人に譲ったりすることができます。","仍可使用的物品，可以進行修理或轉讓給有需要的人。"],
+
+["循環型社会を実現する<mark data-level='N2'>上で</mark>、消費者や企業の協力が重要です。","實現循環型社會時，消費者及企業的合作相當重要。"],
+
+["一人一人が資源を大切にする意識を持つことが、環境への負担を減らす第一歩になります。","每個人都具備珍惜資源的意識，是減少環境負擔的第一步。"]
+
+],[
+
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"]
+
+],[
+
+["分別","ぶんべつ","bunbetsu","分類","名詞・サ變他動詞"],
+["収集","しゅうしゅう","shuushuu","收集","名詞・サ變他動詞"],
+["処理","しょり","shori","處理","名詞・サ變他動詞"],
+["金属","きんぞく","kinzoku","金屬","名詞"],
+["再利用","さいりよう","sairiyou","再利用","名詞・サ變他動詞"],
+["消費","しょうひ","shouhi","消費","名詞・サ變他動詞"],
+["修理","しゅうり","shuuri","修理","名詞・サ變他動詞"],
+["譲る","ゆずる","yuzuru","轉讓、讓給","五段他動詞"],
+["循環型社会","じゅんかんがたしゃかい","junkangatashakai","循環型社會","名詞"],
+["実現","じつげん","jitsugen","實現","名詞・サ變自他動詞"]
+
+],[
+
+["日本のごみの分別ルールについて正しいものはどれですか。",["全国ですべて同じである","収集日は存在しない","自治体ごとに定められている","分別する必要はない"],2,"日本各地方自治團體制定各自的垃圾分類規則。"],
+
+["資源の再利用以外に必要なことは何ですか。",["ごみの発生を減らすこと","使える物をすぐに捨てること","資源を大量に消費すること","分別をやめること"],0,"除了資源再利用，也需要減少垃圾產生。"],
+
+["循環型社会の実現に重要なことは何ですか。",["消費者だけが努力すること","企業がすべての商品を無料にすること","修理を禁止すること","消費者や企業が協力すること"],3,"循環型社會需要消費者及企業共同合作。"]
+
+]),
+
+// ====================
+// N3-162 珍惜水資源的生活
+// ====================
+
+article("162","水資源を大切にする生活",[
+
+["水は、人間や動植物が生きていくために必要な資源です。","水是人類及動植物生存所需的資源。"],
+
+["地球には大量の水が存在していますが、そのすべてを飲み水として利用できる<mark data-level='N3'>わけではありません</mark>。","地球上雖然存在大量的水，但並非全部都可以作為飲用水使用。"],
+
+["地域<mark data-level='N3'>によって</mark>、利用できる水の量や水質は異なります。","依照地區不同，可以使用的水量及水質也有所不同。"],
+
+["人口の増加<mark data-level='N2'>に伴って</mark>、水の需要が高まる地域もあります。","伴隨人口增加，部分地區的用水需求也有所提高。"],
+
+["水資源を守る<mark data-level='N2'>上で</mark>、水を無駄に使わないことが重要です。","保護水資源時，避免浪費水相當重要。"],
+
+["歯を磨くときに水を出し続けないなど、日常生活の中でも節水することができます。","例如刷牙時不持續放水，在日常生活中也可以節約用水。"],
+
+["節水<mark data-level='N2'>に加えて</mark>、河川や地下水の汚染を防ぐことも必要です。","除了節約用水之外，也需要防止河川及地下水受到污染。"],
+
+["水の利用方法を見直す<mark data-level='N3'>ことによって</mark>、限られた資源をより有効に使うことができます。","藉由重新檢視用水方式，可以更有效地使用有限資源。"],
+
+["安全な水を安定して供給するためには、水道設備の管理も欠かせません。","為了穩定供應安全的水，自來水設備的管理也不可或缺。"],
+
+["将来も安心して水を利用できるように、社会全体で水資源を守る必要があります。","為了未來也能安心用水，整個社會都需要共同保護水資源。"]
+
+],[
+
+["N3","～わけではありません","並不是……","普通形＋わけではありません"],
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N2","～に伴って","伴隨……而發生變化","動詞辭書形／名詞＋に伴って"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["水資源","みずしげん","mizushigen","水資源","名詞"],
+["飲み水","のみみず","nomimizu","飲用水","名詞"],
+["水質","すいしつ","suishitsu","水質","名詞"],
+["需要","じゅよう","juyou","需求","名詞"],
+["節水","せっすい","sessui","節約用水","名詞・サ變自動詞"],
+["河川","かせん","kasen","河川","名詞"],
+["地下水","ちかすい","chikasui","地下水","名詞"],
+["汚染","おせん","osen","污染","名詞・サ變他動詞"],
+["有効","ゆうこう","yuukou","有效","な形容詞"],
+["水道設備","すいどうせつび","suidousetsubi","自來水設備","名詞"]
+
+],[
+
+["地球上の水について正しいものはどれですか。",["すべての水を飲むことができる","すべての水を飲み水として利用できるわけではない","地域による違いはない","水資源は人間に必要ない"],1,"地球上的水並非全部都能作為飲用水。"],
+
+["節水以外に必要なことは何ですか。",["河川や地下水の汚染を防ぐこと","水道設備をなくすこと","水を出し続けること","水質を確認しないこと"],0,"除了節約用水，也應防止水資源受到污染。"],
+
+["本文の主な内容は何ですか。",["水の価格だけを考えること","地下水だけを利用すること","社会全体で水資源を大切にすること","水を一切使わないこと"],2,"文章強調整個社會共同珍惜及保護水資源。"]
+
+]),
+
+// ====================
+// N3-163 環境友善的交通方式
+// ====================
+
+article("163","環境に優しい交通手段",[
+
+["通勤や通学、旅行など、私たちは毎日さまざまな交通手段を利用しています。","通勤、通學及旅行等，我們每天都使用各種交通方式。"],
+
+["交通手段<mark data-level='N3'>によって</mark>、移動に必要なエネルギーや環境への影響は異なります。","依照交通方式不同，移動所需能源及環境影響也有所不同。"],
+
+["多くの人が一緒に移動できる公共交通機関は、条件によっては一人当たりの排出量を抑えることができます。","可以讓許多人共同移動的大眾運輸，在某些條件下能降低人均排放量。"],
+
+["短い距離を移動する<mark data-level='N2'>際に</mark>、徒歩や自転車を選ぶことも一つの方法です。","短距離移動時，選擇步行或自行車也是方法之一。"],
+
+["電気自動車の普及<mark data-level='N2'>に伴って</mark>、充電設備の整備も進められています。","伴隨電動車普及，充電設備的建置也正在推進。"],
+
+["電気自動車を利用すれば、環境への負担が完全になくなる<mark data-level='N3'>わけではありません</mark>。","並不是使用電動車，就能完全消除環境負擔。"],
+
+["交通手段を選ぶ<mark data-level='N2'>上で</mark>、移動距離や安全性、費用なども考慮する必要があります。","選擇交通方式時，也需要考量移動距離、安全性及費用等因素。"],
+
+["地域によっては、公共交通機関を利用することが難しい場合もあります。","部分地區可能難以使用大眾運輸工具。"],
+
+["自分の生活に合った移動方法を選ぶ<mark data-level='N3'>ことによって</mark>、無理なく環境への負担を減らすことができます。","藉由選擇適合自己生活的移動方式，可以在不造成過大負擔的情況下減少環境影響。"],
+
+["誰もが利用しやすく、環境にも配慮した交通環境を整えることが今後の課題です。","建立每個人都容易使用且兼顧環境的交通環境，是未來的課題。"]
+
+],[
+
+["N3","～によって","依照不同條件而有所差異","名詞＋によって"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N2","～に伴って","伴隨……而發生變化","動詞辭書形／名詞＋に伴って"],
+["N3","～わけではありません","並不是……","普通形＋わけではありません"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["交通手段","こうつうしゅだん","koutsuushudan","交通方式","名詞"],
+["通勤","つうきん","tsuukin","通勤","名詞・サ變自動詞"],
+["通学","つうがく","tsuugaku","通學","名詞・サ變自動詞"],
+["公共交通機関","こうきょうこうつうきかん","koukyoukoutsuukikan","大眾運輸工具","名詞"],
+["排出量","はいしゅつりょう","haishutsuryou","排放量","名詞"],
+["徒歩","とほ","toho","步行","名詞"],
+["普及","ふきゅう","fukyuu","普及","名詞・サ變自動詞"],
+["充電設備","じゅうでんせつび","juudensetsubi","充電設備","名詞"],
+["整備","せいび","seibi","整備、建置","名詞・サ變他動詞"],
+["考慮","こうりょ","kouryo","考量","名詞・サ變他動詞"]
+
+],[
+
+["短い距離を移動する方法として本文にあるものは何ですか。",["必ず飛行機を使う","遠回りして移動する","徒歩や自転車を選ぶ","すべての移動を禁止する"],2,"短距離移動可以考慮步行或自行車。"],
+
+["電気自動車について正しいものはどれですか。",["環境への影響が全くない","充電設備は必要ない","どの地域でも同じ条件で利用できる","環境への負担が完全になくなるわけではない"],3,"電動車仍可能造成環境負擔。"],
+
+["交通手段を選ぶ上で考慮することは何ですか。",["移動距離や安全性、費用など","車両の色だけ","広告の内容だけ","利用者の名前"],0,"選擇交通方式應考量距離、安全性及費用等因素。"]
+
+]),
+
+// ====================
+// N3-164 邁向永續社會
+// ====================
+
+article("164","持続可能な社会を目指して",[
+
+["持続可能な社会とは、将来の世代も安心して生活できるように、環境や社会、経済のバランスを考えた社会です。","永續社會是為了讓未來世代也能安心生活，而考量環境、社會及經濟平衡的社會。"],
+
+["経済が発展する<mark data-level='N3'>につれて</mark>、生活が便利になる一方で、資源の消費が増えることもあります。","隨著經濟發展，生活變得便利，但資源消耗也可能增加。"],
+
+["経済的に豊かになった<mark data-level='N3'>からといって</mark>、すべての社会問題が解決するとは限りません。","不能僅因經濟變得富裕，就認定所有社會問題都能獲得解決。"],
+
+["環境保護<mark data-level='N2'>に加えて</mark>、教育や福祉、働く環境などについても考える必要があります。","除了環境保護之外，也需要考量教育、社會福利及工作環境等問題。"],
+
+["持続可能な社会を実現する<mark data-level='N2'>上で</mark>、国や企業、地域社会の協力が重要です。","實現永續社會時，國家、企業及地方社區的合作相當重要。"],
+
+["地域の課題<mark data-level='N2'>に応じて</mark>、適切な対策を考えることも求められています。","也需要依照各地區面對的課題，思考適當的對策。"],
+
+["私たち個人も、食品ロスを減らしたり、資源を大切に使ったりすることができます。","我們個人也可以減少食物浪費，並珍惜資源。"],
+
+["社会問題について学ぶ<mark data-level='N3'>ことによって</mark>、自分にできる行動を見つけやすくなります。","藉由學習社會問題相關知識，可以更容易找到自己能採取的行動。"],
+
+["短期間で大きな成果が出なくても、取り組みを継続することには意味があります。","即使短期內沒有顯著成果，持續努力仍然具有意義。"],
+
+["現在の生活だけでなく、将来の世代についても考えながら行動することが大切です。","除了現在的生活之外，也應考量未來世代並採取行動。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["持続可能","じぞくかのう","jizokukanou","可持續、永續","な形容詞"],
+["世代","せだい","sedai","世代","名詞"],
+["経済","けいざい","keizai","經濟","名詞"],
+["発展","はってん","hatten","發展","名詞・サ變自動詞"],
+["豊か","ゆたか","yutaka","富裕、豐富","な形容詞"],
+["福祉","ふくし","fukushi","社會福利","名詞"],
+["地域社会","ちいきしゃかい","chiikishakai","地方社區","名詞"],
+["食品ロス","しょくひんろす","shokuhinrosu","食物浪費","名詞"],
+["成果","せいか","seika","成果","名詞"],
+["継続","けいぞく","keizoku","持續","名詞・サ變自他動詞"]
+
+],[
+
+["持続可能な社会では何のバランスを考えますか。",["商品の価格と色","環境や社会、経済","交通機関と天候だけ","人口と建物の高さだけ"],1,"永續社會需要考量環境、社會及經濟的平衡。"],
+
+["地域の課題に対して必要なことは何ですか。",["すべての地域で同じ対策を行うこと","課題を無視すること","地域の状況に合った対策を考えること","経済活動をすべて停止すること"],2,"應依照各地區面對的課題制定適當對策。"],
+
+["本文が最も伝えたいことは何ですか。",["現在の利益だけを考えること","社会問題を企業だけに任せること","短期間で成果が出なければ活動をやめること","将来の世代についても考えながら行動すること"],3,"文章強調考量未來世代並持續採取行動。"]
+
+])
+
+];
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function validPoints(points){
+return validRows(points,4,6)&&
+points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+});
+}
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<6||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validPoints(a.points)&&
+validRows(a.vocabulary,5,10)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式或文法標記錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id,a.title);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複，停止新增",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn(
+"N3文章長度超出建議範圍",
+a.id,
+length+"字"
+);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3自然環境教材更新",
+"候選文章："+batch.length,
+"實際新增："+added,
+"重複編號略過："+skipped,
+"格式錯誤："+invalid,
+"文章長度警告："+lengthWarnings,
+"重複標題警告："+duplicateTitles,
+"重複內容阻擋："+duplicateContent
+);
+
+console.log(
+"正確答案位置統計",
+"A："+answerDistribution[0],
+"B："+answerDistribution[1],
+"C："+answerDistribution[2],
+"D："+answerDistribution[3]
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=164;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+"已收錄："+(163-missing.length)+"/163",
+"缺少教材："+(
+missing.length?missing.join("、"):"無"
+),
+"重複編號："+(
+duplicateIds.length?duplicateIds.join("、"):"無"
+)
+);
+
+// ====================
+// 健康與自然環境20篇
+// 最終結構品質檢查
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var seriesTitles=new Set();
+var seriesContents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var seriesStats={
+articles:0,
+healthArticles:0,
+environmentArticles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+for(var j=145;j<=164;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var target=targets[0];
+
+var expectedCategory=
+j<=154?"健康生活":"自然環境";
+
+if(
+target.category!==expectedCategory||
+!validArticle(target)
+){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(target);
+
+if(length<250||length>500){
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var tKey=normalizeTitle(target.title);
+var cKey=plainText(target);
+
+if(seriesTitles.has(tKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(seriesContents.has(cKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+seriesTitles.add(tKey);
+seriesContents.add(cKey);
+
+seriesStats.articles++;
+
+if(target.category==="健康生活"){
+seriesStats.healthArticles++;
+}
+
+if(target.category==="自然環境"){
+seriesStats.environmentArticles++;
+}
+
+seriesStats.sentences+=target.sentences.length;
+seriesStats.vocabulary+=target.vocabulary.length;
+seriesStats.grammar+=target.points.length;
+seriesStats.questions+=target.questions.length;
+seriesStats.characters+=length;
+
+target.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(c.charCodeAt(0)-0x60);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+target.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+seriesStats.grammarLevels[p[0]]++;
+
+});
+
+target.questions.forEach(function(q){
+seriesStats.answers[q.answer]++;
+});
+
+}
+
+seriesStats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+seriesStats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+seriesStats.averageLength=
+seriesStats.articles
+?Math.round(
+seriesStats.characters/
+seriesStats.articles
+)
+:0;
+
+var seriesPassed=
+seriesStats.articles===20&&
+seriesStats.healthArticles===10&&
+seriesStats.environmentArticles===10&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var seriesReport={
+
+version:VERSION,
+category:"健康與自然環境",
+expected:20,
+validArticles:seriesStats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:seriesStats,
+passed:seriesPassed
+
+};
+
+console.log(
+"健康與自然環境系列最終結構品質報告",
+seriesReport
+);
+
+console.table(seriesStats);
+
+console.table(
+seriesStats.grammarLevels
+);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingEnvironmentQuality=
+seriesReport;
+
+}
+
+if(seriesPassed){
+
+console.log(
+"健康與自然環境系列20篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"健康與自然環境系列仍有教材需要檢查",
+seriesReport
+);
+
+}
+
+})();
+/* V2.8.3.8.1 N3 Society Reading Batch 1 */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.8.1";
+
+function article(id,title,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:"社會新聞",
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-165 正確閱讀新聞的方法
+// ====================
+
+article("165","ニュースの正しい読み方",[
+
+["私たちは、テレビや新聞、インターネットなどを通して、毎日さまざまなニュースに接しています。","我們透過電視、報紙及網路等媒介，每天接觸各種新聞。"],
+
+["同じ出来事でも、報道機関<mark data-level='N3'>によって</mark>、取り上げる内容や説明の仕方が異なることがあります。","即使是同一件事情，不同媒體所報導的內容及說明方式也可能有所不同。"],
+
+["ニュースを理解する<mark data-level='N2'>上で</mark>、事実と意見を区別することが重要です。","理解新聞時，區分事實與意見相當重要。"],
+
+["記事の見出しは、読者の関心を引くために短くまとめられています。","新聞標題為了吸引讀者的注意，通常會簡短地呈現。"],
+
+["見出しを読んだ<mark data-level='N3'>だけでは</mark>、出来事の背景まで理解することは難しいでしょう。","僅閱讀標題，恐怕很難理解事件的完整背景。"],
+
+["有名な報道機関の記事だ<mark data-level='N3'>からといって</mark>、内容を確認する必要がないとは限りません。","不能僅因為是知名媒體的文章，就認為不需要確認內容。"],
+
+["複数の記事を比較する<mark data-level='N3'>ことによって</mark>、異なる視点に気づくことができます。","藉由比較多篇文章，可以察覺不同的觀點。"],
+
+["また、記事が書かれた日時や情報源を確認することも大切です。","此外，確認文章撰寫的日期、時間及資訊來源也很重要。"],
+
+["自分の考えに合う情報ばかりを集めていると、物事を公平に判断できなくなる<mark data-level='N3'>おそれがあります</mark>。","如果只蒐集符合自己想法的資訊，可能會無法公平地判斷事情。"],
+
+["ニュースを読む際には、一つの意見にとらわれず、自分で考える姿勢を持つことが必要です。","閱讀新聞時，不應侷限於單一意見，而需要保持獨立思考的態度。"]
+
+],[
+
+["N3","～によって","依照不同對象而有所差異","名詞＋によって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～だけでは","僅憑……是不夠的","普通形／名詞＋だけでは"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～おそれがあります","恐怕會……、有……的風險","動詞辭書形／名詞＋の＋おそれがある"]
+
+],[
+
+["報道機関","ほうどうきかん","houdoukikan","新聞媒體、報導機構","名詞"],
+["取り上げる","とりあげる","toriageru","選取、提出報導","一段他動詞"],
+["事実","じじつ","jijitsu","事實","名詞"],
+["区別","くべつ","kubetsu","區分","名詞・サ變他動詞"],
+["見出し","みだし","midashi","標題","名詞"],
+["読者","どくしゃ","dokusha","讀者","名詞"],
+["背景","はいけい","haikei","背景","名詞"],
+["視点","してん","shiten","觀點","名詞"],
+["情報源","じょうほうげん","jouhougen","資訊來源","名詞"],
+["公平","こうへい","kouhei","公平","な形容詞"]
+
+],[
+
+["筆者は、なぜ複数の記事を読むことを勧めていますか。",["記事を読む時間を長くするため","新聞の販売数を増やすため","異なる視点から出来事を理解するため","自分と同じ意見を探すため"],2,"比較不同文章，有助於從不同觀點理解事件。"],
+
+["自分の考えに合う情報ばかりを集めると、どのような問題が起こりますか。",["公平な判断が難しくなる可能性がある","ニュースの内容を必ず正しく理解できる","情報源を確認しやすくなる","異なる意見を自然に理解できる"],0,"只接收符合自己觀點的資訊，可能影響客觀判斷。"],
+
+["筆者が最も伝えたいことは何ですか。",["有名な新聞だけを読むべきだ","見出しを中心に情報を集めるべきだ","ニュースを読む時間を減らすべきだ","情報を比較し、自分で考えることが大切だ"],3,"文章主旨是比較資訊、確認來源並保持獨立思考。"]
+
+]),
+
+// ====================
+// N3-166 網路與資訊社會
+// ====================
+
+article("166","インターネットと情報社会",[
+
+["インターネットの普及によって、私たちの情報の集め方は大きく変化しました。","隨著網路普及，我們蒐集資訊的方式發生了很大的變化。"],
+
+["以前は、必要な情報を得るために図書館へ行ったり、専門家に尋ねたりする必要がありました。","以前為了取得必要資訊，需要前往圖書館或詢問專家。"],
+
+["現在では、スマートフォンさえあれば、さまざまな情報を短時間で調べることができます。","現在只要有智慧型手機，就可以在短時間內查詢各種資訊。"],
+
+["インターネットが発達する<mark data-level='N3'>につれて</mark>、働き方や学習方法も変化しています。","隨著網路發展，工作及學習方式也正在改變。"],
+
+["便利になる<mark data-level='N2'>一方で</mark>、情報が多すぎて必要なものを選べないという問題も生じています。","在變得便利的同時，也出現資訊過多而難以選擇必要資訊的問題。"],
+
+["検索結果の上位に表示された情報が、必ず正しい<mark data-level='N3'>とは限りません</mark>。","顯示在搜尋結果前幾名的資訊，不一定是正確的。"],
+
+["情報を利用する<mark data-level='N2'>際に</mark>、発信者や更新日時を確認する習慣が必要です。","使用資訊時，需要養成確認發布者及更新日期時間的習慣。"],
+
+["利用目的<mark data-level='N2'>に応じて</mark>、適切な情報源を選ぶことも重要です。","依照使用目的選擇適當的資訊來源也很重要。"],
+
+["情報を集める能力<mark data-level='N2'>に加えて</mark>、その内容を判断する能力が求められています。","除了蒐集資訊的能力之外，也需要具備判斷資訊內容的能力。"],
+
+["これからの情報社会では、インターネットを便利な道具として使いながら、自分で考える力を育てることが大切です。","在未來的資訊社會中，將網路作為便利工具使用的同時，培養獨立思考能力相當重要。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～一方で","另一方面、同時存在不同情況","普通形＋一方で"],
+["N3","～とは限りません","不一定……","普通形＋とは限らない"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"]
+
+],[
+
+["普及","ふきゅう","fukyuu","普及","名詞・サ變自動詞"],
+["専門家","せんもんか","senmonka","專家","名詞"],
+["尋ねる","たずねる","tazuneru","詢問","一段他動詞"],
+["発達","はったつ","hattatsu","發達、發展","名詞・サ變自動詞"],
+["検索","けんさく","kensaku","搜尋","名詞・サ變他動詞"],
+["上位","じょうい","joui","前幾名、上位","名詞"],
+["表示","ひょうじ","hyouji","顯示","名詞・サ變他動詞"],
+["発信者","はっしんしゃ","hasshinsha","資訊發布者","名詞"],
+["更新","こうしん","koushin","更新","名詞・サ變他動詞"],
+["判断","はんだん","handan","判斷","名詞・サ變他動詞"]
+
+],[
+
+["インターネットの発達によって生じた問題は何ですか。",["専門家に質問できなくなったこと","多くの情報から必要なものを選ぶことが難しくなったこと","情報を調べる時間が必ず長くなったこと","図書館の情報がすべて失われたこと"],1,"文章指出資訊過多可能使人難以選擇必要的資訊。"],
+
+["検索結果について、筆者はどう考えていますか。",["上位の情報はすべて信頼できる","更新日時だけで正しさを判断できる","検索結果を利用するべきではない","表示順位だけでは情報の正しさを判断できない"],3,"搜尋排名並不代表資訊一定正確。"],
+
+["これからの情報社会で必要な能力は何ですか。",["情報を集め、その内容を判断する能力","できるだけ多くの情報を暗記する能力","検索結果をそのまま信じる能力","インターネットを使わずに生活する能力"],0,"作者強調蒐集資訊與判斷資訊的能力同樣重要。"]
+
+]),
+
+// ====================
+// N3-167 社群媒體與資訊可信度
+// ====================
+
+article("167","SNSと情報の信頼性",[
+
+["SNSは、友人との交流や情報収集の手段として広く利用されています。","社群媒體被廣泛用作與朋友交流及蒐集資訊的工具。"],
+
+["誰でも簡単に情報を発信できる<mark data-level='N2'>一方で</mark>、正しくない情報が広がる場合もあります。","任何人都能輕易發布資訊，但同時也可能傳播不正確的資訊。"],
+
+["特に、人々の不安や驚きを引き起こす投稿は、短時間で多くの人に共有されることがあります。","尤其是引發人們不安或驚訝的貼文，有時會在短時間內被大量分享。"],
+
+["多くの人が共有している<mark data-level='N3'>からといって</mark>、その内容が正しいとは限りません。","不能僅因許多人分享，就認為其內容一定正確。"],
+
+["情報の信頼性を判断する<mark data-level='N2'>上で</mark>、元の情報源を確認することが重要です。","判斷資訊可信度時，確認原始資訊來源相當重要。"],
+
+["写真や動画がある場合でも、撮影された日時や場所が説明と一致しているかを確認する必要があります。","即使附有照片或影片，也需要確認拍攝日期、時間及地點是否與說明一致。"],
+
+["内容を確認せずに共有すると、誤った情報を広げてしまう<mark data-level='N3'>おそれがあります</mark>。","若未確認內容就分享，可能會傳播錯誤資訊。"],
+
+["情報を共有する<mark data-level='N2'>前に</mark>、一度立ち止まって考える習慣を持つことが大切です。","分享資訊之前，養成先停下來思考的習慣相當重要。"],
+
+["SNSを適切に利用する<mark data-level='N3'>ことによって</mark>、必要な情報を得たり、人との交流を深めたりすることができます。","藉由適當使用社群媒體，可以取得必要資訊並加深人際交流。"],
+
+["便利さだけでなく、情報を発信する責任についても考える必要があります。","除了便利性之外，也需要思考發布資訊所應承擔的責任。"]
+
+],[
+
+["N2","～一方で","另一方面、同時存在不同情況","普通形＋一方で"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～おそれがあります","恐怕會……、有……的風險","動詞辭書形／名詞＋の＋おそれがある"],
+["N2","～前に","在……之前","動詞辭書形／名詞＋の＋前に"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["交流","こうりゅう","kouryuu","交流","名詞・サ變自動詞"],
+["発信","はっしん","hasshin","發布、傳送","名詞・サ變他動詞"],
+["投稿","とうこう","toukou","投稿、發布貼文","名詞・サ變自動詞"],
+["引き起こす","ひきおこす","hikiokosu","引起、造成","五段他動詞"],
+["共有","きょうゆう","kyouyuu","共享、分享","名詞・サ變他動詞"],
+["信頼性","しんらいせい","shinraisei","可信度、可靠性","名詞"],
+["撮影","さつえい","satsuei","拍攝","名詞・サ變他動詞"],
+["一致","いっち","icchi","一致、相符","名詞・サ變自動詞"],
+["立ち止まる","たちどまる","tachidomaru","停下腳步","五段自動詞"],
+["責任","せきにん","sekinin","責任","名詞"]
+
+],[
+
+["写真や動画がある投稿について、何を確認する必要がありますか。",["撮影に使われた機械の価格","投稿者の友人の数","撮影日時や場所が説明と一致しているか","写真や動画の長さだけ"],2,"照片及影片也可能與說明不符，因此需要確認時間及地點。"],
+
+["多くの人が共有している情報について、正しいものはどれですか。",["共有された回数が多ければ正しい","共有された回数だけでは信頼性を判断できない","写真があれば確認する必要はない","友人から届いた情報は必ず正しい"],1,"分享次數不能作為資訊正確性的充分依據。"],
+
+["筆者のSNSに対する考え方はどれですか。",["情報の信頼性や発信する責任を考えながら利用するべきだ","SNSでの情報共有をすべて禁止するべきだ","便利さを優先してすぐに共有するべきだ","SNSでは人との交流を避けるべきだ"],0,"作者並不否定社群媒體，而是強調負責任地使用。"]
+
+]),
+
+// ====================
+// N3-168 人工智慧與社會變化
+// ====================
+
+article("168","人工知能と社会の変化",[
+
+["近年、人工知能は私たちの生活や仕事のさまざまな場面で利用されています。","近年來，人工智慧被應用於生活及工作的各種場合。"],
+
+["大量のデータを分析する<mark data-level='N3'>ことによって</mark>、人間の作業を支援できる場合があります。","藉由分析大量資料，在某些情況下可以協助人類工作。"],
+
+["人工知能の技術が発展する<mark data-level='N3'>につれて</mark>、仕事に必要な能力も変化しています。","隨著人工智慧技術發展，工作所需的能力也正在改變。"],
+
+["作業の効率が高まる<mark data-level='N2'>一方で</mark>、新しい技術を学ぶ必要性も高まっています。","工作效率提高的同時，學習新技術的必要性也正在增加。"],
+
+["人工知能が作成した文章や分析結果が、常に正しい<mark data-level='N3'>わけではありません</mark>。","人工智慧產生的文章及分析結果，並非永遠正確。"],
+
+["人工知能を仕事で活用する<mark data-level='N2'>上で</mark>、人間による確認や判断が重要になります。","在工作中運用人工智慧時，人類的確認及判斷相當重要。"],
+
+["仕事の内容に応じて、人間と人工知能の役割を適切に分ける必要があります。","需要依照工作內容，適當分配人類與人工智慧的角色。"],
+
+["技術的な知識<mark data-level='N2'>に加えて</mark>、問題を発見したり、他の人と協力したりする能力も求められます。","除了技術知識之外，也需要發現問題及與他人合作的能力。"],
+
+["新しい技術の登場によって、これまで存在しなかった仕事が生まれる可能性もあります。","隨著新技術出現，也可能產生過去不存在的工作。"],
+
+["人工知能を恐れるだけでなく、その特徴や限界を理解して活用する姿勢が大切です。","不應只是害怕人工智慧，而應理解其特性及限制，並保持適當運用的態度。"]
+
+],[
+
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～一方で","另一方面、同時存在不同情況","普通形＋一方で"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"]
+
+],[
+
+["人工知能","じんこうちのう","jinkouchinou","人工智慧","名詞"],
+["分析","ぶんせき","bunseki","分析","名詞・サ變他動詞"],
+["支援","しえん","shien","支援、協助","名詞・サ變他動詞"],
+["発展","はってん","hatten","發展","名詞・サ變自動詞"],
+["効率","こうりつ","kouritsu","效率","名詞"],
+["必要性","ひつようせい","hitsuyousei","必要性","名詞"],
+["活用","かつよう","katsuyou","有效運用","名詞・サ變他動詞"],
+["役割","やくわり","yakuwari","角色、職責","名詞"],
+["登場","とうじょう","toujou","登場、出現","名詞・サ變自動詞"],
+["限界","げんかい","genkai","極限、限制","名詞"]
+
+],[
+
+["人工知能を仕事で活用する際に重要なことは何ですか。",["人間がすべての作業をやめること","人工知能の結果を人間が確認し、判断すること","技術的な知識だけを身につけること","人工知能の利用を避けること"],1,"人工智慧的結果不一定正確，因此人類仍需要確認及判斷。"],
+
+["技術の発展によって、仕事はどのように変化すると考えられますか。",["新しい能力は必要なくなる","すべての仕事が同じ内容になる","人との協力が不要になる","新しい能力や仕事が必要になる可能性がある"],3,"技術發展可能改變所需能力，也可能創造新的工作。"],
+
+["筆者の考えに最も近いものはどれですか。",["人工知能は人間の判断より常に正確だ","人工知能の発展を止めるべきだ","人工知能の特徴と限界を理解して利用するべきだ","人工知能に関する知識だけが重要だ"],2,"文章主旨是理解人工智慧的特性與限制，再適當運用。"]
+
+]),
+
+// ====================
+// N3-169 為了保護個人資料
+// ====================
+
+article("169","個人情報を守るために",[
+
+["インターネット上のサービスを利用する際には、名前や住所などの個人情報を登録する場合があります。","使用網路服務時，有時需要登錄姓名及地址等個人資料。"],
+
+["サービスが便利になる<mark data-level='N2'>一方で</mark>、個人情報の管理も重要な課題となっています。","服務變得便利的同時，個人資料管理也成為重要課題。"],
+
+["個人情報が外部に漏れる<mark data-level='N3'>ことによって</mark>、さまざまな被害が発生する可能性があります。","個人資料外洩可能造成各種損害。"],
+
+["有名な企業の名前が書かれている<mark data-level='N3'>からといって</mark>、そのメールが本物だとは限りません。","不能僅因電子郵件上寫著知名企業名稱，就認為一定是真實的郵件。"],
+
+["不審なメールを受け取った<mark data-level='N2'>際に</mark>、すぐにリンクを開かないことが大切です。","收到可疑電子郵件時，不要立即開啟其中的連結相當重要。"],
+
+["個人情報を守る<mark data-level='N2'>上で</mark>、サービスごとに異なるパスワードを使用することも有効です。","保護個人資料時，為不同服務使用不同密碼也是有效方法。"],
+
+["二段階認証などを利用すれば、パスワードだけの場合よりも安全性を高められることがあります。","使用雙重驗證等功能，有時可以比僅使用密碼更有效地提高安全性。"],
+
+["企業による情報管理<mark data-level='N2'>に加えて</mark>、利用者自身の注意も必要です。","除了企業進行資訊管理之外，使用者本身也需要提高警覺。"],
+
+["利用していないサービスについては、登録した情報やアカウントの管理方法を見直すとよいでしょう。","對於未使用的服務，可以重新檢視已登錄資訊及帳號的管理方式。"],
+
+["日頃から情報の取り扱いに注意することが、安全にインターネットを利用するための基本です。","平時留意資訊的處理方式，是安全使用網路的基本原則。"]
+
+],[
+
+["N2","～一方で","另一方面、同時存在不同情況","普通形＋一方で"],
+["N3","～ことによって","藉由……、因為某種行為","動詞辭書形＋ことによって"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"]
+
+],[
+
+["個人情報","こじんじょうほう","kojinjouhou","個人資料","名詞"],
+["登録","とうろく","touroku","登錄、註冊","名詞・サ變他動詞"],
+["外部","がいぶ","gaibu","外部","名詞"],
+["漏れる","もれる","moreru","外洩、洩漏","一段自動詞"],
+["被害","ひがい","higai","損害、受害","名詞"],
+["不審","ふしん","fushin","可疑","な形容詞"],
+["本物","ほんもの","honmono","真品、真實的事物","名詞"],
+["二段階認証","にだんかいにんしょう","nidankaininshou","雙重驗證","名詞"],
+["安全性","あんぜんせい","anzensei","安全性","名詞"],
+["取り扱い","とりあつかい","toriatsukai","處理、管理方式","名詞"]
+
+],[
+
+["有名な企業の名前が書かれたメールについて、何が言えますか。",["企業名だけでは本物かどうか判断できない","有名な企業のメールは必ず安全である","すぐにリンクを開いて確認するべきだ","企業名があれば二段階認証は不要だ"],0,"知名企業的名稱也可能被冒用，不能僅憑名稱判斷真偽。"],
+
+["個人情報を守るための方法として本文にあるものはどれですか。",["すべてのサービスで同じパスワードを使う","利用していないアカウントを確認しない","サービスごとに異なるパスワードを使用する","メールに書かれたリンクをすぐに開く"],2,"不同服務使用不同密碼，可以降低密碼重複使用造成的風險。"],
+
+["本文の内容に最も合っているものはどれですか。",["個人情報の管理は企業だけの責任である","企業と利用者の両方が情報管理に注意する必要がある","二段階認証を使えばすべての被害を防げる","個人情報を守るにはインターネットを使ってはいけない"],1,"文章強調企業及使用者雙方都應重視個人資料保護。"]
+
+])
+
+];
+
+// ====================
+// 文法等級修正
+// ～前に 屬於基礎文法
+// ====================
+
+batch.forEach(function(a){
+
+if(a.id==="N3-167"){
+
+a.sentences.forEach(function(s){
+
+s[0]=s[0].replace(
+"<mark data-level='N2'>前に</mark>",
+"<mark data-level='N5'>前に</mark>"
+);
+
+});
+
+a.points.forEach(function(p){
+
+if(p[1]==="～前に"){
+p[0]="N5";
+}
+
+});
+
+}
+
+});
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function validPoints(points){
+return validRows(points,4,6)&&
+points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+});
+}
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<6||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validPoints(a.points)&&
+validRows(a.vocabulary,5,10)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式或文法標記錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id,a.title);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複，停止新增",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn(
+"N3文章長度超出建議範圍",
+a.id,
+length+"字"
+);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3社會新聞教材更新",
+"候選文章："+batch.length,
+"實際新增："+added,
+"重複編號略過："+skipped,
+"格式錯誤："+invalid,
+"文章長度警告："+lengthWarnings,
+"重複標題警告："+duplicateTitles,
+"重複內容阻擋："+duplicateContent
+);
+
+console.log(
+"正確答案位置統計",
+"A："+answerDistribution[0],
+"B："+answerDistribution[1],
+"C："+answerDistribution[2],
+"D："+answerDistribution[3]
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=169;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+"已收錄："+(168-missing.length)+"/168",
+"缺少教材："+(
+missing.length?missing.join("、"):"無"
+),
+"重複編號："+(
+duplicateIds.length?duplicateIds.join("、"):"無"
+)
+);
+
+// ====================
+// 社會新聞與教育系列
+// 階段性品質檢查
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var seriesTitles=new Set();
+var seriesContents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var seriesStats={
+articles:0,
+societyArticles:0,
+educationArticles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+for(var j=165;j<=169;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var target=targets[0];
+
+if(
+target.category!=="社會新聞"||
+!validArticle(target)
+){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(target);
+
+if(length<250||length>500){
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var tKey=normalizeTitle(target.title);
+var cKey=plainText(target);
+
+if(seriesTitles.has(tKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(seriesContents.has(cKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+seriesTitles.add(tKey);
+seriesContents.add(cKey);
+
+seriesStats.articles++;
+seriesStats.societyArticles++;
+
+seriesStats.sentences+=target.sentences.length;
+seriesStats.vocabulary+=target.vocabulary.length;
+seriesStats.grammar+=target.points.length;
+seriesStats.questions+=target.questions.length;
+seriesStats.characters+=length;
+
+target.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(c.charCodeAt(0)-0x60);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+target.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+seriesStats.grammarLevels[p[0]]++;
+
+});
+
+target.questions.forEach(function(q){
+seriesStats.answers[q.answer]++;
+});
+
+}
+
+seriesStats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+seriesStats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+seriesStats.averageLength=
+seriesStats.articles
+?Math.round(
+seriesStats.characters/
+seriesStats.articles
+)
+:0;
+
+var seriesPassed=
+seriesStats.articles===5&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var seriesReport={
+
+version:VERSION,
+category:"社會新聞與教育",
+expected:5,
+validArticles:seriesStats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:seriesStats,
+passed:seriesPassed
+
+};
+
+console.log(
+"社會新聞與教育系列階段性品質報告",
+seriesReport
+);
+
+console.table(seriesStats);
+console.table(seriesStats.grammarLevels);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingSocietyQuality=
+seriesReport;
+
+}
+
+if(seriesPassed){
+
+console.log(
+"社會新聞與教育系列前5篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"社會新聞與教育系列仍有教材需要檢查",
+seriesReport
+);
+
+}
+
+})();
+/* V2.8.3.8.2 N3 Society Reading Batch 2 */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.8.2";
+
+function article(id,title,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:"社會新聞",
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-170 少子高齡化與社會保障
+// ====================
+
+article("170","少子高齢化と社会保障",[
+
+["日本では、子どもの数が減少し、高齢者の割合が高くなる少子高齢化が進んでいます。","日本正面臨兒童人數減少、高齡人口比例提高的少子高齡化現象。"],
+
+["高齢者の割合が高くなる<mark data-level='N3'>につれて</mark>、医療や介護の需要も増えると考えられています。","隨著高齡人口比例提高，醫療及長期照護需求也被認為將會增加。"],
+
+["働く世代の人口が減少する<mark data-level='N2'>一方で</mark>、社会保障を必要とする人が増える可能性があります。","勞動年齡人口減少的同時，需要社會保障的人數可能增加。"],
+
+["社会保障制度を維持する<mark data-level='N2'>上で</mark>、安定した財源を確保することが重要です。","維持社會保障制度時，確保穩定的財政來源相當重要。"],
+
+["しかし、経済的な支援を増やした<mark data-level='N3'>からといって</mark>、少子化の問題がすぐに解決するとは限りません。","然而，不能僅因增加經濟支援，就認為少子化問題會立即獲得解決。"],
+
+["子育てへの支援<mark data-level='N2'>に加えて</mark>、仕事と家庭を両立できる環境を整える必要があります。","除了育兒支援之外，也需要建立能夠兼顧工作與家庭的環境。"],
+
+["高齢者が希望に応じて働き続けられる社会を作ることも、一つの対策です。","建立高齡者可以依照個人意願繼續工作的社會，也是對策之一。"],
+
+["地域の状況<mark data-level='N2'>に応じて</mark>、必要な医療や介護サービスを提供することも求められています。","也需要依照各地區的情況，提供必要的醫療及照護服務。"],
+
+["人口構成の変化は、特定の世代だけに関係する問題ではありません。","人口結構的變化，並非只與特定世代有關的問題。"],
+
+["すべての世代が安心して暮らせるように、長期的な視点から対策を考えることが大切です。","為了讓所有世代都能安心生活，從長期觀點思考對策相當重要。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～一方で","另一方面、同時存在不同情況","普通形＋一方で"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"]
+
+],[
+
+["少子高齢化","しょうしこうれいか","shoushikoureika","少子高齡化","名詞"],
+["割合","わりあい","wariai","比例","名詞"],
+["介護","かいご","kaigo","照護","名詞・サ變他動詞"],
+["需要","じゅよう","juyou","需求","名詞"],
+["世代","せだい","sedai","世代","名詞"],
+["社会保障","しゃかいほしょう","shakaihoshou","社會保障","名詞"],
+["財源","ざいげん","zaigen","財政來源","名詞"],
+["確保","かくほ","kakuho","確保","名詞・サ變他動詞"],
+["子育て","こそだて","kosodate","養育子女","名詞"],
+["人口構成","じんこうこうせい","jinkoukousei","人口結構","名詞"]
+
+],[
+
+["社会保障制度を維持するために重要なことは何ですか。",["医療サービスの種類を減らすこと","安定した財源を確保すること","高齢者全員に働いてもらうこと","子育てへの支援だけを増やすこと"],1,"文章指出維持社會保障制度需要穩定的財政來源。"],
+
+["筆者は経済的な子育て支援についてどう考えていますか。",["経済的な支援だけで十分だと考えている","経済的な支援には意味がないと考えている","地域による違いをなくすための対策だと考えている","経済的な支援とともに生活環境の改善も必要だと考えている"],3,"作者認為除了經濟支援，也需要改善工作及家庭生活環境。"],
+
+["本文の主旨に最も近いものはどれですか。",["人口構成の変化に対して社会全体で長期的な対策を考える必要がある","高齢者の就職を最優先にする必要がある","社会保障制度の変更だけで少子化を解決できる","医療サービスの充実が人口減少を直接解決する"],0,"作者強調少子高齡化需要整個社會共同面對，並採取長期對策。"]
+
+]),
+
+// ====================
+// N3-171 都市與地方的差距
+// ====================
+
+article("171","都市と地方の格差",[
+
+["都市部には、企業や学校、医療機関などが集中している地域が多くあります。","許多都市地區集中了企業、學校及醫療機構。"],
+
+["地方には豊かな自然や比較的広い住宅がある<mark data-level='N2'>一方で</mark>、生活に必要な施設が少ない地域もあります。","地方雖然擁有豐富的自然環境及相對寬敞的住宅，但部分地區的生活設施也較少。"],
+
+["若者が都市部へ移動する<mark data-level='N3'>につれて</mark>、地方の人口減少が進む場合があります。","隨著年輕人移往都市，部分地方的人口減少問題可能加劇。"],
+
+["人口が減少する<mark data-level='N3'>ことによって</mark>、公共交通機関や商店の維持が難しくなることもあります。","人口減少可能導致大眾運輸及商店難以維持。"],
+
+["しかし、都市部に住めば必ず生活が豊かになる<mark data-level='N3'>わけではありません</mark>。","然而，居住在都市並不代表生活一定會變得富裕。"],
+
+["住宅費や通勤時間など、都市部ならではの課題も存在します。","住宅費用及通勤時間等，也是都市特有的問題。"],
+
+["地方の活性化を考える<mark data-level='N2'>上で</mark>、その地域が持つ特徴を生かすことが重要です。","思考地方活化時，善用當地特色相當重要。"],
+
+["通信技術の発展により、地方に住みながら都市部の企業で働くという選択肢も広がっています。","隨著通訊技術發展，居住在地方並為都市企業工作的選擇也逐漸增加。"],
+
+["地域の課題<mark data-level='N2'>に応じて</mark>、交通や教育、医療などの環境を改善する必要があります。","需要依照各地區的課題，改善交通、教育及醫療等環境。"],
+
+["住む場所にかかわらず、自分に合った生活を選べる社会を目指すことが大切です。","不論居住地點為何，建立能選擇適合自己生活方式的社會相當重要。"]
+
+],[
+
+["N2","～一方で","另一方面、同時存在不同情況","普通形＋一方で"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N3","～ことによって","藉由……、由於某種行為","動詞辭書形＋ことによって"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"]
+
+],[
+
+["都市部","としぶ","toshibu","都市地區","名詞"],
+["格差","かくさ","kakusa","差距、不平等","名詞"],
+["集中","しゅうちゅう","shuuchuu","集中","名詞・サ變自他動詞"],
+["医療機関","いりょうきかん","iryoukikan","醫療機構","名詞"],
+["人口減少","じんこうげんしょう","jinkougenshou","人口減少","名詞"],
+["維持","いじ","iji","維持","名詞・サ變他動詞"],
+["住宅費","じゅうたくひ","juutakuhi","住宅費用","名詞"],
+["活性化","かっせいか","kasseika","活化、振興","名詞・サ變自他動詞"],
+["生かす","いかす","ikasu","善用、發揮","五段他動詞"],
+["選択肢","せんたくし","sentakushi","選項、選擇","名詞"]
+
+],[
+
+["地方の人口が減少すると、どのような問題が起こる可能性がありますか。",["住宅が必ず不足する","都市部への通勤時間が短くなる","公共交通機関や商店を維持することが難しくなる","通信技術が発展しなくなる"],2,"地方人口減少可能使大眾運輸及商店難以維持。"],
+
+["筆者は都市部での生活についてどう考えていますか。",["便利な面があるが、住宅費などの課題もある","地方よりも生活費が必ず安い","働く場所を自由に選べない","地方の生活よりも常に豊かである"],0,"作者認為都市生活具有便利性，但也有住宅費及通勤時間等問題。"],
+
+["地方の活性化について、本文の考えに最も近いものはどれですか。",["都市部と同じ施設をすべて作ることが必要だ","地域の特徴を生かしながら課題に合った改善を行うべきだ","若者を都市部へ移動させることが重要だ","通信技術の導入だけで問題を解決できる"],1,"地方活化應善用地區特色，並依照實際課題改善生活環境。"]
+
+]),
+
+// ====================
+// N3-172 外籍勞工與多元文化社會
+// ====================
+
+article("172","外国人労働者と多文化社会",[
+
+["日本では、人手不足などを背景に、さまざまな国から来た人々が働いています。","日本因人力不足等背景，有來自不同國家的人們在當地工作。"],
+
+["外国人労働者が増える<mark data-level='N3'>につれて</mark>、職場で異なる文化や習慣に接する機会も増えています。","隨著外籍勞工增加，職場接觸不同文化及習慣的機會也逐漸增加。"],
+
+["多様な価値観に触れる<mark data-level='N3'>ことによって</mark>、新しい考え方や仕事の進め方を学べる場合があります。","藉由接觸多元價值觀，有時可以學習新的思考及工作方式。"],
+
+["その<mark data-level='N2'>一方で</mark>、言葉や生活習慣の違いから、誤解が生じることもあります。","另一方面，也可能因語言及生活習慣的差異而產生誤解。"],
+
+["外国人と一緒に働く<mark data-level='N2'>上で</mark>、相手に分かりやすく説明することが重要です。","與外國人共同工作時，以對方容易理解的方式說明相當重要。"],
+
+["日本語が上手だからといって、日本の職場の習慣をすべて理解している<mark data-level='N3'>とは限りません</mark>。","即使日文很好，也不一定完全理解日本職場的所有習慣。"],
+
+["言語教育<mark data-level='N2'>に加えて</mark>、生活や仕事に関する相談を受けられる環境も必要です。","除了語言教育之外，也需要建立能夠提供生活及工作諮詢的環境。"],
+
+["企業には、国籍にかかわらず、公平な労働環境を整えることが求められます。","企業應建立不因國籍而有所差別的公平勞動環境。"],
+
+["外国人だけが日本の文化に合わせるのではなく、お互いの違いを理解する努力が大切です。","不應只要求外國人配合日本文化，雙方都應努力理解彼此的差異。"],
+
+["多文化社会を実現するためには、日常の交流を通して信頼関係を築く必要があります。","為了實現多元文化社會，需要透過日常交流建立信任關係。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N2","～一方で","另一方面","普通形＋一方で／その一方で"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～とは限りません","不一定……","普通形＋とは限らない"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"]
+
+],[
+
+["外国人労働者","がいこくじんろうどうしゃ","gaikokujinroudousha","外籍勞工","名詞"],
+["人手不足","ひとでぶそく","hitodebusoku","人力不足","名詞"],
+["多様","たよう","tayou","多元、多樣","な形容詞"],
+["価値観","かちかん","kachikan","價值觀","名詞"],
+["習慣","しゅうかん","shuukan","習慣","名詞"],
+["誤解","ごかい","gokai","誤解","名詞・サ變他動詞"],
+["生じる","しょうじる","shoujiru","產生、發生","一段自動詞"],
+["国籍","こくせき","kokuseki","國籍","名詞"],
+["労働環境","ろうどうかんきょう","roudoukankyou","勞動環境","名詞"],
+["信頼関係","しんらいかんけい","shinraikankei","信任關係","名詞"]
+
+],[
+
+["外国人労働者が増えることには、どのような利点がありますか。",["職場で説明する必要がなくなる","すべての人の価値観が同じになる","日本語教育が不要になる","異なる価値観から新しい考え方を学べる"],3,"接觸不同文化及價值觀，可以帶來新的思考與工作方式。"],
+
+["日本語が上手な外国人について、本文では何を述べていますか。",["職場の習慣について説明する必要はない","日本語の能力と職場の習慣への理解は必ずしも同じではない","日本語の能力があれば誤解は生じない","日本の文化を学ぶことはできない"],1,"語言能力良好，不代表一定完全理解當地職場文化。"],
+
+["筆者が多文化社会の実現に必要だと考えていることは何ですか。",["外国人に日本の習慣だけを教えること","職場で文化の違いについて話さないこと","お互いの違いを理解し、信頼関係を築くこと","言語教育だけに力を入れること"],2,"多元文化社會需要雙方理解彼此差異，並建立信任關係。"]
+
+]),
+
+// ====================
+// N3-173 工作方式改革與生活品質
+// ====================
+
+article("173","働き方改革と生活の質",[
+
+["働き方改革とは、労働環境を改善し、多様な働き方を実現するための取り組みです。","工作方式改革是為了改善勞動環境並實現多元工作方式而進行的措施。"],
+
+["通信技術が発展する<mark data-level='N3'>につれて</mark>、自宅や会社以外の場所で働く機会が増えています。","隨著通訊技術發展，在家中或公司以外場所工作的機會逐漸增加。"],
+
+["通勤時間を減らせる<mark data-level='N2'>一方で</mark>、仕事と私生活の区別が難しくなる場合もあります。","雖然可以減少通勤時間，但有時也會變得難以區分工作與私人生活。"],
+
+["労働時間を短くした<mark data-level='N3'>だけでは</mark>、仕事の負担が十分に減らないこともあります。","僅縮短工作時間，有時並不能充分減輕工作負擔。"],
+
+["業務の進め方を見直す<mark data-level='N3'>ことによって</mark>、無駄な作業を減らせる可能性があります。","藉由重新檢視業務執行方式，有可能減少不必要的作業。"],
+
+["働き方を改善する<mark data-level='N2'>上で</mark>、従業員の意見を聞くことも重要です。","改善工作方式時，聽取員工意見也相當重要。"],
+
+["企業には、仕事内容や従業員の事情<mark data-level='N2'>に応じて</mark>、適切な制度を整えることが求められています。","企業需要依照工作內容及員工的個別情況，建立適當的制度。"],
+
+["すべての職種で同じ働き方ができるとは限りません。","並非所有職業都能採用相同的工作方式。"],
+
+["十分な休息を取ることは、健康の維持だけでなく、仕事の質を高めることにもつながります。","獲得充分休息，不僅有助於維持健康，也有助於提高工作品質。"],
+
+["働き方改革では、業務の効率と生活の質の両方を考えることが大切です。","工作方式改革應同時考量業務效率與生活品質。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～一方で","另一方面、同時存在不同情況","普通形＋一方で"],
+["N3","～だけでは","僅憑……是不夠的","普通形／名詞＋だけでは"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"]
+
+],[
+
+["働き方改革","はたらきかたかいかく","hatarakikatakaikaku","工作方式改革","名詞"],
+["取り組み","とりくみ","torikumi","措施、努力","名詞"],
+["私生活","しせいかつ","shiseikatsu","私人生活","名詞"],
+["区別","くべつ","kubetsu","區分","名詞・サ變他動詞"],
+["労働時間","ろうどうじかん","roudoujikan","工作時間","名詞"],
+["負担","ふたん","futan","負擔","名詞・サ變他動詞"],
+["見直す","みなおす","minaosu","重新檢視","五段他動詞"],
+["従業員","じゅうぎょういん","juugyouin","員工","名詞"],
+["職種","しょくしゅ","shokushu","職業類別","名詞"],
+["休息","きゅうそく","kyuusoku","休息","名詞・サ變自動詞"]
+
+],[
+
+["自宅で働くことには、どのような課題がありますか。",["仕事と私生活を区別しにくくなる場合がある","通勤時間が長くなる場合がある","すべての業務が非効率になる","従業員の意見を聞けなくなる"],0,"居家工作雖然減少通勤時間，但可能使工作與私人生活的界線變得模糊。"],
+
+["労働時間を短くすることについて、筆者はどう考えていますか。",["労働時間を短くする必要はない","すべての職種で同じ時間にするべきだ","時間を短くするだけでなく業務の進め方も改善する必要がある","労働時間を短くすれば仕事の負担は必ずなくなる"],2,"作者認為除了縮短工作時間，也需要重新檢視工作流程。"],
+
+["働き方改革で重視すべきことは何ですか。",["従業員の希望だけを優先すること","すべての業務を自宅で行うこと","企業の利益だけを増やすこと","業務効率と生活の質を両立させること"],3,"文章強調工作效率與生活品質應同時兼顧。"]
+
+]),
+
+// ====================
+// N3-174 地方社區與志工活動
+// ====================
+
+article("174","地域社会とボランティア活動",[
+
+["地域社会では、住民が協力してさまざまな課題に取り組んでいます。","在地方社區中，居民共同合作處理各種課題。"],
+
+["高齢者の生活支援や環境美化、子どもの学習支援など、ボランティア活動の内容は多様です。","志工活動內容相當多元，包括高齡者生活支援、環境美化及兒童學習支援等。"],
+
+["活動に参加する<mark data-level='N3'>ことによって</mark>、普段は接する機会の少ない人々と交流することができます。","藉由參加活動，可以與平時較少接觸的人們交流。"],
+
+["地域の人々との交流が増える<mark data-level='N3'>につれて</mark>、地域に対する理解も深まります。","隨著與當地居民的交流增加，對地方社區的理解也會加深。"],
+
+["活動を続ける<mark data-level='N2'>上で</mark>、参加者が無理をしないことが重要です。","持續參與活動時，避免參加者承受過大負擔相當重要。"],
+
+["参加する時間が短い<mark data-level='N3'>からといって</mark>、地域に貢献できないわけではありません。","不能僅因參加時間較短，就認為無法對地方社區作出貢獻。"],
+
+["自分の経験や能力<mark data-level='N2'>に応じて</mark>、参加できる活動を選ぶことができます。","可以依照自己的經驗及能力，選擇適合參與的活動。"],
+
+["住民による活動<mark data-level='N2'>に加えて</mark>、行政や専門機関との協力も必要になる場合があります。","除了居民自行進行的活動之外，有時也需要與政府行政部門及專業機構合作。"],
+
+["ボランティアだけですべての地域課題を解決することは難しいでしょう。","僅依靠志工活動，恐怕很難解決所有地方問題。"],
+
+["それでも、一人一人ができることから始めることは、住みやすい地域社会を作るための大切な一歩です。","即使如此，每個人從自己能做到的事情開始，仍是建立宜居社區的重要一步。"]
+
+],[
+
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"]
+
+],[
+
+["住民","じゅうみん","juumin","居民","名詞"],
+["取り組む","とりくむ","torikumu","致力於、著手處理","五段自動詞"],
+["生活支援","せいかつしえん","seikatsushien","生活支援","名詞"],
+["環境美化","かんきょうびか","kankyoubi ka".replace(" ",""),"環境美化","名詞"],
+["参加者","さんかしゃ","sankasha","參加者","名詞"],
+["深まる","ふかまる","fukamaru","加深","五段自動詞"],
+["貢献","こうけん","kouken","貢獻","名詞・サ變自動詞"],
+["能力","のうりょく","nouryoku","能力","名詞"],
+["行政","ぎょうせい","gyousei","行政","名詞"],
+["専門機関","せんもんきかん","senmonkikan","專業機構","名詞"]
+
+],[
+
+["ボランティア活動に参加する利点として、本文にあるものはどれですか。",["すべての地域課題を解決できる","地域の人々と交流し、理解を深められる","行政による支援が不要になる","専門的な能力が必ず身につく"],1,"參與志工活動有助於增加人際交流，並加深對地方社區的理解。"],
+
+["活動を長く続けるためには、何が重要ですか。",["参加する時間をできるだけ長くすること","すべての活動に参加すること","自分の能力に関係なく難しい活動を選ぶこと","無理をせず、自分に合った活動を選ぶこと"],3,"依照自己的能力選擇適合的活動，避免過大負擔，較有利於持續參與。"],
+
+["筆者の考えに最も近いものはどれですか。",["小さな活動にも意味があり、必要に応じて他の機関と協力することが大切だ","地域の問題は住民だけで解決するべきだ","短時間の活動にはほとんど意味がない","行政が活動すれば住民の協力は必要ない"],0,"作者認為小規模的參與也有價值，必要時應與行政及專業機構合作。"]
+
+])
+
+];
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function validPoints(points){
+return validRows(points,4,6)&&
+points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+});
+}
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<6||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validPoints(a.points)&&
+validRows(a.vocabulary,5,10)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式或文法標記錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id,a.title);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複，停止新增",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn(
+"N3文章長度超出建議範圍",
+a.id,
+length+"字"
+);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3社會新聞教材更新",
+"候選文章："+batch.length,
+"實際新增："+added,
+"重複編號略過："+skipped,
+"格式錯誤："+invalid,
+"文章長度警告："+lengthWarnings,
+"重複標題警告："+duplicateTitles,
+"重複內容阻擋："+duplicateContent
+);
+
+console.log(
+"正確答案位置統計",
+"A："+answerDistribution[0],
+"B："+answerDistribution[1],
+"C："+answerDistribution[2],
+"D："+answerDistribution[3]
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=174;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+"已收錄："+(173-missing.length)+"/173",
+"缺少教材："+(
+missing.length?missing.join("、"):"無"
+),
+"重複編號："+(
+duplicateIds.length?duplicateIds.join("、"):"無"
+)
+);
+
+// ====================
+// 社會新聞與教育系列
+// 前10篇品質檢查
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var seriesTitles=new Set();
+var seriesContents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var seriesStats={
+articles:0,
+societyArticles:0,
+educationArticles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+for(var j=165;j<=174;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var target=targets[0];
+
+if(
+target.category!=="社會新聞"||
+!validArticle(target)
+){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(target);
+
+if(length<250||length>500){
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var tKey=normalizeTitle(target.title);
+var cKey=plainText(target);
+
+if(seriesTitles.has(tKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(seriesContents.has(cKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+seriesTitles.add(tKey);
+seriesContents.add(cKey);
+
+seriesStats.articles++;
+seriesStats.societyArticles++;
+
+seriesStats.sentences+=target.sentences.length;
+seriesStats.vocabulary+=target.vocabulary.length;
+seriesStats.grammar+=target.points.length;
+seriesStats.questions+=target.questions.length;
+seriesStats.characters+=length;
+
+target.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(c.charCodeAt(0)-0x60);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+target.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+seriesStats.grammarLevels[p[0]]++;
+
+});
+
+target.questions.forEach(function(q){
+seriesStats.answers[q.answer]++;
+});
+
+}
+
+seriesStats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+seriesStats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+seriesStats.averageLength=
+seriesStats.articles
+?Math.round(
+seriesStats.characters/
+seriesStats.articles
+)
+:0;
+
+var seriesPassed=
+seriesStats.articles===10&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var seriesReport={
+
+version:VERSION,
+category:"社會新聞與教育",
+expected:10,
+validArticles:seriesStats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:seriesStats,
+passed:seriesPassed
+
+};
+
+console.log(
+"社會新聞與教育系列前10篇結構品質報告",
+seriesReport
+);
+
+console.table(seriesStats);
+console.table(seriesStats.grammarLevels);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingSocietyQuality=
+seriesReport;
+
+}
+
+if(seriesPassed){
+
+console.log(
+"社會新聞與教育系列前10篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"社會新聞與教育系列仍有教材需要檢查",
+seriesReport
+);
+
+}
+
+})();
+/* V2.8.3.8.3 N3 Education Reading Batch 3 */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.8.3";
+
+function article(id,title,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:"學校教育",
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-175 日本的學校教育制度
+// ====================
+
+article("175","日本の学校教育制度",[
+
+["日本の学校教育は、一般的に小学校、中学校、高等学校、大学などの段階に分かれています。","日本的學校教育一般分為小學、國中、高中及大學等階段。"],
+
+["小学校の六年間と中学校の三年間を合わせた九年間が、義務教育となっています。","小學六年與國中三年，合計九年為義務教育。"],
+
+["学校では、知識を身につける<mark data-level='N3'>だけでなく</mark>、集団生活に必要な能力も学びます。","在學校不僅學習知識，也學習團體生活所需的能力。"],
+
+["学年が上がる<mark data-level='N3'>につれて</mark>、授業の内容はより専門的になっていきます。","隨著年級升高，課程內容也逐漸變得更加專業。"],
+
+["生徒は自分の興味や将来の目標<mark data-level='N2'>に応じて</mark>、進学先を選ぶことになります。","學生會依照自己的興趣及未來目標，選擇升學方向。"],
+
+["大学に進学することが、すべての人にとって最善の選択である<mark data-level='N3'>とは限りません</mark>。","升讀大學不一定是每個人最好的選擇。"],
+
+["専門学校などで実践的な技術を学ぶという方法もあります。","也可以在專門學校等機構學習實務技術。"],
+
+["社会の変化<mark data-level='N3'>に合わせて</mark>、学校で教えられる内容も少しずつ変化しています。","配合社會的變化，學校教授的內容也逐漸改變。"],
+
+["学校での学習を<mark data-level='N3'>通して</mark>、自分の得意なことや興味のある分野を発見することができます。","透過學校學習，可以發現自己擅長的事情及感興趣的領域。"],
+
+["教育制度を理解した上で、自分に合った進路を考えることが大切です。","在理解教育制度之後，思考適合自己的未來方向相當重要。"]
+
+],[
+
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"],
+["N3","～とは限りません","不一定……","普通形＋とは限らない"],
+["N3","～に合わせて","配合……、依照……","名詞＋に合わせて"],
+["N3","～を通して","透過……","名詞＋を通して"]
+
+],[
+
+["教育制度","きょういくせいど","kyouikuseido","教育制度","名詞"],
+["段階","だんかい","dankai","階段","名詞"],
+["義務教育","ぎむきょういく","gimukyouiku","義務教育","名詞"],
+["集団生活","しゅうだんせいかつ","shuudanseikatsu","團體生活","名詞"],
+["学年","がくねん","gakunen","年級","名詞"],
+["進学","しんがく","shingaku","升學","名詞・サ變自動詞"],
+["最善","さいぜん","saizen","最佳、最好的","名詞"],
+["専門学校","せんもんがっこう","senmongakkou","專門學校","名詞"],
+["実践的","じっせんてき","jissenteki","實務性的","な形容詞"],
+["進路","しんろ","shinro","升學或就業方向","名詞"]
+
+],[
+
+["日本の義務教育は何年間ですか。",["六年間","九年間","十二年間","十六年間"],1,"日本的小學六年與國中三年，合計九年為義務教育。"],
+
+["筆者は大学への進学についてどう考えていますか。",["大学以外の教育機関では技術を学べない","すべての生徒が大学へ進学するべきだ","大学への進学は将来の目標と関係がない","自分の目標によっては大学以外の選択も適切である"],3,"作者認為應依照個人興趣及未來目標選擇適合的教育途徑。"],
+
+["本文の主旨に最も近いものはどれですか。",["教育制度を理解し、自分に合った進路を選ぶことが重要だ","義務教育の期間を長くすることが重要だ","専門的な知識だけを学校で学ぶべきだ","社会の変化に関係なく教育内容を維持するべきだ"],0,"本文強調理解教育制度並選擇適合自己的未來方向。"]
+
+]),
+
+// ====================
+// N3-176 學校教育與尊重個人特質
+// ====================
+
+article("176","学校教育と個性の尊重",[
+
+["学校には、さまざまな性格や能力を持つ生徒が集まっています。","學校聚集了具有不同性格及能力的學生。"],
+
+["同じ授業を受けていても、生徒<mark data-level='N3'>によって</mark>理解の速さや興味を持つ分野は異なります。","即使接受相同課程，不同學生的理解速度及感興趣的領域也有所不同。"],
+
+["ある生徒は数学が得意である一方、別の生徒は音楽や美術に才能を持っているかもしれません。","有些學生擅長數學，另一些學生則可能具有音樂或美術方面的才能。"],
+
+["試験の点数が低い<mark data-level='N3'>からといって</mark>、その生徒に能力がないと判断するべきではありません。","不能僅因考試分數較低，就判斷該名學生沒有能力。"],
+
+["苦手な分野を改善する<mark data-level='N3'>とともに</mark>、得意な分野を伸ばすことも重要です。","在改善不擅長領域的同時，發展擅長的領域也很重要。"],
+
+["教師が一人一人の特徴を理解する<mark data-level='N3'>ことによって</mark>、より適切な指導ができるようになります。","藉由教師理解每位學生的特質，可以提供更適當的指導。"],
+
+["生徒自身も、他人と比較する<mark data-level='N3'>ばかりでなく</mark>、自分の成長に目を向ける必要があります。","學生本身也不應只是與他人比較，而需要關注自己的成長。"],
+
+["自分の意見を安心して伝えられる環境は、積極的に学ぶ態度を育てることにつながります。","能夠安心表達自身意見的環境，有助於培養積極學習的態度。"],
+
+["個性を尊重するということは、学校の規則を守らなくてもよいという<mark data-level='N3'>わけではありません</mark>。","尊重個人特質並不代表可以不遵守學校規定。"],
+
+["お互いの違いを認めながら、協力して学べる環境を作ることが大切です。","在認同彼此差異的同時，建立能共同合作學習的環境相當重要。"]
+
+],[
+
+["N3","～によって","依照不同對象而有所差異","名詞＋によって"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N3","～とともに","與……同時","動詞辭書形＋とともに"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～ばかりでなく","不僅……而且……","普通形／名詞＋ばかりでなく"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"]
+
+],[
+
+["個性","こせい","kosei","個人特質、個性","名詞"],
+["性格","せいかく","seikaku","性格","名詞"],
+["才能","さいのう","sainou","才能","名詞"],
+["判断","はんだん","handan","判斷","名詞・サ變他動詞"],
+["苦手","にがて","nigate","不擅長","な形容詞"],
+["伸ばす","のばす","nobasu","發展、提升","五段他動詞"],
+["指導","しどう","shidou","指導","名詞・サ變他動詞"],
+["積極的","せっきょくてき","sekkyokuteki","積極的","な形容詞"],
+["尊重","そんちょう","sonchou","尊重","名詞・サ變他動詞"],
+["認める","みとめる","mitomeru","認同、承認","一段他動詞"]
+
+],[
+
+["試験の点数が低い生徒について、筆者はどう考えていますか。",["点数が低ければ得意な分野もない","試験の結果を評価する必要はない","点数だけで生徒の能力全体を判断するべきではない","苦手な分野を改善する必要はない"],2,"作者認為考試分數無法完全代表學生的所有能力。"],
+
+["個性を尊重する教育について、本文の内容に合うものはどれですか。",["得意な分野を伸ばしながら苦手な分野も改善する","得意な分野だけを学ぶようにする","生徒ごとに学校の規則をなくす","すべての生徒に同じ能力を求める"],0,"文章指出應改善弱項，同時發展個人的優勢。"],
+
+["筆者が望んでいる学習環境はどのようなものですか。",["試験の成績だけを重視する環境","生徒が互いの違いを認め、協力できる環境","生徒同士が常に競争する環境","教師が生徒の意見をすべて決める環境"],1,"尊重彼此差異並共同合作，是作者所強調的學習環境。"]
+
+]),
+
+// ====================
+// N3-177 線上學習的可能性
+// ====================
+
+article("177","オンライン学習の可能性",[
+
+["インターネットの普及により、学校や自宅でオンライン学習を利用する機会が増えています。","隨著網路普及，在學校或家中使用線上學習的機會逐漸增加。"],
+
+["オンライン学習では、時間や場所<mark data-level='N2'>にかかわらず</mark>、教材を利用できる場合があります。","線上學習有時可以不受時間及地點限制地使用教材。"],
+
+["録画された授業なら、理解できなかった部分を繰り返し見ることもできます。","如果是錄製好的課程，也可以反覆觀看未理解的部分。"],
+
+["その<mark data-level='N2'>一方で</mark>、自分で学習時間を管理する必要があります。","另一方面，也需要自行管理學習時間。"],
+
+["教材をたくさん持っている<mark data-level='N3'>だけでは</mark>、十分な学習効果を得ることは難しいでしょう。","僅擁有大量教材，恐怕很難獲得充分的學習效果。"],
+
+["理解できなかった内容は、そのままにせず質問したり復習したりする<mark data-level='N3'>ようにします</mark>。","對於未理解的內容，不應放著不管，而應盡量提出問題或進行複習。"],
+
+["学習の目的<mark data-level='N2'>に応じて</mark>、動画や練習問題などを組み合わせることも効果的です。","依照學習目的搭配影片及練習題等教材，也是一種有效的方法。"],
+
+["対面授業には、教師や他の生徒と直接交流できるという利点があります。","實體課程具有能直接與教師及其他學生交流的優點。"],
+
+["オンライン学習は、対面授業に<mark data-level='N3'>代わって</mark>利用される場合もあれば、両者を組み合わせて利用される場合もあります。","線上學習有時會取代實體課程，有時則會與實體課程搭配使用。"],
+
+["それぞれの特徴を理解し、自分に合った学習方法を選ぶことが重要です。","理解各種方式的特性，並選擇適合自己的學習方法相當重要。"]
+
+],[
+
+["N2","～にかかわらず","不論……、不受……限制","名詞＋にかかわらず"],
+["N2","～一方で","另一方面","普通形＋一方で／その一方で"],
+["N3","～だけでは","僅憑……是不夠的","普通形／名詞＋だけでは"],
+["N3","～ようにします","努力做到……、養成習慣","動詞辭書形／ない形＋ようにする"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"],
+["N3","～に代わって","代替……、取代……","名詞＋に代わって"]
+
+],[
+
+["普及","ふきゅう","fukyuu","普及","名詞・サ變自動詞"],
+["教材","きょうざい","kyouzai","教材","名詞"],
+["録画","ろくが","rokuga","錄影","名詞・サ變他動詞"],
+["繰り返す","くりかえす","kurikaesu","反覆進行","五段他動詞"],
+["学習効果","がくしゅうこうか","gakushuukouka","學習效果","名詞"],
+["復習","ふくしゅう","fukushuu","複習","名詞・サ變他動詞"],
+["組み合わせる","くみあわせる","kumiawaseru","組合、搭配","一段他動詞"],
+["対面授業","たいめんじゅぎょう","taimenjugyou","實體面授課程","名詞"],
+["利点","りてん","riten","優點","名詞"],
+["特徴","とくちょう","tokuchou","特徵、特性","名詞"]
+
+],[
+
+["録画された授業にはどのような利点がありますか。",["学習時間を管理する必要がなくなる","教師に必ず直接質問できる","すべての教材を無料で利用できる","理解できなかった部分を繰り返し確認できる"],3,"錄製課程的優點之一，是可以反覆觀看未理解的部分。"],
+
+["オンライン学習で十分な効果を得るためには、何が必要ですか。",["教材の数を増やすことだけに集中する","学習時間を管理し、必要に応じて質問や復習を行う","動画を最後まで見ることだけを目標にする","対面授業を利用しないようにする"],1,"線上學習需要自主管理時間，並主動處理不理解的內容。"],
+
+["筆者の考えに最も近いものはどれですか。",["それぞれの学習方法の特徴を理解して選ぶことが大切だ","オンライン学習は対面授業より常に効果的だ","対面授業にはオンライン学習にない問題しかない","学習方法は教材の数によって決めるべきだ"],0,"作者認為應理解不同學習方式的特性，並選擇適合自己的方式。"]
+
+]),
+
+// ====================
+// N3-178 學習外語的意義
+// ====================
+
+article("178","外国語を学ぶ意味",[
+
+["外国語を学ぶ目的は、人によってさまざまです。","每個人學習外語的目的各不相同。"],
+
+["旅行や仕事のために学ぶ人もいれば、外国の文化に興味を持って学び始める人もいます。","有人為了旅行或工作而學習，也有人因對外國文化感興趣而開始學習。"],
+
+["外国語を学ぶ<mark data-level='N3'>ことによって</mark>、母語だけでは得られなかった情報に触れることができます。","藉由學習外語，可以接觸僅使用母語時無法取得的資訊。"],
+
+["単語や文法を覚える<mark data-level='N3'>だけでなく</mark>、その言語が使われる文化的な背景を知ることも大切です。","不僅需要記憶單字及文法，了解該語言的文化背景也很重要。"],
+
+["学習を続ける<mark data-level='N3'>うちに</mark>、以前は理解できなかった表現が少しずつ分かるようになります。","在持續學習的過程中，逐漸能理解以前不懂的表達方式。"],
+
+["間違えることを恐れていると、実際に外国語を使う機会を失ってしまうかもしれません。","如果害怕犯錯，可能會失去實際使用外語的機會。"],
+
+["完璧に話せるようになるまで待つ<mark data-level='N3'>よりも</mark>、今持っている知識を使ってみることが重要です。","與其等到能完美表達，不如試著運用目前已掌握的知識。"],
+
+["自分の興味に合った教材を選べば、学習を楽しみながら続けやすくなります。","選擇符合自己興趣的教材，就更容易享受並持續學習。"],
+
+["外国語の学習を<mark data-level='N3'>通して</mark>、自分とは異なる価値観や考え方を知ることもできます。","透過外語學習，也能了解與自己不同的價值觀及思考方式。"],
+
+["外国語は試験のためだけのものではなく、世界への理解を深める<mark data-level='N3'>ための</mark>手段でもあります。","外語並非僅用於考試，也是加深對世界理解的一種工具。"]
+
+],[
+
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～うちに","在……的過程中","動詞辭書形／ている形／ない形＋うちに"],
+["N3","～よりも","相較於……、與其……","普通形／名詞＋よりも"],
+["N3","～を通して","透過……","名詞＋を通して"],
+["N3","～ための","為了……的","動詞辭書形／名詞＋の＋ための＋名詞"]
+
+],[
+
+["外国語","がいこくご","gaikokugo","外語","名詞"],
+["目的","もくてき","mokuteki","目的","名詞"],
+["母語","ぼご","bogo","母語","名詞"],
+["文化的","ぶんかてき","bunkateki","文化方面的","な形容詞"],
+["背景","はいけい","haikei","背景","名詞"],
+["表現","ひょうげん","hyougen","表達方式","名詞・サ變他動詞"],
+["恐れる","おそれる","osoreru","害怕、恐懼","一段他動詞"],
+["完璧","かんぺき","kanpeki","完美","な形容詞"],
+["価値観","かちかん","kachikan","價值觀","名詞"],
+["手段","しゅだん","shudan","手段、方法","名詞"]
+
+],[
+
+["外国語を学ぶ利点として、本文にあるものはどれですか。",["母語だけでは得られなかった情報や価値観に触れられる","外国語を学べば必ず仕事が見つかる","文法を覚える必要がなくなる","外国の文化をすべて理解できる"],0,"外語學習能讓人接觸更多資訊、文化及不同價值觀。"],
+
+["外国語を実際に使うことについて、筆者はどう考えていますか。",["文法をすべて覚えるまで話すべきではない","間違いがなくなるまで練習を避けるべきだ","現在の知識を使いながら学ぶことが重要だ","試験に合格してから使うべきだ"],2,"作者鼓勵學習者運用目前的知識，不必等到完美才開始使用。"],
+
+["本文の主旨に最も近いものはどれですか。",["外国語学習の目的は試験の成績を上げることだけだ","外国語学習は世界への理解を深める手段でもある","外国語を学ぶには旅行することが必要だ","外国語の学習では単語だけを重視するべきだ"],1,"文章強調外語不只是考試工具，也是理解世界的媒介。"]
+
+]),
+
+// ====================
+// N3-179 考試與真正的學習能力
+// ====================
+
+article("179","試験と本当の学力",[
+
+["学校では、学習した内容をどの程度理解しているかを確認するために試験が行われます。","學校透過考試確認學生對所學內容的理解程度。"],
+
+["試験の結果は、自分の得意な分野や苦手な分野を知るための参考になります。","考試結果可以作為了解自身優勢及弱項的參考。"],
+
+["しかし、高い点数を取った<mark data-level='N3'>からといって</mark>、学んだ知識を実際に使えるとは限りません。","然而，不能僅因獲得高分，就認為一定能實際運用所學知識。"],
+
+["試験のために覚えた内容は、復習しなければ時間がたつにつれて忘れてしまうことがあります。","為了考試而記憶的內容，如果沒有複習，可能會隨時間經過而逐漸忘記。"],
+
+["知識を身につける<mark data-level='N3'>だけでなく</mark>、その知識を使って問題を解決する能力も必要です。","不僅需要掌握知識，也需要具備運用知識解決問題的能力。"],
+
+["間違えた問題について、なぜ間違えたのかを考える<mark data-level='N3'>ことによって</mark>、理解を深めることができます。","藉由思考答錯題目的原因，可以加深理解。"],
+
+["試験の結果<mark data-level='N2'>に基づいて</mark>、今後の学習計画を見直すことも重要です。","依據考試結果重新檢視未來的學習計畫也很重要。"],
+
+["他の人より高い点数を取ること<mark data-level='N3'>ばかりでなく</mark>、以前の自分からどれだけ成長したかにも注目するべきです。","不應只關注是否比他人獲得更高分，也應關注自己比過去進步了多少。"],
+
+["学力は一回の試験だけで完全に測れるものだという<mark data-level='N3'>わけではありません</mark>。","學習能力並不是只靠一次考試就能完全衡量的。"],
+
+["試験を学習の終点ではなく、次の成長につながる機会として考えることが大切です。","不應將考試視為學習的終點，而應將其視為促進下一階段成長的機會。"]
+
+],[
+
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N2","～に基づいて","依據……、根據……","名詞＋に基づいて"],
+["N3","～ばかりでなく","不僅……而且……","普通形／名詞＋ばかりでなく"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"]
+
+],[
+
+["学力","がくりょく","gakuryoku","學習能力、學業能力","名詞"],
+["程度","ていど","teido","程度","名詞"],
+["参考","さんこう","sankou","參考","名詞"],
+["知識","ちしき","chishiki","知識","名詞"],
+["身につける","みにつける","minitsukeru","掌握、習得","一段他動詞"],
+["解決","かいけつ","kaiketsu","解決","名詞・サ變他動詞"],
+["深める","ふかめる","fukameru","加深","一段他動詞"],
+["注目","ちゅうもく","chuumoku","注目、關注","名詞・サ變自動詞"],
+["測る","はかる","hakaru","衡量、測量","五段他動詞"],
+["終点","しゅうてん","shuuten","終點","名詞"]
+
+],[
+
+["試験の結果は、どのように利用できると述べられていますか。",["学習を終了する時期を決めるために利用する","他の人の能力を判断するためだけに利用する","覚えた知識を忘れないようにするためだけに利用する","自分の得意な分野や苦手な分野を知るために利用する"],3,"考試結果可以協助學習者了解自己的優勢及弱項。"],
+
+["間違えた問題について、筆者は何を勧めていますか。",["正しい答えだけを暗記すること","点数の高い人の答えを写すこと","間違えた理由を考えて理解を深めること","同じ分野の学習を避けること"],2,"作者建議分析答錯的原因，以加深對知識的理解。"],
+
+["筆者は試験をどのようなものとして考えていますか。",["次の学習や成長につながる機会","学力のすべてを決定するもの","学習を終えるための最終目標","他人との競争だけを目的とするもの"],0,"文章將考試視為下一階段學習與成長的機會，而不是終點。"]
+
+])
+
+];
+
+// ====================
+// 文法參考等級統一
+// ====================
+
+var grammarCorrections={
+
+"～とともに":"N2",
+"～よりも":"N4",
+"～ための":"N4",
+"～ばかりでなく":"N2",
+"～ようにします":"N4"
+
+};
+
+batch.forEach(function(a){
+
+a.points.forEach(function(p){
+
+var corrected=grammarCorrections[p[1]];
+
+if(!corrected||corrected===p[0]){
+return;
+}
+
+var oldLevel=p[0];
+var pattern=p[1].replace(/[～〜~]/g,"");
+
+a.sentences.forEach(function(s){
+
+var oldMark=
+"<mark data-level='"+oldLevel+"'>"+
+pattern+"</mark>";
+
+var newMark=
+"<mark data-level='"+corrected+"'>"+
+pattern+"</mark>";
+
+s[0]=s[0].split(oldMark).join(newMark);
+
+});
+
+p[0]=corrected;
+
+});
+
+});
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function validPoints(points){
+return validRows(points,4,6)&&
+points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+});
+}
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<6||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validPoints(a.points)&&
+validRows(a.vocabulary,5,10)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式或文法標記錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id,a.title);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複，停止新增",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn(
+"N3文章長度超出建議範圍",
+a.id,
+length+"字"
+);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3學校教育教材更新",
+"候選文章："+batch.length,
+"實際新增："+added,
+"重複編號略過："+skipped,
+"格式錯誤："+invalid,
+"文章長度警告："+lengthWarnings,
+"重複標題警告："+duplicateTitles,
+"重複內容阻擋："+duplicateContent
+);
+
+console.log(
+"正確答案位置統計",
+"A："+answerDistribution[0],
+"B："+answerDistribution[1],
+"C："+answerDistribution[2],
+"D："+answerDistribution[3]
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=179;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+"已收錄："+(178-missing.length)+"/178",
+"缺少教材："+(
+missing.length?missing.join("、"):"無"
+),
+"重複編號："+(
+duplicateIds.length?duplicateIds.join("、"):"無"
+)
+);
+
+// ====================
+// 社會新聞與教育系列
+// 前15篇品質檢查
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var seriesTitles=new Set();
+var seriesContents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var seriesStats={
+articles:0,
+societyArticles:0,
+educationArticles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+for(var j=165;j<=179;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var target=targets[0];
+
+var expectedCategory=
+j<=174?"社會新聞":"學校教育";
+
+if(
+target.category!==expectedCategory||
+!validArticle(target)
+){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(target);
+
+if(length<250||length>500){
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var tKey=normalizeTitle(target.title);
+var cKey=plainText(target);
+
+if(seriesTitles.has(tKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(seriesContents.has(cKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+seriesTitles.add(tKey);
+seriesContents.add(cKey);
+
+seriesStats.articles++;
+
+if(target.category==="社會新聞"){
+seriesStats.societyArticles++;
+}
+
+if(target.category==="學校教育"){
+seriesStats.educationArticles++;
+}
+
+seriesStats.sentences+=target.sentences.length;
+seriesStats.vocabulary+=target.vocabulary.length;
+seriesStats.grammar+=target.points.length;
+seriesStats.questions+=target.questions.length;
+seriesStats.characters+=length;
+
+target.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(c.charCodeAt(0)-0x60);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+target.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+seriesStats.grammarLevels[p[0]]++;
+
+});
+
+target.questions.forEach(function(q){
+seriesStats.answers[q.answer]++;
+});
+
+}
+
+seriesStats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+seriesStats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+seriesStats.averageLength=
+seriesStats.articles
+?Math.round(
+seriesStats.characters/
+seriesStats.articles
+)
+:0;
+
+var seriesPassed=
+seriesStats.articles===15&&
+seriesStats.societyArticles===10&&
+seriesStats.educationArticles===5&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var seriesReport={
+
+version:VERSION,
+category:"社會新聞與教育",
+expected:15,
+validArticles:seriesStats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:seriesStats,
+passed:seriesPassed
+
+};
+
+console.log(
+"社會新聞與教育系列前15篇結構品質報告",
+seriesReport
+);
+
+console.table(seriesStats);
+console.table(seriesStats.grammarLevels);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingSocietyQuality=
+seriesReport;
+
+}
+
+if(seriesPassed){
+
+console.log(
+"社會新聞與教育系列前15篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"社會新聞與教育系列仍有教材需要檢查",
+seriesReport
+);
+
+}
+
+})();
+/* V2.8.3.8.4 N3 Education Reading Batch 4 */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.8.4";
+
+function article(id,title,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:"學校教育",
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-180 終身學習的重要性
+// ====================
+
+article("180","生涯学習の重要性",[
+
+["学習は学校を卒業した時点で終わるものではありません。","學習並不是在學校畢業時就結束的事情。"],
+
+["社会が変化する<mark data-level='N3'>につれて</mark>、生活や仕事に必要な知識も変わっていきます。","隨著社會變化，生活及工作所需的知識也會逐漸改變。"],
+
+["生涯学習とは、年齢<mark data-level='N2'>にかかわらず</mark>、人生を通して学び続けることです。","終身學習是指不論年齡，在整個人生中持續學習。"],
+
+["仕事に役立つ知識<mark data-level='N3'>だけでなく</mark>、趣味や文化について学ぶことにも意味があります。","不僅是對工作有幫助的知識，學習興趣及文化方面的內容也具有意義。"],
+
+["新しい分野に挑戦する<mark data-level='N3'>ことによって</mark>、これまで知らなかった世界に触れることができます。","藉由挑戰新的領域，可以接觸過去所不了解的世界。"],
+
+["しかし、毎日長時間勉強しなければならない<mark data-level='N3'>わけではありません</mark>。","然而，並不是每天都必須長時間學習。"],
+
+["通勤時間や休日などを利用して、少しずつ学習を進める方法もあります。","也可以利用通勤時間或休假日等時間，逐步進行學習。"],
+
+["学習を続ける<mark data-level='N3'>うちに</mark>、新しい目標が見つかることもあります。","在持續學習的過程中，有時也會發現新的目標。"],
+
+["学んだことを家族や友人と共有すれば、人との交流を深めるきっかけにもなります。","如果與家人或朋友分享所學，也能成為加深人際交流的契機。"],
+
+["自分の生活に合った方法で学び続けることが、人生を豊かにする一つの手段だと考えられます。","以適合自己生活的方式持續學習，可視為豐富人生的方法之一。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～にかかわらず","不論……、不受……限制","名詞＋にかかわらず"],
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N3","～うちに","在……的過程中","動詞辭書形／ている形／ない形＋うちに"]
+
+],[
+
+["生涯学習","しょうがいがくしゅう","shougaigakushuu","終身學習","名詞"],
+["時点","じてん","jiten","時間點","名詞"],
+["卒業","そつぎょう","sotsugyou","畢業","名詞・サ變自動詞"],
+["分野","ぶんや","bunya","領域","名詞"],
+["挑戦","ちょうせん","chousen","挑戰","名詞・サ變自動詞"],
+["通勤","つうきん","tsuukin","通勤","名詞・サ變自動詞"],
+["目標","もくひょう","mokuhyou","目標","名詞"],
+["共有","きょうゆう","kyouyuu","共享、分享","名詞・サ變他動詞"],
+["きっかけ","きっかけ","kikkake","契機、起因","名詞"],
+["豊か","ゆたか","yutaka","豐富、富足","な形容詞"]
+
+],[
+
+["生涯学習について、本文の説明に合うものはどれですか。",["年齢に関係なく学び続けることである","仕事に必要な知識だけを学ぶことである","学校を卒業するまでの学習を指す","毎日長時間勉強することを指す"],0,"終身學習是不受年齡限制，在人生中持續學習。"],
+
+["学習を長く続ける方法として、筆者は何を勧めていますか。",["休日の予定をすべて勉強に変えること","仕事に関係する教材だけを選ぶこと","自分の生活に合わせて少しずつ学ぶこと","新しい目標が決まるまで学習を始めないこと"],2,"作者建議利用生活中的時間，以適合自己的方式逐步學習。"],
+
+["筆者が最も伝えたいことは何ですか。",["学習の成果は勉強時間だけで決まる","学び続けることは人生を豊かにする手段の一つである","学習の目的は仕事の能力を高めることに限られる","趣味と学習は別々に考えるべきである"],1,"文章主旨是持續學習能拓展生活經驗，讓人生更加豐富。"]
+
+]),
+
+// ====================
+// N3-181 職場人士的重新學習
+// ====================
+
+article("181","社会人の学び直し",[
+
+["社会人になってから、新しい知識や技術を学び直す人がいます。","有些人在進入職場後，會重新學習新的知識及技術。"],
+
+["技術の進歩により、以前は必要なかった能力が求められる場合があります。","隨著技術進步，有時會需要過去不曾要求的能力。"],
+
+["新しい業務を担当する<mark data-level='N3'>ことになった</mark>場合には、関連する知識を学ぶ必要があります。","當被安排負責新的業務時，需要學習相關知識。"],
+
+["仕事を続け<mark data-level='N4'>ながら</mark>学習することは、時間の管理という点で簡単ではありません。","一邊工作一邊學習，在時間管理方面並不容易。"],
+
+["しかし、忙しい<mark data-level='N3'>からといって</mark>、学ぶ機会が全くないとは限りません。","然而，不能僅因忙碌，就認為完全沒有學習機會。"],
+
+["学習を始める<mark data-level='N5'>前に</mark>、何を身につけたいのかを明確にするとよいでしょう。","開始學習之前，最好先明確自己想掌握什麼能力。"],
+
+["目標<mark data-level='N2'>に応じて</mark>、専門書やオンライン講座、社内研修などを選ぶことができます。","可以依照目標，選擇專業書籍、線上課程或公司內部訓練等方式。"],
+
+["学んだ知識を実際の業務で使う<mark data-level='N3'>ことによって</mark>、理解を深めることができます。","藉由在實際工作中運用所學知識，可以加深理解。"],
+
+["また、同僚と学習内容を共有すれば、一人では気づかなかった問題を発見できることもあります。","此外，若與同事分享學習內容，有時也能發現獨自學習時未注意到的問題。"],
+
+["社会人の学び直しでは、現在の経験を生かしながら新しい能力を身につけることが重要です。","職場人士重新學習時，善用現有經驗並掌握新的能力相當重要。"]
+
+],[
+
+["N3","～ことになった","已決定……、被安排……","動詞辭書形／ない形＋ことになる"],
+["N4","～ながら","一邊……一邊……","動詞ます形去ます＋ながら"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N5","～前に","在……之前","動詞辭書形／名詞＋の＋前に"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["社会人","しゃかいじん","shakaijin","職場人士、社會人士","名詞"],
+["学び直し","まなびなおし","manabinaoshi","重新學習","名詞"],
+["進歩","しんぽ","shinpo","進步","名詞・サ變自動詞"],
+["担当","たんとう","tantou","負責、擔任","名詞・サ變他動詞"],
+["関連","かんれん","kanren","相關、關聯","名詞・サ變自動詞"],
+["明確","めいかく","meikaku","明確","な形容詞"],
+["専門書","せんもんしょ","senmonsho","專業書籍","名詞"],
+["講座","こうざ","kouza","課程、講座","名詞"],
+["社内研修","しゃないけんしゅう","shanaikenshuu","公司內部訓練","名詞"],
+["同僚","どうりょう","douryou","同事","名詞"]
+
+],[
+
+["学習を始める前に何をするとよいですか。",["できるだけ多くの専門書を買う","同僚と同じ講座を選ぶ","仕事の内容を変更する","身につけたい能力を明確にする"],3,"文章建議開始學習前先確認想掌握的能力。"],
+
+["学んだ知識を業務で使うことには、どのような利点がありますか。",["知識への理解をさらに深められる","学習時間を必ず短くできる","専門書を読む必要がなくなる","新しい業務を担当しなくてもよくなる"],0,"實際運用所學知識有助於加深理解。"],
+
+["社会人の学び直しについて、筆者の考えに最も近いものはどれですか。",["現在の経験とは関係のない分野を選ぶべきだ","時間に余裕ができるまで学習を待つべきだ","現在の経験を生かして新しい能力を身につけるべきだ","学習方法は会社が決めるべきだ"],2,"作者強調結合既有工作經驗與新的學習內容。"]
+
+]),
+
+// ====================
+// N3-182 證照取得與能力開發
+// ====================
+
+article("182","資格取得と能力開発",[
+
+["仕事に必要な知識や技術を証明するために、資格を取得する人は少なくありません。","不少人為了證明工作所需的知識及技術而取得證照。"],
+
+["資格試験に向けて勉強する<mark data-level='N3'>ことによって</mark>、専門知識を体系的に学ぶことができます。","藉由準備證照考試，可以有系統地學習專業知識。"],
+
+["資格の種類<mark data-level='N3'>によって</mark>、必要な知識や受験条件は異なります。","依照證照種類不同，所需知識及報考條件也有所不同。"],
+
+["資格を選ぶ<mark data-level='N2'>上で</mark>、将来の仕事との関係を考えることが重要です。","選擇證照時，考量其與未來工作的關聯相當重要。"],
+
+["難しい資格を取得した<mark data-level='N3'>からといって</mark>、すべての業務を適切に行えるとは限りません。","不能僅因取得困難的證照，就認為一定能妥善執行所有業務。"],
+
+["専門知識<mark data-level='N2'>に加えて</mark>、実際の状況に合わせて判断する能力も必要です。","除了專業知識之外，也需要具備依照實際情況進行判斷的能力。"],
+
+["資格を取得した後も、関連する技術や規則について学び続ける必要がある場合があります。","取得證照後，有時仍需要持續學習相關技術及規定。"],
+
+["試験に合格すること<mark data-level='N2'>ばかりでなく</mark>、学んだ内容を仕事に生かすことも大切です。","不僅要通過考試，也應將所學內容運用於工作。"],
+
+["学習の成果を定期的に確認すれば、今後身につけるべき能力も明確になります。","定期確認學習成果，也能更明確地了解未來應掌握的能力。"],
+
+["資格取得を最終目標ではなく、能力開発の一つの段階として考えることが大切です。","不應將取得證照視為最終目標，而應視為能力開發的其中一個階段。"]
+
+],[
+
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～によって","依照不同對象而有所差異","名詞＋によって"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～ばかりでなく","不僅……而且……","普通形／名詞＋ばかりでなく"]
+
+],[
+
+["資格取得","しかくしゅとく","shikakushutoku","取得證照","名詞"],
+["能力開発","のうりょくかいはつ","nouryokukaihatsu","能力開發","名詞"],
+["証明","しょうめい","shoumei","證明","名詞・サ變他動詞"],
+["体系的","たいけいてき","taikeiteki","有系統的","な形容詞"],
+["受験条件","じゅけんじょうけん","jukenjouken","報考條件","名詞"],
+["適切","てきせつ","tekisetsu","適當、恰當","な形容詞"],
+["規則","きそく","kisoku","規定、規則","名詞"],
+["成果","せいか","seika","成果","名詞"],
+["定期的","ていきてき","teikiteki","定期的","な形容詞"],
+["最終目標","さいしゅうもくひょう","saishuumokuhyou","最終目標","名詞"]
+
+],[
+
+["資格を選ぶ際に重要なことは何ですか。",["資格の難しさだけを比較すること","将来の仕事との関係を考えること","受験者が多い資格を選ぶこと","短期間で取得できる資格を優先すること"],1,"選擇證照時應考量其與未來工作的關聯。"],
+
+["資格を取得した人について、本文から何が分かりますか。",["資格があれば実践経験は必要ない","難しい資格ほど仕事で必ず役立つ","資格取得後は新しい知識を学ぶ必要がない","資格だけでは実際の業務能力を十分に示せない場合がある"],3,"取得證照不代表能完全勝任所有實務工作，仍需要判斷能力及持續學習。"],
+
+["筆者は資格取得をどのように考えていますか。",["能力開発の一つの段階として考えている","専門知識を学ぶ唯一の方法として考えている","仕事の経験より常に重要だと考えている","学習を終了するための目標として考えている"],0,"作者將證照取得視為能力開發的一個階段，而非學習終點。"]
+
+]),
+
+// ====================
+// N3-183 專業知識與實務經驗
+// ====================
+
+article("183","専門知識と実践経験",[
+
+["技術者として成長するためには、専門知識と実践経験の両方が重要です。","為了成為更成熟的技術人員，專業知識及實務經驗都很重要。"],
+
+["専門書や研修を<mark data-level='N3'>通して</mark>、機械の仕組みや基本的な作業方法を学ぶことができます。","透過專業書籍及教育訓練，可以學習機械原理及基本作業方式。"],
+
+["しかし、実際の現場では、教科書に書かれていない問題が発生することもあります。","然而，在實際工作現場，有時會發生教科書未記載的問題。"],
+
+["知識がある<mark data-level='N3'>からといって</mark>、初めからすべての問題に対応できるとは限りません。","不能僅因具備知識，就認為一開始便能處理所有問題。"],
+
+["経験を積む<mark data-level='N3'>につれて</mark>、状況を判断する能力も少しずつ高まります。","隨著經驗累積，判斷情況的能力也會逐漸提升。"],
+
+["問題が発生した<mark data-level='N2'>際に</mark>、記録や測定結果を確認することが重要です。","發生問題時，確認紀錄及測量結果相當重要。"],
+
+["得られた情報<mark data-level='N2'>に基づいて</mark>原因を考えれば、根拠のある判断がしやすくなります。","依據取得的資訊思考原因，就更容易作出有根據的判斷。"],
+
+["作業が終わった後は、対応方法や結果を振り返ることも大切です。","作業結束後，回顧處理方式及結果也很重要。"],
+
+["自分の経験を他の技術者と共有する<mark data-level='N3'>ことによって</mark>、チーム全体の知識を増やすことができます。","藉由與其他技術人員分享自身經驗，可以增加整個團隊的知識。"],
+
+["知識を学び、現場で活用し、その結果から再び学ぶという繰り返しが、技術者の成長につながります。","學習知識、在現場運用，再從結果中重新學習，這樣的反覆過程有助於技術人員成長。"]
+
+],[
+
+["N3","～を通して","透過……","名詞＋を通して"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～際に","在……的時候","動詞辭書形／た形、名詞＋の＋際に"],
+["N2","～に基づいて","依據……、根據……","名詞＋に基づいて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"]
+
+],[
+
+["専門知識","せんもんちしき","senmonchishiki","專業知識","名詞"],
+["実践経験","じっせんけいけん","jissenkeiken","實務經驗","名詞"],
+["技術者","ぎじゅつしゃ","gijutsusha","技術人員","名詞"],
+["仕組み","しくみ","shikumi","構造、運作原理","名詞"],
+["現場","げんば","genba","現場","名詞"],
+["経験を積む","けいけんをつむ","keikenwotsumu","累積經驗","動詞慣用搭配"],
+["測定結果","そくていけっか","sokuteikekka","測量結果","名詞"],
+["根拠","こんきょ","konkyo","根據、依據","名詞"],
+["振り返る","ふりかえる","furikaeru","回顧、反思","五段自他動詞"],
+["活用","かつよう","katsuyou","有效運用","名詞・サ變他動詞"]
+
+],[
+
+["現場で問題が発生した場合、筆者は何を勧めていますか。",["以前の経験だけで原因を決めること","教科書に書かれている方法だけを使うこと","記録や測定結果を確認して原因を考えること","作業が終わるまで問題を記録しないこと"],2,"應根據紀錄及測量結果分析原因，而非只依靠經驗或猜測。"],
+
+["技術者が経験を共有することには、どのような利点がありますか。",["個人の専門知識が不要になる","チーム全体の知識を増やすことができる","すべての問題を事前に防ぐことができる","研修を行う必要がなくなる"],1,"分享實務經驗有助於整個團隊累積知識。"],
+
+["本文の主旨に最も近いものはどれですか。",["専門知識より経験年数を重視するべきだ","現場での経験があれば専門書は必要ない","技術者の能力は資格の数によって決まる","知識の習得と実践、振り返りを繰り返すことが重要だ"],3,"作者強調學習、實務運用及反思所形成的持續成長過程。"]
+
+]),
+
+// ====================
+// N3-184 未來社會所需的人才
+// ====================
+
+article("184","これからの社会に必要な人材",[
+
+["技術の発展や社会の変化によって、仕事に求められる能力も変わっています。","隨著技術發展及社會變化，工作所要求的能力也正在改變。"],
+
+["専門的な知識を持つこと<mark data-level='N3'>だけでなく</mark>、新しい状況に対応する能力も重要です。","不僅需要具備專業知識，也需要具備應對新情況的能力。"],
+
+["社会が変化する<mark data-level='N3'>につれて</mark>、これまでの方法では解決できない問題も現れます。","隨著社會變化，也會出現過去的方法無法解決的問題。"],
+
+["一人で解決できない課題については、異なる専門分野の人と協力することが必要です。","對於無法獨自解決的課題，需要與不同專業領域的人合作。"],
+
+["問題を解決する<mark data-level='N2'>上で</mark>、相手の意見を理解し、自分の考えを説明する能力が役立ちます。","解決問題時，理解對方意見並說明自身想法的能力會有所幫助。"],
+
+["知識が豊富である<mark data-level='N3'>からといって</mark>、適切な判断が必ずできるわけではありません。","不能僅因知識豐富，就認為一定能作出適當的判斷。"],
+
+["必要な情報を集める<mark data-level='N3'>とともに</mark>、その情報が信頼できるかどうかを確認することも大切です。","在蒐集必要資訊的同時，確認資訊是否可信也很重要。"],
+
+["新しい技術を利用する際には、便利さだけでなく、社会に与える影響についても考える必要があります。","使用新技術時，除了便利性，也需要思考對社會造成的影響。"],
+
+["自分の役割や社会の変化<mark data-level='N2'>に応じて</mark>、必要な能力を学び続ける姿勢が求められます。","需要保持依照自身角色及社會變化，持續學習必要能力的態度。"],
+
+["これからの社会では、専門性を高めながら他者と協力し、責任を持って行動できる人材が重要になるでしょう。","在未來社會中，提升專業能力的同時能與他人合作，並負責任地行動的人才將會相當重要。"]
+
+],[
+
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～からといって","不能僅因為……就……","普通形＋からといって"],
+["N3","～とともに","與……同時","動詞辭書形＋とともに"],
+["N2","～に応じて","依照不同條件調整","名詞＋に応じて"]
+
+],[
+
+["人材","じんざい","jinzai","人才","名詞"],
+["発展","はってん","hatten","發展","名詞・サ變自動詞"],
+["対応","たいおう","taiou","應對、處理","名詞・サ變自動詞"],
+["課題","かだい","kadai","課題","名詞"],
+["協力","きょうりょく","kyouryoku","合作","名詞・サ變自動詞"],
+["豊富","ほうふ","houfu","豐富","な形容詞"],
+["信頼","しんらい","shinrai","信賴","名詞・サ變他動詞"],
+["影響","えいきょう","eikyou","影響","名詞・サ變自動詞"],
+["専門性","せんもんせい","senmonsei","專業性","名詞"],
+["他者","たしゃ","tasha","他人","名詞"]
+
+],[
+
+["一人で解決できない課題に対して、何が必要ですか。",["自分の専門分野だけで考えること","異なる専門分野の人と協力すること","新しい技術だけに頼ること","他の人に判断をすべて任せること"],1,"跨領域合作有助於處理個人無法獨立解決的問題。"],
+
+["新しい技術を利用する際に考えるべきことは何ですか。",["技術の便利さと社会への影響","技術を導入する速さだけ","他の人より早く利用できるかどうか","専門知識を学ぶ時間を減らせるかどうか"],0,"文章強調除了便利性，也應考量新技術對社會的影響。"],
+
+["筆者が考える、これからの社会に必要な人材はどのような人ですか。",["一つの専門分野だけを学び続ける人","新しい技術を誰よりも早く使う人","専門性を高め、他者と協力しながら責任を持って行動できる人","豊富な知識があり、すべてを一人で判断する人"],2,"未來人才除了專業知識，也需要合作能力、持續學習及責任感。"]
+
+])
+
+];
+
+// ====================
+// 本批文法參考等級統一
+// ====================
+
+batch.forEach(function(a){
+
+a.points.forEach(function(p){
+
+if(p[1]==="～とともに"&&p[0]==="N3"){
+
+a.sentences.forEach(function(s){
+
+s[0]=s[0].split(
+"<mark data-level='N3'>とともに</mark>"
+).join(
+"<mark data-level='N2'>とともに</mark>"
+);
+
+});
+
+p[0]="N2";
+
+}
+
+});
+
+});
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function validPoints(points){
+return validRows(points,4,6)&&
+points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+});
+}
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<6||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validPoints(a.points)&&
+validRows(a.vocabulary,5,10)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式或文法標記錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id,a.title);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複，停止新增",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn(
+"N3文章長度超出建議範圍",
+a.id,
+length+"字"
+);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3終身學習教材更新",
+"候選文章："+batch.length,
+"實際新增："+added,
+"重複編號略過："+skipped,
+"格式錯誤："+invalid,
+"文章長度警告："+lengthWarnings,
+"重複標題警告："+duplicateTitles,
+"重複內容阻擋："+duplicateContent
+);
+
+console.log(
+"正確答案位置統計",
+"A："+answerDistribution[0],
+"B："+answerDistribution[1],
+"C："+answerDistribution[2],
+"D："+answerDistribution[3]
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=184;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+"已收錄："+(183-missing.length)+"/183",
+"缺少教材："+(
+missing.length?missing.join("、"):"無"
+),
+"重複編號："+(
+duplicateIds.length?duplicateIds.join("、"):"無"
+)
+);
+
+// ====================
+// 社會新聞與教育系列
+// 完整20篇品質檢查
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var seriesTitles=new Set();
+var seriesContents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var seriesStats={
+articles:0,
+societyArticles:0,
+educationArticles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+for(var j=165;j<=184;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var target=targets[0];
+
+var expectedCategory=
+j<=174?"社會新聞":"學校教育";
+
+if(
+target.category!==expectedCategory||
+!validArticle(target)
+){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(target);
+
+if(length<250||length>500){
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var tKey=normalizeTitle(target.title);
+var cKey=plainText(target);
+
+if(seriesTitles.has(tKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(seriesContents.has(cKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+seriesTitles.add(tKey);
+seriesContents.add(cKey);
+
+seriesStats.articles++;
+
+if(target.category==="社會新聞"){
+seriesStats.societyArticles++;
+}
+
+if(target.category==="學校教育"){
+seriesStats.educationArticles++;
+}
+
+seriesStats.sentences+=target.sentences.length;
+seriesStats.vocabulary+=target.vocabulary.length;
+seriesStats.grammar+=target.points.length;
+seriesStats.questions+=target.questions.length;
+seriesStats.characters+=length;
+
+target.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(c.charCodeAt(0)-0x60);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+target.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+seriesStats.grammarLevels[p[0]]++;
+
+});
+
+target.questions.forEach(function(q){
+seriesStats.answers[q.answer]++;
+});
+
+}
+
+seriesStats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+seriesStats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+seriesStats.averageLength=
+seriesStats.articles
+?Math.round(
+seriesStats.characters/
+seriesStats.articles
+)
+:0;
+
+var seriesPassed=
+seriesStats.articles===20&&
+seriesStats.societyArticles===10&&
+seriesStats.educationArticles===10&&
+seriesStats.sentences>=200&&
+seriesStats.vocabulary>=200&&
+seriesStats.grammar>=120&&
+seriesStats.questions===60&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var seriesReport={
+
+version:VERSION,
+category:"社會新聞與教育",
+expected:20,
+validArticles:seriesStats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:seriesStats,
+passed:seriesPassed
+
+};
+
+console.log(
+"社會新聞與教育系列最終結構品質報告",
+seriesReport
+);
+
+console.table(seriesStats);
+console.table(seriesStats.grammarLevels);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingSocietyQuality=
+seriesReport;
+
+}
+
+if(seriesPassed){
+
+console.log(
+"社會新聞與教育系列20篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"社會新聞與教育系列仍有教材需要檢查",
+seriesReport
+);
+
+}
+
+})();
+/* V2.8.3.9.1 N3 Practical Information Reading */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.9.1";
+
+function article(id,title,category,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:category,
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-185 市民課程參加公告
+// ====================
+
+article("185","市民講座の参加案内","學校教育",[
+
+["市民学習センターでは、六月から初心者向けのパソコン講座を開催します。","市民學習中心將從六月開始舉辦適合初學者的電腦課程。"],
+
+["講座は毎週土曜日の午前十時から正午までで、全部で四回行われます。","課程於每週六上午10點至中午12點舉行，共四次。"],
+
+["市内に住んでいる方<mark data-level='N3'>に限り</mark>、参加費が二千円になります。","僅限居住於市內的人，參加費為2,000日圓。"],
+
+["市外に住んでいる方も参加できますが、参加費は三千円です。","居住於市外的人也能參加，但費用為3,000日圓。"],
+
+["年齢<mark data-level='N2'>にかかわらず</mark>、中学生以上の方なら申し込むことができます。","不論年齡，只要是國中生以上便可報名。"],
+
+["申し込みは五月一日から二十日まで受け付けます。","報名受理期間為5月1日至20日。"],
+
+["定員に達し<mark data-level='N3'>次第</mark>、受付を終了します。","一旦達到名額上限，便會停止受理報名。"],
+
+["パソコンを持参する<mark data-level='N2'>必要はありません</mark>が、筆記用具は各自で用意してください。","不需要自行攜帶電腦，但請各自準備文具。"],
+
+["参加を取り消す<mark data-level='N2'>際には</mark>、五月二十五日までにご連絡ください。","取消參加時，請於5月25日前聯絡。"],
+
+["期限を過ぎた<mark data-level='N4'>場合は</mark>、参加費を返金できませんので、日程を確認した<mark data-level='N2'>上で</mark>お申し込みください。","超過期限便無法退還參加費，因此請確認行程後再報名。"]
+
+],[
+
+["N3","～に限り","僅限於……","名詞＋に限り"],
+["N2","～にかかわらず","不論……","名詞＋にかかわらず"],
+["N3","～次第","一旦……就立即……","動詞ます形去ます＋次第"],
+["N2","～必要はありません","沒有……的必要","動詞辭書形＋必要はない"],
+["N2","～際には","在……的時候","動詞辭書形／た形＋際には"],
+["N4","～場合は","在……情況下","普通形＋場合は"],
+["N2","～上で","完成……之後再……","動詞た形＋上で"]
+
+],[
+
+["市民","しみん","shimin","市民","名詞"],
+["講座","こうざ","kouza","課程、講座","名詞"],
+["初心者","しょしんしゃ","shoshinsha","初學者","名詞"],
+["開催","かいさい","kaisai","舉辦","名詞・サ變他動詞"],
+["正午","しょうご","shougo","中午十二點","名詞"],
+["参加費","さんかひ","sankahi","參加費","名詞"],
+["定員","ていいん","teiin","名額上限","名詞"],
+["受付","うけつけ","uketsuke","受理、接待","名詞"],
+["持参","じさん","jisan","自行攜帶","名詞・サ變他動詞"],
+["筆記用具","ひっきようぐ","hikkiyougu","書寫文具","名詞"],
+["取り消す","とりけす","torikesu","取消","五段他動詞"],
+["返金","へんきん","henkin","退款","名詞・サ變他動詞"]
+
+],[
+
+["市外に住む高校生が参加する場合、参加費はいくらですか。",["二千円","三千円","四千円","無料"],1,"市外居民也可以參加，但費用為3,000日圓，高中生符合年齡條件。"],
+
+["五月十八日に申し込もうとしたところ、すでに定員に達していました。どうなりますか。",["市民なら申し込める","追加料金を払えば参加できる","五月二十日までは申し込める","受付が終了しているため申し込めない"],3,"即使仍在報名期間內，只要達到名額上限便會停止受理。"],
+
+["五月二十六日に参加を取り消した場合、どうなりますか。",["参加費は返金されない","参加費の半分が返金される","市民だけ返金される","全額返金される"],0,"退款期限為5月25日，26日取消已超過期限。"]
+
+]),
+
+// ====================
+// N3-186 交通營運變更公告
+// ====================
+
+article("186","交通機関の運行変更のお知らせ","旅遊交通",[
+
+["道路工事<mark data-level='N3'>に伴い</mark>、七月十日から十二日まで、市内バスの運行経路を変更します。","配合道路施工，7月10日至12日將變更市區公車行駛路線。"],
+
+["期間中、中央駅と市役所の間にある図書館前の停留所は利用できません。","期間內，中央車站與市政府之間的圖書館前公車站將無法使用。"],
+
+["図書館へお越しの方は、図書館前の停留所<mark data-level='N3'>に代わって</mark>、市役所前の停留所をご利用ください。","前往圖書館的乘客，請改用市政府前公車站。"],
+
+["工事の進み具合<mark data-level='N2'>によっては</mark>、通常より到着が十五分ほど遅れる可能性があります。","依照工程進度，抵達時間可能比平常晚約15分鐘。"],
+
+["午前七時から九時までの間は、通常のバスに<mark data-level='N2'>加えて</mark>臨時バスを運行します。","上午7點至9點，除了原有公車之外，也會加開臨時公車。"],
+
+["臨時バスは中央駅から市役所まで運行し、途中の停留所には止まりません。","臨時公車從中央車站行駛至市政府，中途不停靠其他站點。"],
+
+["運行経路が変更されても、乗車料金が変わる<mark data-level='N3'>わけではありません</mark>。","即使變更行駛路線，乘車費用也不會因此改變。"],
+
+["工事が予定より早く終了した<mark data-level='N4'>場合は</mark>、通常の経路に戻ることがあります。","如果施工比預期提早結束，可能會恢復原本路線。"],
+
+["最新の運行情報は、交通局のホームページで確認できます。","最新營運資訊可於交通局網站確認。"],
+
+["バスをご利用の<mark data-level='N2'>際には</mark>、時間に余裕を持ってお出かけください。","搭乘公車時，請預留充裕時間出門。"]
+
+],[
+
+["N3","～に伴い","伴隨……、配合……","名詞＋に伴い"],
+["N3","～に代わって","代替……、改用……","名詞＋に代わって"],
+["N2","～によっては","視……而定，有時……","名詞＋によっては"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N4","～場合は","在……情況下","普通形＋場合は"],
+["N2","～際には","在……的時候","名詞＋の／動詞普通形＋際には"]
+
+],[
+
+["道路工事","どうろこうじ","dourokouji","道路施工","名詞"],
+["運行","うんこう","unkou","交通營運、行駛","名詞・サ變自動詞"],
+["経路","けいろ","keiro","路線、路徑","名詞"],
+["停留所","ていりゅうじょ","teiryuujo","公車站","名詞"],
+["市役所","しやくしょ","shiyakusho","市政府","名詞"],
+["期間中","きかんちゅう","kikanchuu","期間內","名詞"],
+["進み具合","すすみぐあい","susumiguai","進展情況","名詞"],
+["到着","とうちゃく","touchaku","抵達","名詞・サ變自動詞"],
+["臨時","りんじ","rinji","臨時","名詞"],
+["途中","とちゅう","tochuu","途中","名詞"],
+["乗車料金","じょうしゃりょうきん","jousharyoukin","乘車費用","名詞"],
+["交通局","こうつうきょく","koutsuukyoku","交通局","名詞"]
+
+],[
+
+["七月十一日に図書館へ行く人は、どの停留所を利用すればよいですか。",["中央駅前","図書館前","市役所前","工事現場前"],2,"施工期間圖書館前站暫停使用，公告指定改用市政府前站。"],
+
+["午前八時の臨時バスについて、正しいものはどれですか。",["中央駅から市役所まで途中の停留所に止まらない","図書館前に必ず止まる","通常のバスより料金が高い","午前九時以降も必ず運行する"],0,"臨時公車於上午7至9點行駛，中央車站至市政府之間不停靠其他站點。"],
+
+["道路工事が予定より早く終わった場合、どうなる可能性がありますか。",["乗車料金が高くなる","臨時バスだけになる","すべてのバスが運休する","通常の運行経路に戻る"],3,"公告說明若施工提早完成，可能提前恢復原本路線。"]
+
+]),
+
+// ====================
+// N3-187 住宿設施使用條件
+// ====================
+
+article("187","宿泊施設の利用条件","旅遊交通",[
+
+["青山旅館では、ご宿泊のお客様に以下の利用条件をご案内しております。","青山旅館向住宿旅客說明以下使用條件。"],
+
+["チェックインは午後三時から八時まで、チェックアウトは翌日の午前十時までです。","入住時間為下午3點至8點，退房時間為隔日上午10點前。"],
+
+["午後八時を過ぎる<mark data-level='N4'>場合は</mark>、事前に電話でご連絡ください。","若超過晚上8點，請事先電話聯絡。"],
+
+["夕食付きのプランをご予約のお客様<mark data-level='N3'>に限り</mark>、午後六時から七時まで夕食をご用意します。","僅限預訂含晚餐方案的旅客，於下午6點至7點供應晚餐。"],
+
+["午後七時までに到着しなかった場合、夕食は提供できません。","若未於晚上7點前抵達，便無法提供晚餐。"],
+
+["夕食を利用しなかった<mark data-level='N3'>としても</mark>、食事代の返金はできません。","即使未使用晚餐服務，也無法退還餐費。"],
+
+["大浴場は午前六時から九時までと、午後四時から十一時まで利用できます。","大浴場開放時間為上午6點至9點，以及下午4點至晚上11點。"],
+
+["宿泊人数<mark data-level='N2'>に応じて</mark>、部屋の広さが異なります。","依照住宿人數，房間大小有所不同。"],
+
+["宿泊日の三日前<mark data-level='N4'>までに</mark>予約を取り消した場合、取消料はかかりません。","若於住宿日三天前取消預訂，不會收取取消費。"],
+
+["前日と前々日の取消料は宿泊料金の五十パーセント、当日は百パーセントとなりますので、条件をご確認の<mark data-level='N2'>上で</mark>、変更がある<mark data-level='N2'>際には</mark>お早めにご連絡ください。","住宿前一天及前兩天取消需支付住宿費的50%，當天取消則為100%，請確認條件後，如有變更請儘早聯絡。"]
+
+],[
+
+["N4","～場合は","在……情況下","普通形＋場合は"],
+["N3","～に限り","僅限於……","名詞＋に限り"],
+["N3","～としても","即使……也……","普通形＋としても"],
+["N2","～に応じて","依照……調整","名詞＋に応じて"],
+["N4","～までに","在……期限之前","時間＋までに"],
+["N2","～上で","確認或完成後再……","動詞た形／名詞＋の＋上で"],
+["N2","～際には","在……的時候","動詞普通形／名詞＋の＋際には"]
+
+],[
+
+["宿泊","しゅくはく","shukuhaku","住宿","名詞・サ變自動詞"],
+["旅館","りょかん","ryokan","日式旅館","名詞"],
+["利用条件","りようじょうけん","riyoujouken","使用條件","名詞"],
+["翌日","よくじつ","yokujitsu","隔天","名詞"],
+["事前","じぜん","jizen","事先","名詞"],
+["夕食付き","ゆうしょくつき","yuushokutsuki","包含晚餐","名詞"],
+["提供","ていきょう","teikyou","提供","名詞・サ變他動詞"],
+["食事代","しょくじだい","shokujidai","餐費","名詞"],
+["大浴場","だいよくじょう","daiyokujou","大型公共浴場","名詞"],
+["宿泊人数","しゅくはくにんずう","shukuhakuninzuu","住宿人數","名詞"],
+["取消料","とりけしりょう","torikeshiryou","取消費用","名詞"],
+["前々日","ぜんぜんじつ","zenzenjitsu","前兩天","名詞"]
+
+],[
+
+["夕食付きのプランを予約した人が午後七時半に到着しました。どうなりますか。",["夕食を食べられ、追加料金も不要だ","夕食は食べられず、食事代も返金されない","夕食代だけ返金される","チェックインできない"],1,"晚上7點後不再提供晚餐，也不會退還餐費，但仍在一般入住時間內。"],
+
+["宿泊客が大浴場を利用できる時間はどれですか。",["午前五時半","午前十時","午後三時","午後九時"],3,"大浴場下午4點至晚上11點開放，因此晚上9點可以使用。"],
+
+["八月二十日の宿泊を八月十八日に取り消した場合、取消料はいくらですか。",["宿泊料金の五十パーセント","宿泊料金の百パーセント","宿泊料金の二十パーセント","無料"],0,"8月18日為住宿日前兩天，取消費為住宿料金的50%。"]
+
+]),
+
+// ====================
+// N3-188 活動參加及報名方式
+// ====================
+
+article("188","イベントの参加条件と申込方法","日本文化",[
+
+["九月十五日に、市民公園で国際交流フェスティバルを開催します。","9月15日將於市民公園舉辦國際交流節。"],
+
+["会場への入場は無料ですが、料理体験教室への参加には事前の申し込みが必要です。","進入會場免費，但參加料理體驗課程需要事先報名。"],
+
+["料理体験教室は午前十時と午後二時の二回行われ、各回の定員は二十名です。","料理體驗課程於上午10點及下午2點各舉行一次，每場名額20人。"],
+
+["参加費は一人千五百円で、材料費も含まれています。","參加費每人1,500日圓，包含材料費。"],
+
+["小学生が参加する<mark data-level='N4'>場合は</mark>、保護者の同伴が必要です。","小學生參加時，需要家長陪同。"],
+
+["保護者が見学する<mark data-level='N4'>だけなら</mark>無料ですが、一緒に料理を作る場合は参加費が必要です。","家長若只是旁觀則免費，但若一同製作料理則需要支付參加費。"],
+
+["申し込みは九月一日<mark data-level='N4'>までに</mark>、専用の申込フォームから行ってください。","請於9月1日前透過專用報名表單進行報名。"],
+
+["応募者が定員を超えた<mark data-level='N4'>場合は</mark>、先着順ではなく抽選<mark data-level='N3'>によって</mark>参加者を決定します。","報名人數超過名額上限時，不採先到先得，而是透過抽籤決定參加者。"],
+
+["天候<mark data-level='N2'>によっては</mark>、料理体験教室の会場を市民センターに変更することがあります。","視天氣情況，料理體驗課程的會場可能變更至市民中心。"],
+
+["会場を変更する<mark data-level='N2'>際には</mark>、決まり<mark data-level='N3'>次第</mark>、登録されたメールアドレスにご連絡します。","變更會場時，一旦確定便會透過已登記的電子郵件地址通知。"]
+
+],[
+
+["N4","～場合は","在……情況下","普通形＋場合は"],
+["N4","～だけなら","如果只是……","普通形＋だけなら"],
+["N4","～までに","在……期限之前","時間＋までに"],
+["N3","～によって","透過……方式","名詞＋によって"],
+["N2","～によっては","視……而定","名詞＋によっては"],
+["N2","～際には","在……的時候","動詞普通形＋際には"],
+["N3","～次第","一旦……就立即……","動詞ます形去ます＋次第"]
+
+],[
+
+["国際交流","こくさいこうりゅう","kokusaikouryuu","國際交流","名詞"],
+["会場","かいじょう","kaijou","活動會場","名詞"],
+["入場","にゅうじょう","nyuujou","入場","名詞・サ變自動詞"],
+["体験教室","たいけんきょうしつ","taikenkyoushitsu","體驗課程","名詞"],
+["材料費","ざいりょうひ","zairyouhi","材料費","名詞"],
+["保護者","ほごしゃ","hogosha","家長、監護人","名詞"],
+["同伴","どうはん","douhan","陪同","名詞・サ變自動詞"],
+["見学","けんがく","kengaku","參觀、旁觀","名詞・サ變他動詞"],
+["応募者","おうぼしゃ","oubosha","報名者","名詞"],
+["先着順","せんちゃくじゅん","senchakujun","先到先得","名詞"],
+["抽選","ちゅうせん","chuusen","抽籤","名詞・サ變自他動詞"],
+["天候","てんこう","tenkou","天氣狀況","名詞"]
+
+],[
+
+["小学生一人と保護者一人が参加し、二人とも料理を作る場合、合計いくら必要ですか。",["無料","千五百円","三千円","四千五百円"],2,"小學生及家長兩人都參與料理製作，因此1,500×2＝3,000日圓。"],
+
+["八月二十五日に申し込めば、必ず料理体験教室に参加できますか。",["早く申し込めば必ず参加できる","定員を超えた場合は抽選になるため、参加できるとは限らない","小学生なら必ず参加できる","午前の回なら必ず参加できる"],1,"即使提早報名，若報名人數超過名額上限，仍需透過抽籤決定。"],
+
+["天候によって会場が変更された場合、参加者はどのように知らされますか。",["登録したメールアドレスに連絡が来る","自宅に必ず手紙が届く","当日、公園で初めて知らされる","参加者全員に電話が来る"],0,"公告說明會場變更確定後，會透過已登記的電子郵件通知。"]
+
+])
+
+];
+
+// ====================
+// 本批文法參考等級修正
+// ====================
+
+var levelCorrections={
+"～に限り":"N2",
+"～次第":"N2",
+"～に伴い":"N2",
+"～必要はありません":"N4"
+};
+
+batch.forEach(function(a){
+
+a.points.forEach(function(p){
+
+var corrected=levelCorrections[p[1]];
+
+if(!corrected||corrected===p[0]){
+return;
+}
+
+var pattern=p[1].replace(/[～〜~]/g,"");
+
+var oldMark=
+"<mark data-level='"+p[0]+"'>"+
+pattern+"</mark>";
+
+var newMark=
+"<mark data-level='"+corrected+"'>"+
+pattern+"</mark>";
+
+a.sentences.forEach(function(s){
+s[0]=s[0].split(oldMark).join(newMark);
+});
+
+p[0]=corrected;
+
+});
+
+});
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+
+});
+
+}
+
+function validQuestion(q){
+
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+
+}
+
+function normalizePattern(s){
+
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+
+}
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<7||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validRows(a.points,4,7)&&
+a.points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+})&&
+validRows(a.vocabulary,5,12)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn("文章長度警告",a.id,length);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3資訊檢索教材更新",
+{
+candidates:batch.length,
+added:added,
+skipped:skipped,
+invalid:invalid,
+lengthWarnings:lengthWarnings,
+duplicateTitles:duplicateTitles,
+duplicateContent:duplicateContent,
+answers:answerDistribution
+}
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=188;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+{
+expected:187,
+collected:187-missing.length,
+missing:missing,
+duplicateIds:duplicateIds
+}
+);
+
+// ====================
+// 資訊檢索教材品質報告
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var titles=new Set();
+var contents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var stats={
+articles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+for(var j=185;j<=188;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var a=targets[0];
+
+if(!validArticle(a)){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(titles.has(titleKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(contents.has(contentKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+titles.add(titleKey);
+contents.add(contentKey);
+
+stats.articles++;
+stats.sentences+=a.sentences.length;
+stats.vocabulary+=a.vocabulary.length;
+stats.grammar+=a.points.length;
+stats.questions+=a.questions.length;
+stats.characters+=length;
+
+a.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(
+c.charCodeAt(0)-0x60
+);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+a.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+stats.grammarLevels[p[0]]++;
+
+});
+
+a.questions.forEach(function(q){
+stats.answers[q.answer]++;
+});
+
+}
+
+stats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+stats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+stats.averageLength=
+stats.articles
+?Math.round(stats.characters/stats.articles)
+:0;
+
+var passed=
+stats.articles===4&&
+stats.sentences>=40&&
+stats.vocabulary>=48&&
+stats.grammar>=28&&
+stats.questions===12&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var report={
+version:VERSION,
+category:"綜合閱讀・資訊檢索",
+expected:4,
+validArticles:stats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:stats,
+passed:passed
+};
+
+console.log("N3資訊檢索教材品質報告",report);
+
+console.table(stats);
+console.table(stats.grammarLevels);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingPracticalQuality=report;
+
+}
+
+if(passed){
+
+console.log("N3資訊檢索教材結構檢查通過");
+
+}else{
+
+console.warn("N3資訊檢索教材仍需檢查",report);
+
+}
+
+})();
+/* V2.8.3.9.2 N3 Business Documents Reading */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.9.2";
+
+function article(id,title,category,s,p,v,q){
+return {
+id:"N3-"+id,
+title:title,
+category:category,
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+}
+
+var batch=[
+
+// ====================
+// N3-189 交貨日期變更通知
+// ====================
+
+article("189","納品日変更の連絡メール","職場商務",[
+
+["いつも大変お世話になっております。","一直以來承蒙您的關照。"],
+
+["先日ご注文いただいた製品の納品日について、ご連絡いたします。","關於日前您所訂購產品的交貨日期，特此聯絡。"],
+
+["部品の入荷が遅れている<mark data-level='N3'>ため</mark>、予定していた六月十日の納品が難しい状況となっております。","由於零件到貨延遲，目前難以按照原定6月10日交貨。"],
+
+["現在の予定<mark data-level='N3'>によると</mark>、すべての製品を六月十四日に納品できる見込みです。","根據目前計畫，預計能於6月14日交付所有產品。"],
+
+["ただし、お急ぎの<mark data-level='N4'>場合は</mark>、完成済みの五台を六月十日に先にお届けすることも可能です。","但是，如果您有急迫需求，也可以於6月10日先交付已完成的五台產品。"],
+
+["残りの五台<mark data-level='N3'>については</mark>、六月十四日にお届けいたします。","其餘五台產品將於6月14日交付。"],
+
+["分けて納品する場合でも、追加の送料をご負担いただく<mark data-level='N4'>必要はありません</mark>。","即使分批交貨，您也不需要負擔額外運費。"],
+
+["ご希望の納品方法を六月七日<mark data-level='N4'>までに</mark>お知らせいただけますでしょうか。","能否請您於6月7日前告知希望採用的交貨方式？"],
+
+["ご回答をいただき<mark data-level='N2'>次第</mark>、配送の手配を進めてまいります。","收到您的回覆後，我們將立即安排配送。"],
+
+["ご迷惑をおかけして誠に申し訳ございませんが、何卒よろしくお願い申し上げます。","造成您的困擾，我們深感抱歉，敬請見諒。"]
+
+],[
+
+["N3","～ため","由於……、因為……","普通形／名詞＋の＋ため"],
+["N3","～によると","根據……","名詞＋によると"],
+["N4","～場合は","在……情況下","普通形＋場合は"],
+["N3","～については","關於……、至於……","名詞＋については"],
+["N4","～必要はありません","不需要……","動詞辭書形＋必要はない"],
+["N4","～までに","在……期限之前","時間＋までに"],
+["N2","～次第","一旦……便立即……","動詞ます形去ます＋次第"]
+
+],[
+
+["納品","のうひん","nouhin","交貨、交付產品","名詞・サ變他動詞"],
+["注文","ちゅうもん","chuumon","訂購","名詞・サ變他動詞"],
+["部品","ぶひん","buhin","零件","名詞"],
+["入荷","にゅうか","nyuuka","到貨、進貨","名詞・サ變自動詞"],
+["見込み","みこみ","mikomi","預估、預期","名詞"],
+["完成済み","かんせいずみ","kanseizumi","已完成","名詞"],
+["残り","のこり","nokori","剩餘部分","名詞"],
+["追加","ついか","tsuika","追加","名詞・サ變他動詞"],
+["送料","そうりょう","souryou","運費","名詞"],
+["負担","ふたん","futan","負擔","名詞・サ變他動詞"],
+["配送","はいそう","haisou","配送","名詞・サ變他動詞"],
+["手配","てはい","tehai","安排、調度","名詞・サ變他動詞"]
+
+],[
+
+["六月十日までに製品が三台必要な場合、どうすればよいですか。",["すべての製品が完成するまで待つ","六月七日までに分けて納品する方法を希望する","追加料金を払って十台を受け取る","六月十四日に五台だけ受け取る"],1,"可於6月7日前回覆希望分批交貨，便能在6月10日先收到五台。"],
+
+["製品を二回に分けて納品する場合、送料はどうなりますか。",["二回目の送料だけ必要になる","通常の二倍になる","製品の台数によって決まる","追加の送料は必要ない"],3,"郵件明確說明分批交貨不需負擔額外運費。"],
+
+["このメールの主な目的は何ですか。",["納品日の変更を伝え、希望する納品方法を確認すること","製品の注文を取り消すこと","製品の価格変更を知らせること","配送会社を変更すること"],0,"郵件主要目的為通知交貨延期，並確認客戶希望採用的交貨方式。"]
+
+]),
+
+// ====================
+// N3-190 產品異常報告書
+// ====================
+
+article("190","製品の不具合に関する報告書","科技工程",[
+
+["七月八日、製品の出荷前検査中に、電源が突然切れる不具合が確認されました。","7月8日，在產品出貨前檢查時，確認發生電源突然中斷的異常。"],
+
+["検査対象の二十台の<mark data-level='N4'>うち</mark>、三台で同じ現象が発生しました。","二十台受檢產品中，有三台發生相同現象。"],
+
+["記録を確認した<mark data-level='N3'>ところ</mark>、いずれも運転開始から約十分後に電源が切れていました。","確認紀錄後發現，皆於開始運轉約10分鐘後發生電源中斷。"],
+
+["電源部品の温度が上昇する<mark data-level='N3'>につれて</mark>、電圧が不安定になる傾向が見られました。","觀察到隨著電源零件溫度升高，電壓有逐漸不穩定的趨勢。"],
+
+["測定結果<mark data-level='N2'>に基づいて</mark>調査を進めていますが、現時点では原因を特定できていません。","目前正依據測量結果進行調查，但尚未確認原因。"],
+
+["同じ不具合が発生する<mark data-level='N3'>おそれがある</mark>ため、対象となる二十台の出荷を一時停止しました。","由於可能發生相同異常，已暫停這二十台產品的出貨。"],
+
+["異常が確認された三台<mark data-level='N2'>に加えて</mark>、残りの十七台についても再検査を行います。","除了已確認異常的三台，也將對其餘十七台重新檢查。"],
+
+["原因の特定後、必要な対策を実施し、動作確認試験を行う予定です。","確認原因後，預計實施必要對策並進行動作確認測試。"],
+
+["再検査で安全性を確認しない<mark data-level='N2'>限り</mark>、出荷は再開しません。","除非透過重新檢查確認安全性，否則不會恢復出貨。"],
+
+["調査結果および今後の対応については、七月十二日までに改めて報告します。","調查結果及後續處理方式，將於7月12日前再次報告。"]
+
+],[
+
+["N4","～うち","在……之中","名詞＋の＋うち"],
+["N3","～ところ","做了……之後發現……","動詞た形＋ところ"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形＋につれて"],
+["N2","～に基づいて","依據……","名詞＋に基づいて"],
+["N3","～おそれがある","有發生不良結果的可能性","動詞辭書形／名詞＋の＋おそれがある"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N2","～限り","只要……、除非……","動詞ない形＋限り"]
+
+],[
+
+["出荷前検査","しゅっかまえけんさ","shukkamaekensa","出貨前檢查","名詞"],
+["不具合","ふぐあい","fuguai","異常、故障","名詞"],
+["検査対象","けんさたいしょう","kensataishou","檢查對象","名詞"],
+["現象","げんしょう","genshou","現象","名詞"],
+["電源","でんげん","dengen","電源","名詞"],
+["電圧","でんあつ","denatsu","電壓","名詞"],
+["上昇","じょうしょう","joushou","上升","名詞・サ變自動詞"],
+["傾向","けいこう","keikou","趨勢、傾向","名詞"],
+["特定","とくてい","tokutei","確認、確定","名詞・サ變他動詞"],
+["一時停止","いちじていし","ichijiteishi","暫時停止","名詞・サ變自他動詞"],
+["再検査","さいけんさ","saikensa","重新檢查","名詞・サ變他動詞"],
+["安全性","あんぜんせい","anzensei","安全性","名詞"]
+
+],[
+
+["現時点で分かっていることはどれですか。",["電源部品が不具合の原因であると確定した","二十台すべてで同じ現象が発生した","三台で電源が切れる現象が確認された","対策後の動作確認試験が完了した"],2,"目前僅確認三台發生電源中斷，尚未確定真正原因。"],
+
+["再検査の対象は何台ですか。",["二十台","三台","十七台","十台"],0,"異常的三台及剩餘十七台均須重新檢查。"],
+
+["出荷を再開するための条件は何ですか。",["七月十二日になること","異常が発生した三台を除くこと","温度の測定を一回行うこと","再検査で安全性が確認されること"],3,"報告書明確說明，必須透過重新檢查確認安全性才能恢復出貨。"]
+
+]),
+
+// ====================
+// N3-191 技術教育訓練通知
+// ====================
+
+article("191","技術研修の実施案内","科技工程",[
+
+["八月二十日から二十二日まで、新製品の操作および保守に関する技術研修を実施します。","8月20日至22日將實施新產品操作及保養相關技術訓練。"],
+
+["研修は製品の基本構造を学ぶ座学と、実際の機器を使用する実習に分かれています。","訓練分為學習產品基本構造的理論課程，以及使用實際設備的實習課程。"],
+
+["初日に基本構造と安全上の注意事項を学んだ<mark data-level='N2'>上で</mark>、二日目から実習を行います。","第一天學習基本構造及安全注意事項後，第二天開始進行實習。"],
+
+["実習では、指導員の説明<mark data-level='N2'>に従って</mark>、機器の操作と点検を行います。","實習時，將依照指導人員的說明操作及檢查設備。"],
+
+["参加者は経験の有無<mark data-level='N2'>にかかわらず</mark>、初日の講義を受けてください。","不論是否具有經驗，所有參加者均須接受第一天的課程。"],
+
+["ただし、以前に同じ講義を受けた方<mark data-level='N2'>に限り</mark>、事前の申請によって初日の講義を免除することができます。","但僅限曾接受相同課程的人員，可透過事先申請免除第一天的課程。"],
+
+["参加者は八月十五日<mark data-level='N4'>までに</mark>、所属部署を通じて申し込んでください。","參加者請於8月15日前透過所屬部門報名。"],
+
+["最終日には、筆記試験<mark data-level='N2'>に加えて</mark>実技試験を行います。","最後一天除了筆試之外，也將進行實際操作測驗。"],
+
+["両方の試験で八十点以上を取った方に、修了証を発行する<mark data-level='N3'>ことになっています</mark>。","依規定，兩項測驗皆取得80分以上的人員將獲發結業證書。"],
+
+["試験に合格できなかった方には、後日、再試験の機会を設けます。","未能通過測驗的人員，日後將安排補考機會。"]
+
+],[
+
+["N2","～上で","完成……之後再……","動詞た形＋上で"],
+["N2","～に従って","依照……、遵循……","名詞＋に従って"],
+["N2","～にかかわらず","不論……","名詞＋にかかわらず"],
+["N2","～に限り","僅限……","名詞＋に限り"],
+["N4","～までに","在……期限之前","時間＋までに"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～ことになっています","依規定……、已安排……","動詞辭書形／ない形＋ことになっている"]
+
+],[
+
+["技術研修","ぎじゅつけんしゅう","gijutsukenshuu","技術教育訓練","名詞"],
+["保守","ほしゅ","hoshu","維護、保養","名詞・サ變他動詞"],
+["座学","ざがく","zagaku","理論課程","名詞"],
+["実習","じっしゅう","jisshuu","實習","名詞・サ變他動詞"],
+["機器","きき","kiki","設備、機器","名詞"],
+["基本構造","きほんこうぞう","kihonkouzou","基本構造","名詞"],
+["指導員","しどういん","shidouin","指導人員","名詞"],
+["免除","めんじょ","menjo","免除","名詞・サ變他動詞"],
+["所属部署","しょぞくぶしょ","shozokubusho","所屬部門","名詞"],
+["筆記試験","ひっきしけん","hikkishiken","筆試","名詞"],
+["実技試験","じつぎしけん","jitsugishiken","實際操作測驗","名詞"],
+["修了証","しゅうりょうしょう","shuuryoushou","結業證書","名詞"]
+
+],[
+
+["操作経験があるものの、以前に同じ講義を受けていない人はどうすればよいですか。",["二日目から参加する","初日の講義から参加する","実技試験だけを受ける","研修を受けずに修了証を申請する"],1,"具有操作經驗並不代表可以免除第一天課程，必須曾接受相同課程且事先申請。"],
+
+["筆記試験が九十点、実技試験が七十五点だった場合、どうなりますか。",["平均点が八十点以上なので合格する","筆記試験の点数だけで合格する","修了証は発行されず、後日再試験の機会がある","研修の初日だけを受け直せば合格する"],2,"兩項測驗都必須達到80分，不能以平均分數判定合格。"],
+
+["初日の講義を免除してもらうためには、何が必要ですか。",["操作経験が三年以上あること","筆記試験で満点を取ること","所属部署の責任者であること","以前に同じ講義を受け、事前に申請すること"],3,"必須同時符合曾接受相同課程及事先提出申請兩項條件。"]
+
+]),
+
+// ====================
+// N3-192 維修申請與進度通知
+// ====================
+
+article("192","修理依頼と対応状況の連絡","職場商務",[
+
+["先日お預かりした機器の点検結果について、ご報告いたします。","關於日前代為保管並檢查的設備，特此報告檢查結果。"],
+
+["お客様からいただいた情報を<mark data-level='N2'>もとに</mark>、動作確認および内部の点検を行いました。","根據客戶提供的資訊，進行了動作確認及內部檢查。"],
+
+["点検した<mark data-level='N3'>ところ</mark>、内部の接続部品に異常が見つかりました。","檢查後發現內部連接零件存在異常。"],
+
+["正常な状態に戻す<mark data-level='N4'>ためには</mark>、該当する部品を交換する必要があります。","為了恢復正常狀態，需要更換相關零件。"],
+
+["保証期間内の自然故障である<mark data-level='N4'>場合は</mark>、修理費用はかかりません。","如果是保固期間內的自然故障，則不需支付維修費用。"],
+
+["今回の故障<mark data-level='N3'>については</mark>、保証の対象であることが確認できました。","此次故障已確認屬於保固範圍。"],
+
+["交換部品が入荷し<mark data-level='N2'>次第</mark>、修理作業を開始いたします。","更換零件到貨後，將立即開始維修作業。"],
+
+["現時点では九月十八日の修理完了を予定しておりますが、部品の入荷状況<mark data-level='N2'>によっては</mark>、完了日が変更になる可能性があります。","目前預計9月18日完成維修，但依零件到貨情況，完成日期可能變更。"],
+
+["修理完了後は動作確認を行い、結果を記載した報告書とともに機器を返送いたします。","維修完成後將進行動作確認，並將設備與記載結果的報告書一同寄回。"],
+
+["お待たせして申し訳ございませんが、今しばらくお待ちくださいますようお願いいたします。","很抱歉讓您久候，敬請再稍候片刻。"]
+
+],[
+
+["N2","～をもとに","以……為基礎","名詞＋をもとに"],
+["N3","～ところ","做了……之後發現……","動詞た形＋ところ"],
+["N4","～ためには","為了達成……","動詞辭書形＋ためには"],
+["N4","～場合は","在……情況下","普通形＋場合は"],
+["N3","～については","關於……、至於……","名詞＋については"],
+["N2","～次第","一旦……便立即……","動詞ます形去ます＋次第"],
+["N2","～によっては","視……而定，有時……","名詞＋によっては"]
+
+],[
+
+["修理依頼","しゅうりいらい","shuuriirai","維修申請","名詞"],
+["預かる","あずかる","azukaru","代為保管、收存","五段他動詞"],
+["点検結果","てんけんけっか","tenkenkekka","檢查結果","名詞"],
+["内部","ないぶ","naibu","內部","名詞"],
+["接続部品","せつぞくぶひん","setsuzokubuhin","連接零件","名詞"],
+["該当","がいとう","gaitou","符合、相關","名詞・サ變自動詞"],
+["交換","こうかん","koukan","更換","名詞・サ變他動詞"],
+["保証期間","ほしょうきかん","hoshoukikan","保固期間","名詞"],
+["自然故障","しぜんこしょう","shizenkoshou","自然故障","名詞"],
+["完了","かんりょう","kanryou","完成","名詞・サ變自他動詞"],
+["記載","きさい","kisai","記載","名詞・サ變他動詞"],
+["返送","へんそう","hensou","寄回、退回","名詞・サ變他動詞"]
+
+],[
+
+["今回の修理費用について、正しいものはどれですか。",["保証の対象なので修理費用はかからない","部品代だけを支払う必要がある","保証期間が終了しているため有料である","点検が終わっていないため費用は不明である"],0,"此次故障已確認屬於保固範圍，因此不需支付維修費用。"],
+
+["九月十八日の修理完了について、何が分かりますか。",["すでに修理が完了している","必ず九月十八日に返送される","部品の入荷状況によって変更される可能性がある","九月十八日から点検を開始する"],2,"9月18日是預計完成日期，並非保證完成日期。"],
+
+["修理が終わった後、会社は何をしますか。",["交換部品だけをお客様に送る","動作確認を行い、報告書と機器を返送する","保証期間を確認してから修理を開始する","お客様に点検を依頼する"],1,"維修完成後會確認設備動作，並將設備及結果報告書一同寄回。"]
+
+])
+
+];
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+});
+}
+
+function validQuestion(q){
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+}
+
+function normalizePattern(s){
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function validMarks(a){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<7||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+return Array.from(plainText(a)).length;
+}
+
+function normalizeTitle(s){
+
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+
+}
+
+function validArticle(a){
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,10)&&
+validRows(a.points,4,7)&&
+a.points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+})&&
+validRows(a.vocabulary,5,12)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+lengthWarnings++;
+console.warn("文章長度警告",a.id,length);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3商務文件教材更新",
+{
+candidates:batch.length,
+added:added,
+skipped:skipped,
+invalid:invalid,
+lengthWarnings:lengthWarnings,
+duplicateTitles:duplicateTitles,
+duplicateContent:duplicateContent,
+answers:answerDistribution
+}
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=192;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+{
+expected:191,
+collected:191-missing.length,
+missing:missing,
+duplicateIds:duplicateIds
+}
+);
+
+// ====================
+// 綜合閱讀前8篇品質報告
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var titles=new Set();
+var contents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var stats={
+articles:0,
+practicalArticles:0,
+businessArticles:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+var expectedCategories={
+"N3-185":"學校教育",
+"N3-186":"旅遊交通",
+"N3-187":"旅遊交通",
+"N3-188":"日本文化",
+"N3-189":"職場商務",
+"N3-190":"科技工程",
+"N3-191":"科技工程",
+"N3-192":"職場商務"
+};
+
+for(var j=185;j<=192;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var a=targets[0];
+
+if(
+!validArticle(a)||
+a.category!==expectedCategories[targetId]
+){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(a);
+
+if(length<250||length>500){
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(titles.has(titleKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(contents.has(contentKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+titles.add(titleKey);
+contents.add(contentKey);
+
+stats.articles++;
+
+if(j<=188){
+stats.practicalArticles++;
+}else{
+stats.businessArticles++;
+}
+
+stats.sentences+=a.sentences.length;
+stats.vocabulary+=a.vocabulary.length;
+stats.grammar+=a.points.length;
+stats.questions+=a.questions.length;
+stats.characters+=length;
+
+a.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(
+c.charCodeAt(0)-0x60
+);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+a.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+stats.grammarLevels[p[0]]++;
+
+});
+
+a.questions.forEach(function(q){
+stats.answers[q.answer]++;
+});
+
+}
+
+stats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+stats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+stats.averageLength=
+stats.articles
+?Math.round(stats.characters/stats.articles)
+:0;
+
+var passed=
+stats.articles===8&&
+stats.practicalArticles===4&&
+stats.businessArticles===4&&
+stats.sentences>=80&&
+stats.vocabulary>=96&&
+stats.grammar>=56&&
+stats.questions===24&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var report={
+version:VERSION,
+category:"N3綜合閱讀",
+expected:8,
+validArticles:stats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:stats,
+passed:passed
+};
+
+console.log("N3綜合閱讀前8篇品質報告",report);
+
+console.table(stats);
+console.table(stats.grammarLevels);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingComprehensiveQuality=report;
+
+}
+
+if(passed){
+
+console.log("N3綜合閱讀前8篇結構檢查通過");
+
+}else{
+
+console.warn("N3綜合閱讀教材仍需檢查",report);
+
+}
+
+})();
+/* V2.8.3.9.3 N3 Comparative Reading */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.9.3";
+
+function article(id,title,category,s,p,v,q){
+
+return {
+id:"N3-"+id,
+title:title,
+category:category,
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+
+}
+
+var batch=[
+
+// ====================
+// N3-193 居家辦公與公司辦公
+// ====================
+
+article("193","在宅勤務と出社勤務","職場商務",[
+
+["【Aの意見】私は在宅勤務を積極的に取り入れるべきだと考えています。","【A的觀點】我認為應該積極採用居家辦公。"],
+
+["自宅で働く<mark data-level='N3'>ことによって</mark>、通勤にかかる時間を減らすことができます。","透過在家工作，可以減少通勤所需的時間。"],
+
+["その時間を家族との交流や自己学習に使える点は、大きな利点です。","能將這些時間用於家庭交流或自主學習，是一項很大的優點。"],
+
+["職種<mark data-level='N2'>によっては</mark>、会社に行かなくても十分に仕事を進められます。","依照工作種類，有時即使不去公司也能充分完成工作。"],
+
+["ただし、自宅で働けば必ず効率が上がる<mark data-level='N3'>わけではありません</mark>。","然而，並不是在家工作就一定能提高效率。"],
+
+["仕事と生活を区別する<mark data-level='N2'>上で</mark>、時間の管理が重要になります。","在區分工作與生活方面，時間管理相當重要。"],
+
+["【Bの意見】私は職場で直接会って働くことにも大きな価値があると思います。","【B的觀點】我認為在職場直接見面並一起工作，也具有很大的價值。"],
+
+["特に新人教育では、説明を聞く<mark data-level='N3'>だけでなく</mark>、先輩の行動を観察することも大切です。","尤其在新人教育方面，不僅要聽取說明，也需要觀察前輩的行動。"],
+
+["オンラインで連絡できる<mark data-level='N3'>からといって</mark>、すべての問題が簡単に解決できるとは限りません。","不能僅因可以線上聯絡，就認為所有問題都能輕易解決。"],
+
+["一方、通勤時間が長い人にとって、在宅勤務には確かに利点があります。","另一方面，對通勤時間較長的人而言，居家辦公確實具有優點。"],
+
+["業務の内容<mark data-level='N2'>に応じて</mark>、働く場所を選べる制度が望ましいでしょう。","依照業務內容，能選擇工作地點的制度應該比較理想。"],
+
+["働く場所<mark data-level='N2'>にかかわらず</mark>、必要な情報を共有できる環境を整えることが大切です。","不論工作地點為何，建立能共享必要資訊的環境相當重要。"]
+
+],[
+
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N2","～によっては","視情況而定，有時……","名詞＋によっては"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N2","～上で","在進行某事時","動詞辭書形＋上で"],
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～からといって","不能僅因……就……","普通形＋からといって"],
+["N2","～に応じて","依照……調整","名詞＋に応じて"],
+["N2","～にかかわらず","不論……","名詞＋にかかわらず"]
+
+],[
+
+["在宅勤務","ざいたくきんむ","zaitakukinmu","居家辦公","名詞"],
+["出社","しゅっしゃ","shussha","到公司上班","名詞・サ變自動詞"],
+["積極的","せっきょくてき","sekkyokuteki","積極的","な形容詞"],
+["通勤","つうきん","tsuukin","通勤","名詞・サ變自動詞"],
+["職種","しょくしゅ","shokushu","職業種類","名詞"],
+["効率","こうりつ","kouritsu","效率","名詞"],
+["区別","くべつ","kubetsu","區分","名詞・サ變他動詞"],
+["新人教育","しんじんきょういく","shinjinkyouiku","新人教育","名詞"],
+["観察","かんさつ","kansatsu","觀察","名詞・サ變他動詞"],
+["制度","せいど","seido","制度","名詞"],
+["望ましい","のぞましい","nozomashii","理想的、值得期待的","い形容詞"],
+["整える","ととのえる","totonoeru","整備、完善","一段他動詞"]
+
+],[
+
+["AとBの両方が認めていることは何ですか。",["新人教育は自宅で行うべきだ","会社で働くほうが常に効率がよい","在宅勤務には通勤時間に関する利点がある","すべての職種で在宅勤務が可能である"],2,"A與B都認同居家辦公在通勤時間方面具有優點。"],
+
+["Aが述べた「その時間」とは何を指しますか。",["在宅勤務によって減らせる通勤時間","新人教育に必要な時間","会社での休憩時間","オンライン会議の時間"],0,"その時間指前一句提到透過居家辦公所節省的通勤時間。"],
+
+["Bの考えに最も近いものはどれですか。",["在宅勤務を完全に廃止するべきだ","新人だけが在宅勤務をするべきだ","全員が同じ場所で働くべきだ","仕事内容に合わせて働く場所を選べるとよい"],3,"B並未完全反對居家辦公，而是主張依照工作內容選擇適合的地點。"]
+
+]),
+
+// ====================
+// N3-194 電子書與紙本書籍
+// ====================
+
+article("194","電子書籍と紙の本","日常生活",[
+
+["【Aの意見】私は最近、紙の本より電子書籍を利用する機会が増えました。","【A的觀點】最近我使用電子書的機會比紙本書籍更多。"],
+
+["一台の端末で多くの本を持ち運べる<mark data-level='N3'>ため</mark>、旅行中でも便利です。","由於一台裝置就能攜帶許多書籍，即使旅行時也很方便。"],
+
+["文字の大きさを変えられる<mark data-level='N2'>上に</mark>、分からない言葉をすぐに調べることもできます。","不僅能改變文字大小，也能立即查詢不懂的詞彙。"],
+
+["外国語を学ぶ人<mark data-level='N3'>にとって</mark>、この機能は特に役立つでしょう。","對學習外語的人而言，這項功能尤其有幫助。"],
+
+["しかし、端末の電池が切れれば、読書を続けることができません。","然而，如果裝置沒電，就無法繼續閱讀。"],
+
+["便利である<mark data-level='N3'>反面</mark>、電子機器に頼らなければならないという欠点もあります。","在便利的另一方面，也有必須依賴電子設備的缺點。"],
+
+["【Bの意見】私は紙の本を読む時間を大切にしています。","【B的觀點】我很珍惜閱讀紙本書籍的時間。"],
+
+["紙の本なら、通知や他のアプリを気にせず、読書に集中できます。","如果是紙本書籍，就能不受通知或其他應用程式影響，專心閱讀。"],
+
+["電子書籍が普及した<mark data-level='N3'>からといって</mark>、紙の本の価値がなくなるとは思いません。","我不認為電子書普及，就代表紙本書籍失去價值。"],
+
+["ただし、外出先で資料を確認する<mark data-level='N2'>際には</mark>、電子書籍のほうが便利な場合もあります。","然而，在外出時確認資料，電子書有時比較方便。"],
+
+["読む目的<mark data-level='N2'>に応じて</mark>、両方を使い分けることができるでしょう。","可以依照閱讀目的，分別使用兩種書籍。"],
+
+["形式<mark data-level='N2'>にかかわらず</mark>、内容を理解し、自分の考えを深めることが読書の目的だと思います。","不論形式為何，我認為理解內容並深化自身思考才是閱讀的目的。"]
+
+],[
+
+["N3","～ため","由於……","普通形／名詞＋の＋ため"],
+["N2","～上に","不僅……而且……","普通形＋上に"],
+["N3","～にとって","對……而言","名詞＋にとって"],
+["N3","～反面","另一方面、相反的一面","普通形＋反面"],
+["N3","～からといって","不能僅因……就……","普通形＋からといって"],
+["N2","～際には","在……的時候","動詞普通形／名詞＋の＋際には"],
+["N2","～に応じて","依照……調整","名詞＋に応じて"],
+["N2","～にかかわらず","不論……","名詞＋にかかわらず"]
+
+],[
+
+["電子書籍","でんししょせき","denshishoseki","電子書籍","名詞"],
+["端末","たんまつ","tanmatsu","終端裝置","名詞"],
+["持ち運ぶ","もちはこぶ","mochihakobu","攜帶、搬運","五段他動詞"],
+["文字","もじ","moji","文字","名詞"],
+["機能","きのう","kinou","功能","名詞"],
+["欠点","けってん","ketten","缺點","名詞"],
+["通知","つうち","tsuuchi","通知","名詞・サ變他動詞"],
+["集中","しゅうちゅう","shuuchuu","集中","名詞・サ變自動詞"],
+["普及","ふきゅう","fukyuu","普及","名詞・サ變自動詞"],
+["外出先","がいしゅつさき","gaishutsusaki","外出所在的地點","名詞"],
+["使い分ける","つかいわける","tsukaiwakeru","依情況分別使用","一段他動詞"],
+["形式","けいしき","keishiki","形式","名詞"]
+
+],[
+
+["Aが外国語学習に役立つと考えているのは、主にどのような機能ですか。",["知らない言葉をすぐに調べられる機能","他の読者と会話する機能","紙の本を印刷する機能","電池を使わずに読む機能"],0,"A認為電子書能立即查詢不懂的詞彙，對外語學習有幫助。"],
+
+["Bが紙の本を好む理由は何ですか。",["電子書籍より必ず価格が安いから","通知などに邪魔されず読書に集中できるから","持ち運びが電子書籍より簡単だから","文字の大きさを自由に変えられるから"],1,"B認為紙本書籍較不容易受到電子裝置通知干擾。"],
+
+["AとBの意見から共通して分かることは何ですか。",["紙の本は今後必要なくなる","電子書籍は外国語学習にしか使えない","電子書籍には便利な点がある","読書には必ず電子機器が必要である"],2,"兩位作者都承認電子書具有便利性，但並未否定紙本書籍。"]
+
+]),
+
+// ====================
+// N3-195 經驗與知識何者重要
+// ====================
+
+article("195","経験と知識のどちらが重要か","科技工程",[
+
+["【Aの意見】技術者を育てるには、まず基本的な知識を身につけることが重要だと思います。","【A的觀點】我認為培養技術人員時，首先掌握基本知識相當重要。"],
+
+["機械の仕組みを理解しない<mark data-level='N2'>限り</mark>、異常が発生した理由を正しく説明することは難しいでしょう。","如果不了解機械運作原理，就很難正確說明異常發生的原因。"],
+
+["作業を始める<mark data-level='N5'>前に</mark>、安全上の注意事項を確認する必要もあります。","開始作業前，也需要確認安全注意事項。"],
+
+["基本を学んだ<mark data-level='N2'>上で</mark>実習を行えば、作業の意味を理解しやすくなります。","掌握基本知識後再進行實習，便更容易理解作業的意義。"],
+
+["知識が豊富だからといって、すぐに優れた技術者になれる<mark data-level='N3'>わけではありません</mark>。","並不是知識豐富，就能立即成為優秀的技術人員。"],
+
+["それでも、正しい知識は経験を積むための土台になると考えています。","即使如此，我仍認為正確知識是累積經驗的基礎。"],
+
+["【Bの意見】私は実際の作業を通して学ぶことを重視しています。","【B的觀點】我重視透過實際作業進行學習。"],
+
+["現場で経験を積む<mark data-level='N3'>につれて</mark>、教科書だけでは分からなかったことが理解できるようになります。","隨著現場經驗累積，會逐漸理解僅靠教科書無法了解的事情。"],
+
+["失敗の原因を調べる<mark data-level='N3'>ことによって</mark>、自分に足りない知識に気づくこともあります。","藉由調查失敗原因，有時也能發現自己不足的知識。"],
+
+["ただし、経験だけに頼ると、間違った方法を繰り返す<mark data-level='N3'>おそれがあります</mark>。","然而，如果只依賴經驗，可能會反覆使用錯誤的方法。"],
+
+["作業記録や測定結果<mark data-level='N2'>に基づいて</mark>、自分の判断が正しかったかを確認する必要があります。","需要依據作業紀錄及測量結果，確認自己的判斷是否正確。"],
+
+["経験から生まれた疑問を知識によって解決することも、成長のために大切だと思います。","我認為透過知識解決經驗中產生的疑問，對成長也很重要。"]
+
+],[
+
+["N2","～限り","除非……、只要……","動詞ない形＋限り"],
+["N5","～前に","在……之前","動詞辭書形／名詞＋の＋前に"],
+["N2","～上で","完成……之後再……","動詞た形＋上で"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形＋につれて"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～おそれがあります","有發生不良結果的可能性","動詞辭書形／名詞＋の＋おそれがある"],
+["N2","～に基づいて","依據……","名詞＋に基づいて"]
+
+],[
+
+["技術者","ぎじゅつしゃ","gijutsusha","技術人員","名詞"],
+["身につける","みにつける","minitsukeru","掌握、習得","一段他動詞"],
+["仕組み","しくみ","shikumi","運作原理、構造","名詞"],
+["異常","いじょう","ijou","異常","名詞・な形容詞"],
+["実習","じっしゅう","jisshuu","實習","名詞・サ變他動詞"],
+["土台","どだい","dodai","基礎","名詞"],
+["重視","じゅうし","juushi","重視","名詞・サ變他動詞"],
+["現場","げんば","genba","現場","名詞"],
+["足りない","たりない","tarinai","不足","動詞否定形"],
+["測定結果","そくていけっか","sokuteikekka","測量結果","名詞"],
+["判断","はんだん","handan","判斷","名詞・サ變他動詞"],
+["疑問","ぎもん","gimon","疑問","名詞"]
+
+],[
+
+["AとBの主な違いは何ですか。",["Aは安全を重視するが、Bは安全を考えていない","Aは経験が不要だと考え、Bは知識が不要だと考えている","Aは記録を重視するが、Bは記録を否定している","Aは基本知識を先に学ぶことを重視し、Bは実際の経験から学ぶことを重視している"],3,"兩位作者主要差異在於學習的出發點，並非完全否定另一種方式。"],
+
+["Aの文章にある「土台」とは、ここでは何を意味しますか。",["機械を置くための台","経験を積むために必要な基本的な知識","実習を行うための作業場所","技術者が使用する測定機器"],1,"此處的土台為比喻，表示累積實務經驗所需要的知識基礎。"],
+
+["AとBの両方の意見に合うものはどれですか。",["技術者の成長には知識と経験の両方が必要である","経験年数だけで技術力を判断できる","基本知識を学べば実習は必要ない","現場での判断は常に正しい"],0,"兩人雖然強調不同學習順序，但都認為知識與經驗不可偏廢。"]
+
+]),
+
+// ====================
+// N3-196 人工智慧與人類的角色
+// ====================
+
+article("196","人工知能と人間の役割","社會新聞",[
+
+["【Aの意見】人工知能の発展は、人間の仕事をより効率的にする可能性があります。","【A的觀點】人工智慧的發展，有可能讓人類的工作更加有效率。"],
+
+["大量の情報を短時間で処理できる<mark data-level='N3'>ため</mark>、資料の整理などに役立ちます。","由於能在短時間內處理大量資訊，因此有助於資料整理等工作。"],
+
+["人工知能を活用する<mark data-level='N3'>ことによって</mark>、人間はより複雑な課題に時間を使えるようになります。","透過運用人工智慧，人類能將更多時間用於複雜的課題。"],
+
+["技術が発展する<mark data-level='N3'>につれて</mark>、新しい仕事も生まれるでしょう。","隨著技術發展，也可能產生新的工作。"],
+
+["人工知能が便利だからといって、人間の判断が不要になる<mark data-level='N3'>わけではありません</mark>。","不能因人工智慧便利，就認為不再需要人類的判斷。"],
+
+["技術を適切に使うための知識を身につけることが必要だと考えています。","我認為需要掌握適當使用技術的知識。"],
+
+["【Bの意見】人工知能の利用には、便利さ<mark data-level='N2'>に加えて</mark>、その危険性についても考える必要があります。","【B的觀點】使用人工智慧時，除了便利性，也需要思考其風險。"],
+
+["人工知能が示した情報は、必ずしも正しい<mark data-level='N3'>とは限りません</mark>。","人工智慧提供的資訊不一定正確。"],
+
+["誤った情報をそのまま利用すれば、重大な問題につながる<mark data-level='N3'>おそれがあります</mark>。","如果直接使用錯誤資訊，可能導致重大問題。"],
+
+["特に、人の生活に大きな影響を与える判断では、情報の根拠を確認することが重要です。","尤其是對人類生活具有重大影響的判斷，確認資訊依據相當重要。"],
+
+["利用する目的<mark data-level='N2'>に応じて</mark>、人間が確認すべき内容も変わるでしょう。","依照使用目的，人類應確認的內容也會有所不同。"],
+
+["人工知能を利用しながらも、最終的な判断には人間が責任を持つべきだと考えています。","我認為即使使用人工智慧，人類仍應對最終判斷負起責任。"]
+
+],[
+
+["N3","～ため","由於……","普通形／名詞＋の＋ため"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形＋につれて"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N2","～に加えて","除了……之外","名詞＋に加えて"],
+["N3","～とは限りません","不一定……","普通形＋とは限らない"],
+["N3","～おそれがあります","有發生不良結果的可能性","動詞辭書形／名詞＋の＋おそれがある"],
+["N2","～に応じて","依照……調整","名詞＋に応じて"]
+
+],[
+
+["人工知能","じんこうちのう","jinkouchinou","人工智慧","名詞"],
+["発展","はってん","hatten","發展","名詞・サ變自動詞"],
+["効率的","こうりつてき","kouritsuteki","有效率的","な形容詞"],
+["大量","たいりょう","tairyou","大量","名詞・な形容詞"],
+["処理","しょり","shori","處理","名詞・サ變他動詞"],
+["活用","かつよう","katsuyou","有效運用","名詞・サ變他動詞"],
+["複雑","ふくざつ","fukuzatsu","複雜","な形容詞"],
+["危険性","きけんせい","kikensei","危險性","名詞"],
+["重大","じゅうだい","juudai","重大","な形容詞"],
+["根拠","こんきょ","konkyo","依據","名詞"],
+["最終的","さいしゅうてき","saishuuteki","最終的","な形容詞"],
+["責任","せきにん","sekinin","責任","名詞"]
+
+],[
+
+["Aが特に期待していることは何ですか。",["人間がすべての判断を人工知能に任せること","人工知能の利用を法律で禁止すること","仕事の効率を高め、人間が複雑な課題に取り組めるようになること","人間が新しい知識を学ばなくてもよくなること"],2,"A主要期待人工智慧提高效率，讓人類有更多時間處理複雜課題。"],
+
+["Bが情報の根拠を確認する必要があると考える理由は何ですか。",["人工知能は情報を処理できないから","人工知能の利用には必ず高い費用がかかるから","人工知能が示す情報はすべて間違っているから","誤った情報を利用すると重大な問題につながる可能性があるから"],3,"B指出人工智慧資訊不一定正確，直接使用錯誤資訊可能造成嚴重後果。"],
+
+["AとBに共通する考えは何ですか。",["人工知能の利用を減らすべきである","人工知能を利用しても、人間の判断は重要である","人工知能によってすべての仕事がなくなる","人工知能の情報は確認する必要がない"],1,"兩位作者都認為，即使使用人工智慧，人類的判斷仍然重要。"]
+
+])
+
+];
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料格式驗證
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+
+});
+
+}
+
+function validQuestion(q){
+
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+
+}
+
+function normalizePattern(s){
+
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+
+}
+
+// ====================
+// 文法標記雙向驗證
+// ====================
+
+function validMarks(a,min){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<min||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 文章內容驗證
+// ====================
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+
+return Array.from(
+plainText(a)
+.replace(/【[AB]の意見】/g,"")
+).length;
+
+}
+
+function normalizeTitle(s){
+
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+
+}
+
+// ====================
+// A、B觀點格式檢查
+// ====================
+
+function validComparison(a){
+
+var text=plainText(a);
+
+var first=text.indexOf("【Aの意見】");
+var second=text.indexOf("【Bの意見】");
+
+return first===0&&
+second>first&&
+(text.match(/【Aの意見】/g)||[]).length===1&&
+(text.match(/【Bの意見】/g)||[]).length===1;
+
+}
+
+function validArticle(a,comparison){
+
+var sentenceMin=comparison?12:10;
+var grammarMin=comparison?8:7;
+
+return a&&
+/^N3-\d{3}$/.test(a.id)&&
+validText(a.title)&&
+validText(a.category)&&
+validRows(a.sentences,2,sentenceMin)&&
+validRows(a.points,4,grammarMin)&&
+a.points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+})&&
+validRows(a.vocabulary,5,12)&&
+Array.isArray(a.questions)&&
+a.questions.length===3&&
+a.questions.every(validQuestion)&&
+validMarks(a,grammarMin)&&
+(!comparison||validComparison(a));
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a,true)){
+invalid++;
+console.warn("教材格式錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+if(length<350||length>600){
+lengthWarnings++;
+console.warn("比較閱讀文章長度警告",a.id,length);
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3觀點比較教材更新",
+{
+candidates:batch.length,
+added:added,
+skipped:skipped,
+invalid:invalid,
+lengthWarnings:lengthWarnings,
+duplicateTitles:duplicateTitles,
+duplicateContent:duplicateContent,
+answers:answerDistribution
+}
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=196;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+console.log(
+"N3擴充教材完整性檢查",
+{
+expected:195,
+collected:195-missing.length,
+missing:missing,
+duplicateIds:duplicateIds
+}
+);
+
+// ====================
+// 綜合閱讀前12篇品質報告
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var titles=new Set();
+var contents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var stats={
+articles:0,
+practicalArticles:0,
+businessArticles:0,
+comparisonArticles:0,
+viewpoints:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+var expectedCategories={
+"N3-185":"學校教育",
+"N3-186":"旅遊交通",
+"N3-187":"旅遊交通",
+"N3-188":"日本文化",
+"N3-189":"職場商務",
+"N3-190":"科技工程",
+"N3-191":"科技工程",
+"N3-192":"職場商務",
+"N3-193":"職場商務",
+"N3-194":"日常生活",
+"N3-195":"科技工程",
+"N3-196":"社會新聞"
+};
+
+for(var j=185;j<=196;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+seriesMissing.push(targetId);
+continue;
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var a=targets[0];
+var comparison=j>=193;
+
+if(
+!validArticle(a,comparison)||
+a.category!==expectedCategories[targetId]
+){
+seriesInvalid.push(targetId);
+continue;
+}
+
+var length=articleLength(a);
+
+var minLength=comparison?350:250;
+var maxLength=comparison?600:500;
+
+if(length<minLength||length>maxLength){
+
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(titles.has(titleKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(contents.has(contentKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+titles.add(titleKey);
+contents.add(contentKey);
+
+stats.articles++;
+
+if(j<=188){
+
+stats.practicalArticles++;
+
+}else if(j<=192){
+
+stats.businessArticles++;
+
+}else{
+
+stats.comparisonArticles++;
+stats.viewpoints+=2;
+
+}
+
+stats.sentences+=a.sentences.length;
+stats.vocabulary+=a.vocabulary.length;
+stats.grammar+=a.points.length;
+stats.questions+=a.questions.length;
+stats.characters+=length;
+
+a.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+return String.fromCharCode(
+c.charCodeAt(0)-0x60
+);
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+a.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+stats.grammarLevels[p[0]]++;
+
+});
+
+a.questions.forEach(function(q){
+stats.answers[q.answer]++;
+});
+
+}
+
+stats.uniqueVocabulary=
+uniqueVocabulary.size;
+
+stats.uniqueGrammarLabels=
+uniqueGrammar.size;
+
+stats.averageLength=
+stats.articles
+?Math.round(stats.characters/stats.articles)
+:0;
+
+var passed=
+stats.articles===12&&
+stats.practicalArticles===4&&
+stats.businessArticles===4&&
+stats.comparisonArticles===4&&
+stats.viewpoints===8&&
+stats.sentences>=128&&
+stats.vocabulary>=144&&
+stats.grammar>=88&&
+stats.questions===36&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var report={
+version:VERSION,
+category:"N3綜合閱讀",
+expected:12,
+validArticles:stats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:stats,
+passed:passed
+};
+
+console.log("N3綜合閱讀前12篇品質報告",report);
+
+console.table(stats);
+console.table(stats.grammarLevels);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingComprehensiveQuality=report;
+
+}
+
+if(passed){
+
+console.log("N3綜合閱讀前12篇結構檢查通過");
+
+}else{
+
+console.warn("N3綜合閱讀教材仍需檢查",report);
+
+}
+
+})();
+/* V2.8.3.9.4 N3 Final Long Reading */
+
+(function(){
+
+"use strict";
+
+var VERSION="2.8.3.9.4";
+
+function article(id,title,category,s,p,v,q){
+
+return {
+id:"N3-"+id,
+title:title,
+category:category,
+sentences:s,
+points:p,
+vocabulary:v,
+questions:q.map(function(x){
+return {
+question:x[0],
+options:x[1],
+answer:x[2],
+explanation:x[3]
+};
+})
+};
+
+}
+
+var batch=[
+
+// ====================
+// N3-197 技術進步與生活
+// ====================
+
+article("197","技術の進歩と私たちの生活","科技工程",[
+
+["私たちの生活は、さまざまな技術の発展によって大きく変化してきました。","我們的生活隨著各種技術的發展而產生了重大變化。"],
+
+["以前は直接店に行かなければ買えなかった商品も、現在では自宅から注文できるようになっています。","以前必須親自前往商店才能購買的商品，如今已能在家中訂購。"],
+
+["通信技術が発展する<mark data-level='N3'>につれて</mark>、離れた場所にいる人とも簡単に連絡を取れるようになりました。","隨著通訊技術發展，也能輕易與身處遠方的人取得聯繫。"],
+
+["こうした変化は、私たちの生活を便利にした<mark data-level='N3'>だけでなく</mark>、働き方にも大きな影響を与えています。","這些變化不僅使生活更加便利，也對工作方式產生重大影響。"],
+
+["例えば、工場では機械を自動化する<mark data-level='N3'>ことによって</mark>、人間が行う作業の負担を減らすことができます。","例如，工廠透過機械自動化，可以減輕人類的作業負擔。"],
+
+["医療の分野でも、新しい機器を利用することで、以前より詳しい検査が可能になっています。","在醫療領域，透過使用新設備，也能進行比以往更加詳細的檢查。"],
+
+["しかし、技術が進歩すれば、すべての問題が解決する<mark data-level='N3'>わけではありません</mark>。","然而，技術進步並不代表所有問題都能獲得解決。"],
+
+["便利になる<mark data-level='N2'>反面</mark>、機械やインターネットに頼りすぎるという問題も生じています。","在變得便利的另一方面，也產生過度依賴機械及網路的問題。"],
+
+["システムに異常が発生した<mark data-level='N4'>場合は</mark>、普段できていた作業が突然できなくなることがあります。","當系統發生異常時，平常能完成的作業可能突然無法進行。"],
+
+["また、技術の利用方法<mark data-level='N2'>によっては</mark>、個人情報が外部に漏れる危険性もあります。","此外，視技術的使用方式而定，也可能存在個人資料外洩的風險。"],
+
+["新しい技術を導入する<mark data-level='N2'>際には</mark>、便利さだけでなく、安全性についても十分に検討する必要があります。","導入新技術時，除了便利性之外，也需要充分評估安全性。"],
+
+["実際の利用状況<mark data-level='N2'>に基づいて</mark>問題点を調べれば、より適切な改善方法を考えることができるでしょう。","如果依據實際使用情況調查問題，就能思考更加適當的改善方法。"],
+
+["さらに、利用する人が技術の特徴や限界を理解しておくことも重要です。","此外，使用者事先了解技術的特性及限制也相當重要。"],
+
+["機械が正しい答えを示す<mark data-level='N3'>とは限りません</mark>。","機械所提供的答案不一定正確。"],
+
+["そのため、必要に応じて人間が結果を確認し、最終的な判断を行うことが求められます。","因此，人類需要視情況確認結果，並作出最終判斷。"],
+
+["技術の進歩を生活の豊かさにつなげるためには、技術を使う人間自身も学び続ける必要があるのです。","為了讓技術進步帶來更加豐富的生活，使用技術的人類本身也需要持續學習。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形／名詞＋につれて"],
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N2","～反面","相反的一面","普通形＋反面"],
+["N4","～場合は","在……情況下","普通形＋場合は"],
+["N2","～によっては","視……而定","名詞＋によっては"],
+["N2","～際には","在……的時候","動詞普通形／名詞＋の＋際には"],
+["N2","～に基づいて","依據……","名詞＋に基づいて"],
+["N3","～とは限りません","不一定……","普通形＋とは限らない"]
+
+],[
+
+["進歩","しんぽ","shinpo","進步","名詞・サ變自動詞"],
+["通信技術","つうしんぎじゅつ","tsuushingijutsu","通訊技術","名詞"],
+["自動化","じどうか","jidouka","自動化","名詞・サ變自他動詞"],
+["負担","ふたん","futan","負擔","名詞・サ變他動詞"],
+["医療","いりょう","iryou","醫療","名詞"],
+["分野","ぶんや","bunya","領域","名詞"],
+["頼る","たよる","tayoru","依賴","五段自動詞"],
+["生じる","しょうじる","shoujiru","產生、發生","一段自動詞"],
+["異常","いじょう","ijou","異常","名詞・な形容詞"],
+["漏れる","もれる","moreru","外洩、漏出","一段自動詞"],
+["導入","どうにゅう","dounyuu","導入","名詞・サ變他動詞"],
+["検討","けんとう","kentou","研討、評估","名詞・サ變他動詞"],
+["改善","かいぜん","kaizen","改善","名詞・サ變他動詞"],
+["限界","げんかい","genkai","極限、限制","名詞"],
+["豊か","ゆたか","yutaka","豐富、富足","な形容詞"]
+
+],[
+
+["技術の発展による変化として、本文で述べられていないものはどれですか。",["離れた人との連絡が簡単になった","工場での作業負担が減った","すべての仕事で人間が不要になった","詳しい医療検査が可能になった"],2,"文章未提到所有工作都不再需要人類。"],
+
+["「こうした変化」とは何を指していますか。",["技術の発展によって生活が便利になったこと","工場で異常が発生したこと","個人情報が漏れたこと","医療機器の価格が上がったこと"],0,"指前文所述購物及通訊方式因技術發展而產生的變化。"],
+
+["新しい技術を導入する際に必要なことは何ですか。",["便利さだけを評価すること","古い技術をすべて廃止すること","機械にすべての判断を任せること","安全性や利用上の問題も検討すること"],3,"導入新技術時必須同時評估便利性、安全性及使用問題。"],
+
+["筆者が人間による確認を必要だと考える理由は何ですか。",["機械は情報を保存できないから","機械の示す結果が常に正しいとは限らないから","人間の作業速度が必ず速いから","新しい技術は利用できないから"],1,"機械提供的結果並非永遠正確，因此仍需要人類確認。"],
+
+["本文の主旨に最も近いものはどれですか。",["技術の利点と限界を理解し、人間も学び続けることが重要だ","技術の進歩を止めれば問題はなくなる","便利な機械を増やすことだけが重要だ","人間の判断は将来必要なくなる"],0,"作者強調理解技術的優點與限制，並持續提升人類自身的能力。"]
+
+]),
+
+// ====================
+// N3-198 將失敗轉化為成長
+// ====================
+
+article("198","失敗を成長につなげる方法","日常生活",[
+
+["誰でも、新しいことに挑戦するときには失敗する可能性があります。","任何人在挑戰新事物時，都有可能失敗。"],
+
+["失敗を経験すると、自分には能力がないのではないかと考えてしまう人も少なくありません。","經歷失敗時，有不少人會認為自己是不是沒有能力。"],
+
+["しかし、一度失敗した<mark data-level='N3'>からといって</mark>、将来も成功できないとは限りません。","然而，不能僅因一次失敗，就認為將來也無法成功。"],
+
+["重要なのは、失敗したという事実だけを見るのではなく、その原因を理解することです。","重要的並非只看見失敗的事實，而是理解失敗原因。"],
+
+["例えば、仕事で同じ間違いを繰り返す<mark data-level='N4'>場合は</mark>、作業方法そのものに問題があるかもしれません。","例如，工作中反覆發生相同錯誤時，作業方法本身可能存在問題。"],
+
+["作業の記録を確認した<mark data-level='N3'>ところ</mark>、必要な確認を省略していたことが分かる場合もあります。","有時確認作業紀錄後，會發現自己省略了必要的確認程序。"],
+
+["原因を調べた<mark data-level='N2'>上で</mark>、次に何を改善すべきかを考える必要があります。","調查原因後，需要思考下一步應該改善什麼。"],
+
+["ただ反省する<mark data-level='N3'>だけでは</mark>、同じ失敗を防げないこともあります。","如果只是反省，有時仍無法防止相同失敗。"],
+
+["具体的な改善策を実行する<mark data-level='N3'>ことによって</mark>、初めて経験を次の行動に生かすことができます。","透過實行具體改善措施，才能真正將經驗運用於下一次行動。"],
+
+["また、自分一人では気づけない問題について、周囲の人から意見を聞くことも有効です。","此外，對於自己無法察覺的問題，聽取周遭人士的意見也很有效。"],
+
+["他人の意見を受け入れることは、必ずしも自分の能力が低いことを意味する<mark data-level='N3'>わけではありません</mark>。","接受他人的意見，並不代表自己的能力較差。"],
+
+["むしろ、異なる視点から問題を見ることで、新しい解決方法を発見できる可能性があります。","反而透過不同角度觀察問題，有可能發現新的解決方法。"],
+
+["経験を積む<mark data-level='N3'>につれて</mark>、以前は難しいと感じていた問題にも対応できるようになります。","隨著經驗累積，也能逐漸處理以前認為困難的問題。"],
+
+["ただし、経験だけに頼っていると、誤った方法が習慣になる<mark data-level='N3'>おそれがあります</mark>。","然而，如果只依賴經驗，錯誤的方法可能會成為習慣。"],
+
+["客観的な記録<mark data-level='N2'>に基づいて</mark>自分の行動を振り返ることが、継続的な成長につながります。","依據客觀紀錄反思自身行為，有助於持續成長。"],
+
+["失敗を完全になくすことよりも、失敗から何を学び、次の行動をどう変えるかが大切なのです。","比起完全消除失敗，更重要的是從失敗中學到什麼，以及如何改變下一次的行動。"]
+
+],[
+
+["N3","～からといって","不能僅因……就……","普通形＋からといって"],
+["N4","～場合は","在……情況下","普通形＋場合は"],
+["N3","～ところ","做了……之後發現……","動詞た形＋ところ"],
+["N2","～上で","完成……之後再……","動詞た形＋上で"],
+["N3","～だけでは","僅靠……並不足夠","普通形／名詞＋だけでは"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N3","～につれて","隨著……逐漸變化","動詞辭書形＋につれて"],
+["N3","～おそれがあります","恐怕會……","動詞辭書形／名詞＋の＋おそれがある"],
+["N2","～に基づいて","依據……","名詞＋に基づいて"]
+
+],[
+
+["挑戦","ちょうせん","chousen","挑戰","名詞・サ變自動詞"],
+["能力","のうりょく","nouryoku","能力","名詞"],
+["事実","じじつ","jijitsu","事實","名詞"],
+["原因","げんいん","genin","原因","名詞"],
+["繰り返す","くりかえす","kurikaesu","反覆","五段他動詞"],
+["省略","しょうりゃく","shouryaku","省略","名詞・サ變他動詞"],
+["反省","はんせい","hansei","反省","名詞・サ變他動詞"],
+["改善策","かいぜんさく","kaizensaku","改善措施","名詞"],
+["実行","じっこう","jikkou","執行","名詞・サ變他動詞"],
+["生かす","いかす","ikasu","活用、發揮","五段他動詞"],
+["有効","ゆうこう","yuukou","有效","な形容詞"],
+["視点","してん","shiten","觀點、視角","名詞"],
+["客観的","きゃっかんてき","kyakkanteki","客觀的","な形容詞"],
+["振り返る","ふりかえる","furikaeru","回顧、反思","五段自他動詞"],
+["継続的","けいぞくてき","keizokuteki","持續性的","な形容詞"]
+
+],[
+
+["筆者によると、失敗した後にまず重要なことは何ですか。",["仕事をすぐに辞めること","失敗した原因を理解すること","他人の責任を調べること","失敗を忘れること"],1,"作者認為首先應了解失敗的原因。"],
+
+["「ただ反省するだけでは」とあるが、何が必要だと述べていますか。",["反省する時間を長くすること","失敗について誰にも話さないこと","経験年数を増やすこと","具体的な改善策を実行すること"],3,"僅有反省並不足夠，必須實際執行改善措施。"],
+
+["周囲の人から意見を聞く利点は何ですか。",["自分で判断する必要がなくなる","失敗の責任を他人に任せられる","自分では気づかなかった問題を発見できる","必ず仕事が成功するようになる"],2,"不同觀點能幫助發現自己原本未察覺的問題。"],
+
+["経験だけに頼ることには、どのような問題がありますか。",["間違った方法が習慣になる可能性がある","経験を積むことができなくなる","記録を作成できなくなる","他人の意見が必ず正しくなる"],0,"作者指出錯誤的作業方式可能因反覆使用而成為習慣。"],
+
+["筆者が最も伝えたいことは何ですか。",["失敗する人には能力がない","失敗の原因を分析し、次の行動の改善につなげることが大切だ","失敗を避けるために新しいことを始めないほうがよい","経験が多ければ反省は必要ない"],1,"文章核心在於將失敗轉化為具體改善及持續成長的機會。"]
+
+]),
+
+// ====================
+// N3-199 便利與環境保護
+// ====================
+
+article("199","便利さと環境保護の両立","自然環境",[
+
+["現代社会では、私たちは多くの便利な商品やサービスを利用しています。","在現代社會，我們使用許多便利的商品及服務。"],
+
+["インターネットで商品を注文すれば、自宅にいながら必要な物を手に入れることができます。","透過網路訂購商品，即使待在家中也能取得所需物品。"],
+
+["しかし、生活が便利になる<mark data-level='N3'>につれて</mark>、環境への負担が増える場合もあります。","然而，隨著生活變得便利，有時也會增加環境負擔。"],
+
+["例えば、商品を一つずつ注文すると、その<mark data-level='N3'>たびに</mark>包装材料や配送のためのエネルギーが必要になります。","例如，逐件訂購商品時，每一次都需要包裝材料及配送所需的能源。"],
+
+["使い捨ての商品は便利な<mark data-level='N2'>反面</mark>、大量のごみを発生させる原因にもなります。","一次性商品雖然便利，但另一方面也是產生大量垃圾的原因。"],
+
+["だからといって、便利な生活をすべて諦める必要がある<mark data-level='N3'>わけではありません</mark>。","但這並不代表需要放棄所有便利的生活方式。"],
+
+["商品をまとめて注文する<mark data-level='N3'>ことによって</mark>、配送回数を減らせる場合があります。","透過集中訂購商品，有時可以減少配送次數。"],
+
+["繰り返し使える容器を選ぶことも、ごみを減らす方法の一つです。","選擇可重複使用的容器，也是減少垃圾的方法之一。"],
+
+["商品の価格<mark data-level='N3'>だけでなく</mark>、耐久性や修理のしやすさについても考えることが重要です。","除了商品價格之外，也應考量耐用性及維修的容易程度。"],
+
+["購入時の価格が安い<mark data-level='N3'>からといって</mark>、長期的に見て経済的であるとは限りません。","不能僅因購買時價格便宜，就認為長期而言一定比較經濟。"],
+
+["長く使える商品を選べば、買い替えの回数を減らし、資源の消費を抑えられる可能性があります。","選擇能長期使用的商品，有可能減少更換次數並降低資源消耗。"],
+
+["企業も消費者の需要<mark data-level='N2'>に応じて</mark>、環境に配慮した商品やサービスを開発しています。","企業也依照消費者需求，開發兼顧環境的商品及服務。"],
+
+["一方で、環境に優しいと表示されている商品が、実際に環境への負担が少ない<mark data-level='N3'>とは限りません</mark>。","另一方面，標示為環保的商品，實際上不一定對環境造成較少負擔。"],
+
+["商品を選ぶ<mark data-level='N2'>際には</mark>、表示だけで判断せず、具体的な情報を確認することも必要です。","選擇商品時，不應只依標示判斷，也需要確認具體資訊。"],
+
+["一人一人の選択は小さく見えても、多くの人が行動を変えれば、社会全体に影響を与えることができます。","即使每個人的選擇看似微小，只要許多人改變行動，就能對整體社會產生影響。"],
+
+["便利さと環境保護を対立するものとして考えるのではなく、両方を実現する方法を探すことが大切です。","重要的是不要將便利性與環境保護視為互相對立，而應尋找能兼顧兩者的方法。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形＋につれて"],
+["N3","～たびに","每當……就……","動詞辭書形／名詞＋の＋たびに"],
+["N2","～反面","相反的一面","普通形＋反面"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～からといって","不能僅因……就……","普通形＋からといって"],
+["N2","～に応じて","依照……調整","名詞＋に応じて"],
+["N3","～とは限りません","不一定……","普通形＋とは限らない"],
+["N2","～際には","在……的時候","動詞普通形／名詞＋の＋際には"]
+
+],[
+
+["両立","りょうりつ","ryouritsu","兼顧、兩立","名詞・サ變自動詞"],
+["包装","ほうそう","housou","包裝","名詞・サ變他動詞"],
+["材料","ざいりょう","zairyou","材料","名詞"],
+["配送","はいそう","haisou","配送","名詞・サ變他動詞"],
+["使い捨て","つかいすて","tsukaisute","一次性使用","名詞"],
+["諦める","あきらめる","akirameru","放棄","一段他動詞"],
+["容器","ようき","youki","容器","名詞"],
+["耐久性","たいきゅうせい","taikyuusei","耐用性","名詞"],
+["長期的","ちょうきてき","choukiteki","長期性的","な形容詞"],
+["買い替え","かいかえ","kaikae","購買替換品","名詞"],
+["資源","しげん","shigen","資源","名詞"],
+["抑える","おさえる","osaeru","抑制、降低","一段他動詞"],
+["需要","じゅよう","juyou","需求","名詞"],
+["配慮","はいりょ","hairyo","考量、顧及","名詞・サ變自動詞"],
+["対立","たいりつ","tairitsu","對立","名詞・サ變自動詞"]
+
+],[
+
+["商品をまとめて注文する利点は何ですか。",["商品の品質が必ず高くなる","すべての商品が無料になる","商品の価格が必ず下がる","配送回数を減らせる場合がある"],3,"集中訂購可能減少配送次數。"],
+
+["筆者が商品の耐久性を重視する理由は何ですか。",["耐久性が高ければ包装が必要ないから","長く使うことで買い替えや資源消費を減らせる可能性があるから","耐久性の高い商品は必ず安いから","修理する必要が絶対になくなるから"],1,"耐用商品可降低更換頻率及資源消耗。"],
+
+["環境に優しいという表示について、筆者はどう考えていますか。",["すべて正しいと考えている","すべて間違っていると考えている","表示だけでなく具体的な情報も確認すべきだと考えている","表示がない商品だけを買うべきだと考えている"],2,"作者主張確認具體資訊，而不是單憑環保標示判斷。"],
+
+["本文から分かる消費者の役割は何ですか。",["商品を選ぶ行動によって社会や企業に影響を与えられる","企業の開発を完全に管理することができる","環境問題を一人で解決しなければならない","便利な商品をすべて使わないようにする"],0,"消費者的選擇累積起來，可以對企業及整體社會產生影響。"],
+
+["本文の主旨に最も近いものはどれですか。",["環境保護のためにすべてのサービスを廃止すべきだ","価格の安い商品を選ぶことが最も重要だ","環境保護は企業だけの責任である","便利な生活を維持しながら環境への負担を減らす方法を考えるべきだ"],3,"作者主張尋找兼顧便利生活與環境保護的方法。"]
+
+]),
+
+// ====================
+// N3-200 持續學習的意義
+// ====================
+
+article("200","変化する社会で学び続ける意味","學校教育",[
+
+["社会の変化が速くなる中で、学校を卒業した後も学び続けることの重要性が高まっています。","在社會變化加快的情況下，離開學校後持續學習的重要性也逐漸提高。"],
+
+["以前は、一度身につけた知識や技術を長期間使い続けられる仕事も多くありました。","以前有許多工作能長期使用一次習得的知識及技術。"],
+
+["しかし、技術が発展する<mark data-level='N3'>につれて</mark>、仕事に必要な能力も変化しています。","然而，隨著技術發展，工作所需能力也正在改變。"],
+
+["現在の仕事に慣れている<mark data-level='N3'>からといって</mark>、将来も同じ知識だけで対応できるとは限りません。","不能僅因熟悉目前工作，就認為未來也能只靠相同知識應對。"],
+
+["新しい知識を学ぶことは、仕事の選択肢を増やす<mark data-level='N3'>だけでなく</mark>、社会の変化を理解することにもつながります。","學習新知識不僅能增加工作選擇，也有助於理解社會變化。"],
+
+["例えば、外国語を学ぶ<mark data-level='N3'>ことによって</mark>、海外の資料や異なる文化に触れる機会が増えます。","例如，透過學習外語，能增加接觸海外資料及不同文化的機會。"],
+
+["技術者<mark data-level='N3'>にとって</mark>も、外国語の資料を理解できることは、専門知識を広げる上で役立つでしょう。","對技術人員而言，能理解外語資料，也有助於拓展專業知識。"],
+
+["一方で、忙しい生活の中で学習時間を確保することは簡単ではありません。","另一方面，在忙碌生活中確保學習時間並不容易。"],
+
+["毎日長時間勉強しなければ効果がない<mark data-level='N3'>わけではありません</mark>。","並不是每天都必須長時間學習才有效果。"],
+
+["自分の生活状況<mark data-level='N2'>に応じて</mark>、無理なく続けられる学習方法を選ぶことが重要です。","依照自身生活情況，選擇能夠無負擔持續進行的學習方法相當重要。"],
+
+["例えば、通勤時間を利用して外国語を聞いたり、休憩時間に単語を復習したりすることができます。","例如，可以利用通勤時間聆聽外語，或在休息時間複習單字。"],
+
+["学習を続ける<mark data-level='N2'>上で</mark>、自分が何を理解できていないのかを把握することも必要です。","在持續學習的過程中，也需要掌握自己有哪些尚未理解的內容。"],
+
+["学習記録<mark data-level='N2'>に基づいて</mark>苦手な部分を確認すれば、限られた時間を有効に使うことができます。","依據學習紀錄確認不擅長的部分，就能有效利用有限的時間。"],
+
+["年齢や職業<mark data-level='N2'>にかかわらず</mark>、新しいことを学ぶ機会は誰にでもあります。","不論年齡或職業，每個人都有學習新事物的機會。"],
+
+["学習の目的は、資格を取得することだけではなく、自分の可能性を広げることにもあります。","學習的目的不僅在於取得資格，也在於拓展自身的可能性。"],
+
+["変化する社会に対応するためには、知識の量だけでなく、必要なことを自分で学び続ける力が大切なのです。","為了因應不斷變化的社會，除了知識量之外，持續自主學習所需事物的能力也相當重要。"]
+
+],[
+
+["N3","～につれて","隨著……逐漸變化","動詞辭書形＋につれて"],
+["N3","～からといって","不能僅因……就……","普通形＋からといって"],
+["N3","～だけでなく","不僅……而且……","普通形／名詞＋だけでなく"],
+["N3","～ことによって","藉由某種行為","動詞辭書形＋ことによって"],
+["N3","～にとって","對……而言","名詞＋にとって"],
+["N3","～わけではありません","並不是……","普通形＋わけではない"],
+["N2","～に応じて","依照……調整","名詞＋に応じて"],
+["N2","～上で","在進行某事的過程中","動詞辭書形＋上で"],
+["N2","～に基づいて","依據……","名詞＋に基づいて"],
+["N2","～にかかわらず","不論……","名詞＋にかかわらず"]
+
+],[
+
+["卒業","そつぎょう","sotsugyou","畢業","名詞・サ變自動詞"],
+["重要性","じゅうようせい","juuyousei","重要性","名詞"],
+["身につける","みにつける","minitsukeru","習得、掌握","一段他動詞"],
+["長期間","ちょうきかん","choukikan","長期間","名詞"],
+["対応","たいおう","taiou","應對、處理","名詞・サ變自動詞"],
+["選択肢","せんたくし","sentakushi","選擇項目","名詞"],
+["触れる","ふれる","fureru","接觸","一段自動詞"],
+["専門知識","せんもんちしき","senmonchishiki","專業知識","名詞"],
+["確保","かくほ","kakuho","確保","名詞・サ變他動詞"],
+["無理","むり","muri","勉強、不合理","名詞・な形容詞"],
+["復習","ふくしゅう","fukushuu","複習","名詞・サ變他動詞"],
+["把握","はあく","haaku","掌握","名詞・サ變他動詞"],
+["苦手","にがて","nigate","不擅長","名詞・な形容詞"],
+["資格","しかく","shikaku","資格","名詞"],
+["可能性","かのうせい","kanousei","可能性","名詞"]
+
+],[
+
+["学校を卒業した後も学習が必要な理由は何ですか。",["学校で学んだ知識はすべて間違っているから","社会や仕事に必要な能力が変化するから","資格を毎年取り直さなければならないから","すべての人が外国で働く必要があるから"],1,"社會及技術持續變化，使工作所需能力也隨之改變。"],
+
+["筆者は忙しい人の学習方法について、どう考えていますか。",["毎日必ず三時間勉強するべきだ","仕事を辞めてから勉強するべきだ","休日以外は勉強しないほうがよい","生活に合わせて無理なく続けられる方法を選ぶべきだ"],3,"作者主張依照生活情況選擇可持續的學習方法。"],
+
+["学習記録を確認する目的は何ですか。",["苦手な部分を把握し、学習時間を有効に使うため","他人の学習時間と競争するため","学習を早く終了するため","資格を自動的に取得するため"],0,"透過紀錄掌握弱項，能更有效分配有限的學習時間。"],
+
+["外国語を学ぶ利点として述べられているものはどれですか。",["必ず海外で就職できる","専門知識を学ぶ必要がなくなる","海外の資料や異なる文化に触れる機会が増える","すべての仕事が簡単になる"],2,"外語能力可以增加接觸海外資料及不同文化的機會。"],
+
+["筆者が最も伝えたいことは何ですか。",["知識を多く暗記すれば将来の学習は必要ない","社会の変化に対応するため、自分で学び続ける力が重要だ","若い人だけが新しい知識を学ぶべきだ","学習の目的は資格を取ることだけである"],1,"文章核心為培養自主且持續學習的能力，以因應社會變化。"]
+
+])
+
+];
+
+// ====================
+// 資料庫確認
+// ====================
+
+if(typeof extraReading==="undefined"){
+console.error("找不到閱讀資料資料庫");
+return;
+}
+
+if(!Array.isArray(extraReading.N3)){
+extraReading.N3=[];
+}
+
+// ====================
+// 資料驗證工具
+// ====================
+
+function validText(v){
+return typeof v==="string"&&v.trim()!=="";
+}
+
+function validRows(rows,size,min){
+
+return Array.isArray(rows)&&
+rows.length>=min&&
+rows.every(function(r){
+
+return Array.isArray(r)&&
+r.length===size&&
+r.every(validText);
+
+});
+
+}
+
+function validQuestion(q){
+
+return q&&
+validText(q.question)&&
+Array.isArray(q.options)&&
+q.options.length===4&&
+q.options.every(validText)&&
+new Set(q.options).size===4&&
+Number.isInteger(q.answer)&&
+q.answer>=0&&
+q.answer<4&&
+validText(q.explanation);
+
+}
+
+function normalizePattern(s){
+
+return s.normalize("NFKC")
+.replace(/[～〜~\s]/g,"");
+
+}
+
+function plainText(a){
+
+if(!a||!Array.isArray(a.sentences)){
+return "";
+}
+
+return a.sentences.map(function(s){
+
+return Array.isArray(s)&&typeof s[0]==="string"
+?s[0].replace(/<[^>]*>/g,"")
+:"";
+
+}).join("")
+.normalize("NFKC")
+.replace(/\s/g,"");
+
+}
+
+function articleLength(a){
+
+return Array.from(
+plainText(a).replace(/【[AB]の意見】/g,"")
+).length;
+
+}
+
+function normalizeTitle(s){
+
+return typeof s==="string"
+?s.normalize("NFKC").replace(/\s/g,"")
+:"";
+
+}
+
+// ====================
+// 文法標記雙向檢查
+// ====================
+
+function validMarks(a,min){
+
+var marks=[];
+var opening=0;
+var closing=0;
+
+a.sentences.forEach(function(s){
+
+opening+=(s[0].match(/<mark\b/g)||[]).length;
+closing+=(s[0].match(/<\/mark>/g)||[]).length;
+
+var regex=/<mark data-level='(N[1-5])'>([^<]+)<\/mark>/g;
+
+var match;
+
+while((match=regex.exec(s[0]))!==null){
+
+marks.push({
+level:match[1],
+text:normalizePattern(match[2])
+});
+
+}
+
+});
+
+if(
+marks.length<min||
+opening!==closing||
+opening!==marks.length
+){
+return false;
+}
+
+function matches(m,p){
+
+var pattern=normalizePattern(p[1]);
+
+return p[0]===m.level&&
+(
+pattern===m.text||
+pattern.includes(m.text)||
+m.text.includes(pattern)
+);
+
+}
+
+return marks.every(function(m){
+
+return a.points.some(function(p){
+return matches(m,p);
+});
+
+})&&a.points.every(function(p){
+
+return marks.some(function(m){
+return matches(m,p);
+});
+
+});
+
+}
+
+// ====================
+// 不同閱讀類型規格
+// ====================
+
+function getRules(id){
+
+var n=Number(id.split("-")[1]);
+
+if(n>=197){
+
+return {
+sentences:16,
+grammar:10,
+vocabulary:15,
+questions:5,
+minLength:500,
+maxLength:800
+};
+
+}
+
+if(n>=193){
+
+return {
+sentences:12,
+grammar:8,
+vocabulary:12,
+questions:3,
+minLength:350,
+maxLength:600
+};
+
+}
+
+return {
+sentences:10,
+grammar:7,
+vocabulary:12,
+questions:3,
+minLength:250,
+maxLength:500
+};
+
+}
+
+function validComparison(a){
+
+var text=plainText(a);
+
+return text.indexOf("【Aの意見】")===0&&
+text.indexOf("【Bの意見】")>0&&
+(text.match(/【Aの意見】/g)||[]).length===1&&
+(text.match(/【Bの意見】/g)||[]).length===1;
+
+}
+
+function validArticle(a){
+
+if(
+!a||
+!/^N3-\d{3}$/.test(a.id)||
+!validText(a.title)||
+!validText(a.category)
+){
+return false;
+}
+
+var r=getRules(a.id);
+
+var n=Number(a.id.split("-")[1]);
+
+return validRows(a.sentences,2,r.sentences)&&
+validRows(a.points,4,r.grammar)&&
+a.points.every(function(p){
+return /^N[1-5]$/.test(p[0]);
+})&&
+validRows(a.vocabulary,5,r.vocabulary)&&
+Array.isArray(a.questions)&&
+a.questions.length===r.questions&&
+a.questions.every(validQuestion)&&
+validMarks(a,r.grammar)&&
+(
+n<193||
+n>196||
+validComparison(a)
+);
+
+}
+
+// ====================
+// 防止重複新增
+// ====================
+
+var existing=new Set(
+extraReading.N3.map(function(a){
+return a&&a.id;
+})
+);
+
+var existingTitles=new Set(
+extraReading.N3.map(function(a){
+return normalizeTitle(a&&a.title);
+}).filter(Boolean)
+);
+
+var existingContent=new Set(
+extraReading.N3.map(plainText).filter(Boolean)
+);
+
+var added=0;
+var skipped=0;
+var invalid=0;
+var lengthWarnings=0;
+var duplicateTitles=0;
+var duplicateContent=0;
+
+var answerDistribution=[0,0,0,0];
+
+batch.forEach(function(a){
+
+if(!validArticle(a)){
+invalid++;
+console.warn("教材格式錯誤",a.id);
+return;
+}
+
+if(existing.has(a.id)){
+skipped++;
+return;
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(existingTitles.has(titleKey)){
+duplicateTitles++;
+console.warn("教材標題重複",a.id);
+}
+
+if(existingContent.has(contentKey)){
+duplicateContent++;
+console.warn("教材內容重複",a.id);
+return;
+}
+
+var length=articleLength(a);
+
+var rules=getRules(a.id);
+
+if(
+length<rules.minLength||
+length>rules.maxLength
+){
+
+lengthWarnings++;
+
+console.warn(
+"文章長度警告",
+a.id,
+length
+);
+
+}
+
+// 相容舊版閱讀及模擬考
+
+a.question=a.questions[0].question;
+a.options=a.questions[0].options.slice();
+a.answer=a.questions[0].answer;
+a.explanation=a.questions[0].explanation;
+
+extraReading.N3.push(a);
+
+existing.add(a.id);
+existingTitles.add(titleKey);
+existingContent.add(contentKey);
+
+a.questions.forEach(function(q){
+answerDistribution[q.answer]++;
+});
+
+added++;
+
+});
+
+console.log(
+VERSION+" N3最終長篇閱讀更新",
+{
+candidates:batch.length,
+added:added,
+skipped:skipped,
+invalid:invalid,
+lengthWarnings:lengthWarnings,
+duplicateTitles:duplicateTitles,
+duplicateContent:duplicateContent,
+answers:answerDistribution
+}
+);
+
+// ====================
+// 建立教材索引
+// ====================
+
+var articleIndex=new Map();
+
+extraReading.N3.forEach(function(a){
+
+if(!a||!validText(a.id)){
+return;
+}
+
+if(!articleIndex.has(a.id)){
+articleIndex.set(a.id,[]);
+}
+
+articleIndex.get(a.id).push(a);
+
+});
+
+// ====================
+// N3擴充教材完整性檢查
+// ====================
+
+var missing=[];
+var duplicateIds=[];
+
+for(var i=2;i<=200;i++){
+
+var id="N3-"+String(i).padStart(3,"0");
+
+var targets=articleIndex.get(id)||[];
+
+if(targets.length===0){
+missing.push(id);
+}
+
+if(targets.length>1){
+duplicateIds.push(id);
+}
+
+}
+
+var completeness={
+expected:199,
+collected:199-missing.length,
+missing:missing,
+duplicateIds:duplicateIds,
+passed:
+missing.length===0&&
+duplicateIds.length===0
+};
+
+console.log(
+"N3擴充教材完整性檢查",
+completeness
+);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingN3Completeness=completeness;
+
+}
+
+// ====================
+// 綜合閱讀16篇品質報告
+// ====================
+
+var seriesMissing=[];
+var seriesInvalid=[];
+var seriesDuplicates=[];
+var seriesLengthWarnings=[];
+var seriesTitleDuplicates=[];
+var seriesContentDuplicates=[];
+
+var titles=new Set();
+var contents=new Set();
+var uniqueVocabulary=new Set();
+var uniqueGrammar=new Set();
+
+var stats={
+articles:0,
+practicalArticles:0,
+businessArticles:0,
+comparisonArticles:0,
+longArticles:0,
+viewpoints:0,
+sentences:0,
+vocabulary:0,
+grammar:0,
+questions:0,
+characters:0,
+answers:[0,0,0,0],
+grammarLevels:{
+N5:0,
+N4:0,
+N3:0,
+N2:0,
+N1:0
+}
+};
+
+var expectedCategories={
+"N3-185":"學校教育",
+"N3-186":"旅遊交通",
+"N3-187":"旅遊交通",
+"N3-188":"日本文化",
+"N3-189":"職場商務",
+"N3-190":"科技工程",
+"N3-191":"科技工程",
+"N3-192":"職場商務",
+"N3-193":"職場商務",
+"N3-194":"日常生活",
+"N3-195":"科技工程",
+"N3-196":"社會新聞",
+"N3-197":"科技工程",
+"N3-198":"日常生活",
+"N3-199":"自然環境",
+"N3-200":"學校教育"
+};
+
+for(var j=185;j<=200;j++){
+
+var targetId="N3-"+String(j).padStart(3,"0");
+
+var targets=articleIndex.get(targetId)||[];
+
+if(targets.length===0){
+
+seriesMissing.push(targetId);
+continue;
+
+}
+
+if(targets.length>1){
+seriesDuplicates.push(targetId);
+}
+
+var a=targets[0];
+
+if(
+!validArticle(a)||
+a.category!==expectedCategories[targetId]
+){
+
+seriesInvalid.push(targetId);
+continue;
+
+}
+
+var length=articleLength(a);
+
+var rules=getRules(a.id);
+
+if(
+length<rules.minLength||
+length>rules.maxLength
+){
+
+seriesLengthWarnings.push(
+targetId+"："+length+"字"
+);
+
+}
+
+var titleKey=normalizeTitle(a.title);
+var contentKey=plainText(a);
+
+if(titles.has(titleKey)){
+seriesTitleDuplicates.push(targetId);
+}
+
+if(contents.has(contentKey)){
+seriesContentDuplicates.push(targetId);
+}
+
+titles.add(titleKey);
+contents.add(contentKey);
+
+stats.articles++;
+
+if(j<=188){
+
+stats.practicalArticles++;
+
+}else if(j<=192){
+
+stats.businessArticles++;
+
+}else if(j<=196){
+
+stats.comparisonArticles++;
+stats.viewpoints+=2;
+
+}else{
+
+stats.longArticles++;
+
+}
+
+stats.sentences+=a.sentences.length;
+stats.vocabulary+=a.vocabulary.length;
+stats.grammar+=a.points.length;
+stats.questions+=a.questions.length;
+stats.characters+=length;
+
+a.vocabulary.forEach(function(v){
+
+var word=v[0].normalize("NFKC").trim();
+
+var kana=v[1].normalize("NFKC")
+.replace(/[\u30A1-\u30F6]/g,function(c){
+
+return String.fromCharCode(
+c.charCodeAt(0)-0x60
+);
+
+}).trim();
+
+uniqueVocabulary.add(word+":"+kana);
+
+});
+
+a.points.forEach(function(p){
+
+uniqueGrammar.add(
+p[0]+":"+normalizePattern(p[1])
+);
+
+stats.grammarLevels[p[0]]++;
+
+});
+
+a.questions.forEach(function(q){
+
+stats.answers[q.answer]++;
+
+});
+
+}
+
+stats.uniqueVocabulary=uniqueVocabulary.size;
+
+stats.uniqueGrammarLabels=uniqueGrammar.size;
+
+stats.averageLength=stats.articles
+?Math.round(stats.characters/stats.articles)
+:0;
+
+var passed=
+stats.articles===16&&
+stats.practicalArticles===4&&
+stats.businessArticles===4&&
+stats.comparisonArticles===4&&
+stats.longArticles===4&&
+stats.viewpoints===8&&
+stats.sentences>=192&&
+stats.vocabulary>=204&&
+stats.grammar>=128&&
+stats.questions===56&&
+seriesMissing.length===0&&
+seriesInvalid.length===0&&
+seriesDuplicates.length===0&&
+seriesLengthWarnings.length===0&&
+seriesTitleDuplicates.length===0&&
+seriesContentDuplicates.length===0;
+
+var report={
+version:VERSION,
+category:"N3綜合閱讀",
+expected:16,
+validArticles:stats.articles,
+missing:seriesMissing,
+invalid:seriesInvalid,
+duplicateIds:seriesDuplicates,
+duplicateTitles:seriesTitleDuplicates,
+duplicateContent:seriesContentDuplicates,
+lengthWarnings:seriesLengthWarnings,
+statistics:stats,
+passed:passed
+};
+
+console.log(
+"N3綜合閱讀16篇品質報告",
+report
+);
+
+console.table(stats);
+console.table(stats.grammarLevels);
+
+if(typeof window!=="undefined"){
+
+window.jpReadingComprehensiveQuality=report;
+
+}
+
+if(passed){
+
+console.log(
+"N3綜合閱讀16篇結構檢查通過"
+);
+
+}else{
+
+console.warn(
+"N3綜合閱讀教材仍需檢查",
+report
+);
+
+}
+
+})();
